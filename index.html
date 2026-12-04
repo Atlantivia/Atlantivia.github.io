@@ -4722,6 +4722,29 @@ function renderSteps(t) {
   });
 }
 
+
+/* Daily rotation (Sherlock's rule, 2026-12-04): the catalogue order changes every day —
+   same order for all visitors that day — and the flowers that fit the current
+   season/occasion stay pinned at the front (Christmas now, roses near Valentine's). */
+function dailyRotated() {
+  const now = new Date();
+  let seed = now.getFullYear() * 10000 + (now.getMonth() + 1) * 100 + now.getDate();
+  function rnd() { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; }
+  const arr = PRODUCTS.slice();
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1)); const t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+  }
+  const occ = (typeof getOccasion === "function") ? getOccasion() : "christmas";
+  const pinMap = { christmas: ["christmas", "luxury"], newyear: ["christmas", "luxury"],
+                   loveday: ["roses", "gifts"], roseday: ["roses", "gifts"], kissday: ["roses", "gifts"] };
+  const pins = pinMap[occ] || [];
+  const front = [], rest = [];
+  arr.forEach(function (p) { (pins.indexOf(p.cat) !== -1 ? front : rest).push(p); });
+  front.sort(function (a, b) { return pins.indexOf(a.cat) - pins.indexOf(b.cat); });
+  return front.concat(rest);
+}
+const DAILY_PRODUCTS = dailyRotated();
+
 let catalogState = { cat: "all", q: "", shown: 60 };
 
 function productTitle(p, lang) {
@@ -4730,7 +4753,7 @@ function productTitle(p, lang) {
 }
 function filteredProducts() {
   const q = catalogState.q.trim().toLowerCase();
-  return PRODUCTS.filter(function (p) {
+  return DAILY_PRODUCTS.filter(function (p) {
     if (catalogState.cat !== "all" && p.cat !== catalogState.cat) return false;
     if (q && productTitle(p, "en").toLowerCase().indexOf(q) === -1 &&
         (typeof p.title === "string" ? p.title : "").toLowerCase().indexOf(q) === -1 &&
