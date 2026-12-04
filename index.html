@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Atlantivia — Flower Delivery for Christmas, New Year & Valentine's</title>
 <meta name="description" content="Premium flower delivery across Italy, Europe, USA, UK, Canada & Australia — Christmas, New Year, Rose Day, Kiss Day and Valentine's Day bouquets.">
+  <link rel="canonical" href="https://atlantivia.github.io/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:url" content="https://atlantivia.github.io/">
 <meta name="keywords" content="christmas flower delivery, new year flowers, valentine's flowers, consegna fiori Natale, fiori Capodanno, fiori San Valentino, send flowers to italy, flower delivery europe">
 <meta name="theme-color" content="#FBF9F6">
 <meta property="og:type" content="website">
@@ -265,6 +268,16 @@
   .hero-collage{position:relative;max-width:520px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
   .hero-collage img{width:100%;aspect-ratio:1/1.08;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow-lift);display:block}
   .hero-collage .hero-chip{bottom:16px;z-index:2}
+
+
+  /* ---------- Floral rails: flowers framing the page on wide screens ---------- */
+  .floral-rail{display:none}
+  @media(min-width:1500px){
+    .floral-rail{display:flex;flex-direction:column;gap:3px;position:fixed;top:0;bottom:0;width:132px;z-index:0;overflow:hidden}
+    .floral-rail.left{left:0}
+    .floral-rail.right{right:0}
+    .floral-rail img{flex:1 1 0;min-height:0;width:100%;object-fit:cover;display:block}
+  }
 
   /* ---------- Trust bar ---------- */
   .trustbar{
@@ -549,6 +562,20 @@
 </style>
 </head>
 <body>
+  <div class="floral-rail left" aria-hidden="true">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Grande-di-Rose-con-Gipsofila.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Romantico-di-Rose-e-Fiori-Misti.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-di-Gialle-con-Gypsophila.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Girasoli-con-Eucalipto.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Bianche-con-Fiori-Misti.jpg" alt="" loading="lazy">
+  </div>
+  <div class="floral-rail right" aria-hidden="true">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-XXL-di-Gigli-Rosa-Rose-e-Gerbere.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-XXL-di-Gigli-Rosa-Rose-e-Gerbere-1.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Maxi-Bouquet-di-Rose-Rosse.webp" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/10/Super-Luxury-Gift-Bouquet.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/bouquet-luxury-di-rose-Milano.jpg" alt="" loading="lazy">
+  </div>
 
   <!-- Announcement bar: live occasion message -->
   <div class="announce" id="topNotice"></div>
@@ -587,15 +614,20 @@
         <div class="hero-stars"><span class="stars">★★★★★</span> · <span id="heroStarsText"></span></div>
         <div><span class="delivery-strip" id="deliveryStrip"></span></div>
       </div>
-      <div class="hero-collage">
-        <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-XXL-di-Gigli-Rosa-Rose-e-Gerbere-1.jpg" alt="Grand bouquet of pink lilies, roses and gerberas" loading="eager">
-        <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-di-Gialle-con-Gypsophila.jpg" alt="Yellow bouquet with gypsophila" loading="eager">
-        <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Romantico-di-Rose-e-Fiori-Misti.jpg" alt="Romantic mixed rose bouquet" loading="eager">
-        <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Grande-di-Rose-con-Gipsofila.jpg" alt="Large bouquet of roses with gypsophila" loading="eager">
+      <div class="hero-media">
+        <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-XXL-di-Gigli-Rosa-Rose-e-Gerbere-1.jpg" alt="Grand bouquet of pink lilies, roses and gerberas" fetchpriority="high">
         <span class="hero-chip" id="heroChip"></span>
       </div>
     </div>
   </header>
+  <div class="flower-strip" aria-hidden="true">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Gigante-di-Rose-Rosse-2.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Luxury-99-Rose-Bouquets.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Gigante-di-Rose-Rosse.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-Luxury.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Gigante-di-Gigli-Rosa-Milan.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-Rose-Rosa-Rose-Spray-Viola-e-Alstroemeriedi-Rose-Rosa-e-Fucsia-con-Gypsophila-Rosadi-Rose-Rosa-e-Bianche-con-Gypsophila-1.jpg" alt="" loading="lazy">
+  </div>
 
   <!-- Trust bar -->
   <div class="trustbar">
@@ -686,6 +718,14 @@
     </div>
   </section>
 
+  <div class="flower-strip" aria-hidden="true">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/10/Yellow-Rose-Flower-Luxury-Bouquet-.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/10/Pink-Luxury-Mix-Bouquet.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/10/Luxury-Mix-Bouqet-for-gift.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Luxury-Bouquet-.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/10/Roses-Rose-mix-luxury-Bouquet.jpg" alt="" loading="lazy">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Deluxe-di-Rose-Rosse-Rosa-Pesca-Bianche-e-Giglidi-Rose-Rosa-Rose-Spray-Viola-e-Alstroemeriedi-Rose-Rosa-e-Fucsia-con-Gypsophila-Rosadi-Rose-Rosa-e-Bianche-con-Gypsophila.jpg" alt="" loading="lazy">
+  </div>
   <footer>
     <div class="rule" aria-hidden="true"></div>
     <span id="footerNote"></span>
