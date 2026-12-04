@@ -1,0 +1,4633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlantivia — Flower Delivery for Christmas, New Year & Valentine's</title>
+<meta name="description" content="Premium flower delivery across Italy, Europe, USA, UK, Canada & Australia — Christmas, New Year, Rose Day, Kiss Day and Valentine's Day bouquets.">
+<meta name="keywords" content="christmas flower delivery, new year flowers, valentine's flowers, consegna fiori Natale, fiori Capodanno, fiori San Valentino, send flowers to italy, flower delivery europe">
+<meta name="theme-color" content="#FBF9F6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atlantivia — Flower Delivery for Every Occasion">
+<meta property="og:description" content="Premium festive bouquets delivered across Italy, Europe, the USA, the UK, Canada & Australia.">
+<meta property="og:image" content="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-di-Gialle-con-Gypsophila.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Atlantivia — Flower Delivery for Every Occasion">
+<meta name="twitter:description" content="Premium festive bouquets delivered across Italy, Europe, the USA, the UK, Canada & Australia.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Atlantivia — Flower Delivery for Christmas, New Year & Valentine's","inLanguage":["en","it","de","fr","es"],"description":"Premium flower delivery across Italy, Europe, USA, UK, Canada and Australia for Christmas, New Year, Rose Day, Kiss Day and Valentine's Day."}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://rosafiorista.shop">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --canvas:#FBF9F6;
+    --surface:#FFFFFF;
+    --ink:#18181B;
+    --ink-soft:#3F3F46;
+    --muted:#8A8378;
+    --line:#EAE4D9;
+    --champagne:#B8863B;
+    --champagne-soft:#D9BC7F;
+    --crimson:#9F2B38;
+    --crimson-dark:#7E212C;
+    --shadow:0 10px 34px rgba(24,24,27,.07);
+    --shadow-lift:0 22px 48px rgba(24,24,27,.13);
+    --radius:18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--canvas);
+    color:var(--ink);
+    line-height:1.65;
+    font-weight:400;
+    padding-bottom:94px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{text-decoration:none}
+  h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif}
+  :focus-visible{outline:3px solid rgba(184,134,59,.55);outline-offset:2px}
+
+  /* ---------- Announcement + shop header ---------- */
+  .announce{
+    background:var(--crimson);
+    color:#FFFFFF;
+    text-align:center;
+    font-size:.78rem;
+    font-weight:700;
+    letter-spacing:1.6px;
+    text-transform:uppercase;
+    padding:10px 18px;
+  }
+  .shopbar{
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    padding:16px 22px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    align-items:center;
+    justify-content:space-between;
+    position:sticky;
+    top:0;
+    z-index:50;
+    border-bottom:1px solid var(--line);
+  }
+  .shopbar .brand{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-size:1.7rem;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:var(--ink);
+  }
+  .shopbar .brand span{color:var(--champagne)}
+  .lang-switcher{display:flex;gap:6px;flex-wrap:wrap}
+  .lang-switcher button{
+    border:1px solid var(--line);
+    background:var(--surface);
+    color:var(--ink-soft);
+    font-family:inherit;
+    font-size:.8rem;
+    font-weight:700;
+    letter-spacing:.5px;
+    padding:6px 12px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:all .2s ease;
+  }
+  .lang-switcher button:hover{border-color:var(--champagne-soft);color:var(--ink)}
+  .lang-switcher button.active{
+    background:var(--champagne);
+    border-color:var(--champagne);
+    color:#FFFFFF;
+  }
+  .navrow{
+    background:var(--surface);
+    border-bottom:1px solid var(--line);
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:8px 34px;
+    padding:12px 18px;
+  }
+  .navrow span{
+    font-size:.76rem;
+    font-weight:700;
+    letter-spacing:2.2px;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .navrow span.hot{color:var(--crimson)}
+
+  /* ---------- Hero: split shop layout ---------- */
+  .hero{
+    background:
+      radial-gradient(ellipse 55% 42% at 18% 0%,rgba(217,188,127,.20),transparent 65%),
+      linear-gradient(180deg,#FFFFFF 0%,var(--canvas) 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-inner{
+    max-width:1160px;
+    margin:0 auto;
+    padding:72px 22px 76px;
+    display:grid;
+    grid-template-columns:1fr;
+    gap:48px;
+    align-items:center;
+  }
+  @media(min-width:920px){
+    .hero-inner{grid-template-columns:1.05fr .95fr}
+  }
+  .hero-text{text-align:center}
+  @media(min-width:920px){.hero-text{text-align:left}}
+  .occasion-badge{
+    display:inline-block;
+    font-size:.76rem;
+    font-weight:800;
+    letter-spacing:2.4px;
+    text-transform:uppercase;
+    color:var(--crimson);
+    border:1px solid rgba(159,43,56,.35);
+    background:rgba(159,43,56,.05);
+    padding:8px 18px;
+    border-radius:999px;
+    margin-bottom:24px;
+  }
+  .hero h1{
+    font-size:clamp(2.6rem,5.6vw,4.3rem);
+    font-weight:600;
+    line-height:1.08;
+    margin-bottom:20px;
+    color:var(--ink);
+  }
+  .hero h1 .accent{font-style:italic;font-weight:500;color:var(--crimson)}
+  .hero p{
+    font-size:clamp(1rem,2.2vw,1.14rem);
+    font-weight:300;
+    max-width:560px;
+    margin:0 auto 34px;
+    color:var(--ink-soft);
+  }
+  @media(min-width:920px){.hero p{margin-left:0}}
+  .cta-btn{
+    display:inline-block;
+    background:var(--crimson);
+    color:#FFFFFF;
+    font-weight:700;
+    font-size:.98rem;
+    letter-spacing:.3px;
+    padding:16px 38px;
+    border-radius:999px;
+    border:1px solid var(--crimson);
+    box-shadow:0 12px 28px rgba(159,43,56,.25);
+    transition:all .2s ease;
+  }
+  .cta-btn:hover{background:var(--crimson-dark);transform:translateY(-2px);box-shadow:0 16px 34px rgba(159,43,56,.3)}
+  .cta-btn.gold{
+    background:var(--surface);
+    color:var(--ink);
+    border:1px solid var(--champagne);
+    box-shadow:0 10px 24px rgba(184,134,59,.18);
+  }
+  .cta-btn.gold:hover{background:#FBF3E2;transform:translateY(-2px)}
+  .countdown{
+    display:none;
+    margin-top:24px;
+    font-size:.92rem;
+    font-weight:800;
+    letter-spacing:.4px;
+    color:var(--crimson);
+    border:1.5px dashed rgba(159,43,56,.5);
+    background:rgba(159,43,56,.05);
+    padding:11px 20px;
+    border-radius:12px;
+  }
+  .countdown.show{display:inline-block}
+  .hero-stars{
+    margin-top:26px;
+    font-size:.9rem;
+    font-weight:600;
+    color:var(--ink-soft);
+  }
+  .hero-stars .stars{color:var(--champagne);letter-spacing:2px}
+  .delivery-strip{
+    display:inline-block;
+    margin-top:18px;
+    font-size:.78rem;
+    font-weight:700;
+    letter-spacing:1.4px;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    border:1px solid var(--line);
+    background:rgba(255,255,255,.8);
+    padding:10px 20px;
+    border-radius:999px;
+  }
+  .hero-media{position:relative;max-width:520px;margin:0 auto;width:100%}
+  .hero-media img{
+    width:100%;
+    aspect-ratio:4/5;
+    object-fit:cover;
+    border-radius:230px 230px var(--radius) var(--radius);
+    border:1px solid var(--line);
+    box-shadow:var(--shadow-lift);
+  }
+  .hero-chip{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:22px;
+    background:rgba(255,255,255,.95);
+    border:1px solid rgba(184,134,59,.45);
+    color:var(--ink);
+    font-size:.8rem;
+    font-weight:800;
+    letter-spacing:1.2px;
+    text-transform:uppercase;
+    padding:10px 20px;
+    border-radius:999px;
+    box-shadow:0 10px 26px rgba(24,24,27,.16);
+    white-space:nowrap;
+  }
+
+  /* ---------- Trust bar ---------- */
+  .trustbar{
+    background:var(--surface);
+    border-bottom:1px solid var(--line);
+  }
+  .trustbar-inner{
+    max-width:1160px;
+    margin:0 auto;
+    padding:22px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+  }
+  @media(min-width:820px){.trustbar-inner{grid-template-columns:repeat(4,1fr)}}
+  .trustbar .item{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    font-weight:700;
+    font-size:.9rem;
+    color:var(--ink);
+    text-align:left;
+  }
+  .trustbar .item .ic{font-size:1.3rem}
+
+  /* ---------- Sections ---------- */
+  .section{max-width:1160px;margin:0 auto;padding:72px 22px 12px}
+  .rule{width:56px;height:2px;background:var(--champagne);margin:0 auto 20px;border-radius:2px}
+  .section h2{
+    text-align:center;
+    font-size:clamp(2rem,4.4vw,3rem);
+    font-weight:600;
+    color:var(--ink);
+    margin-bottom:12px;
+    line-height:1.15;
+  }
+  .section .sub{
+    text-align:center;
+    color:var(--muted);
+    font-weight:300;
+    font-size:1.02rem;
+    max-width:660px;
+    margin:0 auto 40px;
+  }
+
+  /* ---------- Country checker ---------- */
+  .checker{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:40px 32px;
+    max-width:660px;
+    margin:0 auto;
+    text-align:center;
+  }
+  .checker label{
+    display:block;
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-size:1.45rem;
+    font-weight:600;
+    margin-bottom:16px;
+    color:var(--ink);
+  }
+  .checker select{
+    width:100%;
+    font-family:inherit;
+    font-size:1rem;
+    font-weight:500;
+    padding:15px 16px;
+    border-radius:12px;
+    border:1px solid var(--line);
+    background:var(--canvas);
+    color:var(--ink);
+    margin-bottom:20px;
+    cursor:pointer;
+    transition:border-color .2s ease,box-shadow .2s ease;
+  }
+  .checker select:focus{outline:none;border-color:var(--champagne);box-shadow:0 0 0 4px rgba(184,134,59,.16)}
+  .confirm-box{
+    display:none;
+    background:#FBF6EC;
+    border:1px solid rgba(184,134,59,.45);
+    color:var(--ink);
+    font-weight:600;
+    border-radius:14px;
+    padding:18px;
+    margin-bottom:22px;
+    font-size:1rem;
+  }
+  .confirm-box.show{display:block}
+  .checker .cta-btn{display:none}
+  .checker .cta-btn.show{display:inline-block}
+
+  /* ---------- Product cards ---------- */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+  .card{
+    background:var(--surface);
+    border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    display:flex;
+    flex-direction:column;
+    border:1px solid var(--line);
+    transition:transform .3s ease,box-shadow .3s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lift)}
+  .card .img-wrap{position:relative;overflow:hidden}
+  .card .img-link{display:block;cursor:pointer}
+  .card .img-link img{
+    width:100%;
+    aspect-ratio:4/5;
+    object-fit:cover;
+    transition:transform .7s cubic-bezier(.2,.7,.2,1);
+  }
+  .card:hover .img-link img{transform:scale(1.06)}
+  .badge{
+    position:absolute;
+    top:14px;
+    left:14px;
+    z-index:2;
+    background:rgba(255,255,255,.94);
+    color:var(--crimson);
+    font-size:.68rem;
+    font-weight:800;
+    letter-spacing:1.4px;
+    text-transform:uppercase;
+    padding:7px 13px;
+    border-radius:999px;
+    border:1px solid rgba(159,43,56,.25);
+    box-shadow:0 4px 14px rgba(24,24,27,.12);
+    pointer-events:none;
+  }
+  .badge.gold-badge{color:var(--champagne);border-color:rgba(184,134,59,.4)}
+  .card .body{padding:22px 24px 28px;display:flex;flex-direction:column;flex:1}
+  .card .title-link{display:block;cursor:pointer}
+  .card .price{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-size:1.5rem;
+    font-weight:700;
+    color:var(--champagne);
+    line-height:1.1;
+    margin-bottom:4px;
+  }
+  .card .price .was{
+    font-family:"Plus Jakarta Sans",system-ui,sans-serif;
+    font-size:.95rem;
+    font-weight:500;
+    color:var(--muted);
+    text-decoration:line-through;
+    margin-left:8px;
+    vertical-align:middle;
+  }
+  .card h3{font-size:1.55rem;font-weight:600;color:var(--ink);margin-bottom:8px;line-height:1.25;transition:color .2s ease}
+  .card .title-link:hover h3{color:var(--crimson)}
+  .card p{font-size:.94rem;font-weight:300;color:var(--ink-soft);flex:1;margin-bottom:22px}
+  .card .cta-btn{text-align:center;font-size:.93rem;padding:13px 20px}
+
+
+  /* ---------- Catalog tools ---------- */
+  .catalog-tools{max-width:760px;margin:0 auto 30px;text-align:center}
+  .catalog-tools input{
+    width:100%;padding:14px 20px;border:1px solid var(--line);border-radius:999px;
+    font-family:inherit;font-size:1rem;color:var(--ink);background:var(--surface);
+    box-shadow:var(--shadow);margin-bottom:16px;
+  }
+  .catalog-tools input:focus{outline:3px solid rgba(184,134,59,.4);outline-offset:1px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+  .chip{
+    border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+    font-family:inherit;font-size:.83rem;font-weight:700;padding:7px 15px;border-radius:999px;cursor:pointer;
+    transition:all .2s ease;
+  }
+  .chip:hover{border-color:var(--champagne-soft);color:var(--ink)}
+  .chip.active{background:var(--crimson);border-color:var(--crimson);color:#fff}
+  .catalog-tools .count{margin-top:14px;font-size:.85rem;color:var(--muted);letter-spacing:.4px}
+  .more-wrap{text-align:center;margin-top:36px}
+  .more-wrap .cta-btn{display:none}
+  .more-wrap .cta-btn.show{display:inline-block}
+  .card .img-link img{filter:saturate(1.18) contrast(1.07) brightness(1.02)}
+  .no-results{grid-column:1/-1;text-align:center;color:var(--muted);padding:34px 10px;font-size:1rem}
+
+  /* ---------- Steps ---------- */
+  .steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+  .step{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:32px 28px;
+    text-align:center;
+  }
+  .step .num{
+    font-family:"Cormorant Garamond",Georgia,serif;
+    font-size:2.4rem;
+    font-weight:700;
+    color:var(--champagne);
+    line-height:1;
+    margin-bottom:12px;
+  }
+  .step h3{font-size:1.4rem;font-weight:600;color:var(--ink);margin-bottom:8px}
+  .step p{font-size:.94rem;font-weight:300;color:var(--ink-soft)}
+
+  /* ---------- Reviews / real-shop trust banner ---------- */
+  .reviews{
+    background:var(--ink);
+    color:#F5EFE4;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow-lift);
+    padding:46px 36px;
+    text-align:center;
+  }
+  .reviews h3{
+    font-size:clamp(1.7rem,3.6vw,2.4rem);
+    font-weight:600;
+    color:#FFFFFF;
+    margin-bottom:14px;
+    line-height:1.2;
+  }
+  .reviews p{font-weight:300;font-size:1rem;max-width:720px;margin:0 auto;color:#D8D2C4}
+  .reviews .addr{
+    margin-top:20px;
+    font-size:.8rem;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--champagne-soft);
+  }
+
+  /* ---------- Trust row ---------- */
+  .trust-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+  .trust{
+    background:var(--surface);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    border:1px solid var(--line);
+    padding:34px 28px;
+    text-align:center;
+    transition:transform .3s ease,box-shadow .3s ease;
+  }
+  .trust:hover{transform:translateY(-4px);box-shadow:var(--shadow-lift)}
+  .trust .icon{font-size:1.8rem;margin-bottom:14px}
+  .trust h3{font-size:1.45rem;font-weight:600;color:var(--ink);margin-bottom:9px}
+  .trust p{font-size:.94rem;font-weight:300;color:var(--ink-soft)}
+
+  /* ---------- Footer ---------- */
+  footer{
+    text-align:center;
+    color:var(--muted);
+    font-size:.84rem;
+    font-weight:300;
+    padding:52px 22px 16px;
+    max-width:780px;
+    margin:0 auto;
+  }
+  footer .rule{margin-bottom:24px}
+
+  /* ---------- Sticky bottom CTA ---------- */
+  .sticky-bar{
+    position:fixed;
+    left:0;right:0;bottom:0;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-top:1px solid var(--line);
+    padding:13px 18px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:16px;
+    z-index:60;
+    box-shadow:0 -8px 28px rgba(24,24,27,.08);
+  }
+  .sticky-bar .sticky-text{color:var(--ink-soft);font-weight:600;font-size:.92rem;display:none}
+  .sticky-bar .cta-btn{padding:13px 30px;font-size:.95rem;white-space:nowrap}
+  @media(min-width:640px){.sticky-bar .sticky-text{display:block}}
+  @media (prefers-reduced-motion: reduce){
+    .card,.trust,.cta-btn,.lang-switcher button,.card .img-link img{transition:none}
+  }
+</style>
+</head>
+<body>
+
+  <!-- Announcement bar: live occasion message -->
+  <div class="announce" id="topNotice"></div>
+
+  <!-- Shop header -->
+  <div class="shopbar">
+    <div class="brand">Atlanti<span>via</span></div>
+    <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Language">
+      <button type="button" data-lang="it" aria-label="Italiano">Italiano</button>
+      <button type="button" data-lang="en" aria-label="English">English</button>
+      <button type="button" data-lang="de" aria-label="Deutsch">Deutsch</button>
+      <button type="button" data-lang="fr" aria-label="Français">Français</button>
+      <button type="button" data-lang="es" aria-label="Español">Español</button>
+    </div>
+  </div>
+  <nav class="navrow" id="navRow" aria-label="Occasions"></nav>
+
+  <!-- Hero: split shop layout with a real bouquet photo -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="occasion-badge" id="occasionBadge"></span>
+        <h1 id="heroTitle"></h1>
+        <p id="heroSub"></p>
+        <a class="cta-btn" data-cta href="#" target="_blank" rel="noopener noreferrer" id="heroCta"></a>
+        <div><span class="countdown" id="countdown"></span></div>
+        <div class="hero-stars"><span class="stars">★★★★★</span> · <span id="heroStarsText"></span></div>
+        <div><span class="delivery-strip" id="deliveryStrip"></span></div>
+      </div>
+      <div class="hero-media">
+        <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-XXL-di-Gigli-Rosa-Rose-e-Gerbere-1.jpg" alt="Grand bouquet of pink lilies, roses and gerberas" fetchpriority="high">
+        <span class="hero-chip" id="heroChip"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Trust bar -->
+  <div class="trustbar">
+    <div class="trustbar-inner">
+      <div class="item"><span class="ic">🚚</span><span id="bar1"></span></div>
+      <div class="item"><span class="ic">⭐</span><span id="bar2"></span></div>
+      <div class="item"><span class="ic">🔒</span><span id="bar3"></span></div>
+      <div class="item"><span class="ic">🎧</span><span id="bar4"></span></div>
+    </div>
+  </div>
+
+  <!-- Country selector -->
+  <section class="section">
+    <div class="rule" aria-hidden="true"></div>
+    <h2 id="checkerTitle"></h2>
+    <p class="sub" id="checkerSub"></p>
+    <div class="checker">
+      <label for="countrySelect" id="checkerLabel"></label>
+      <select id="countrySelect">
+        <option value="" id="checkerPlaceholder"></option>
+        <option value="italy" data-country></option>
+        <option value="usa" data-country></option>
+        <option value="uk" data-country></option>
+        <option value="canada" data-country></option>
+        <option value="australia" data-country></option>
+        <option value="germany" data-country></option>
+        <option value="france" data-country></option>
+        <option value="spain" data-country></option>
+        <option value="europe" data-country></option>
+      </select>
+      <div class="confirm-box" id="confirmBox"></div>
+      <a class="cta-btn gold" data-cta href="#" target="_blank" rel="noopener noreferrer" id="checkerCta"></a>
+    </div>
+  </section>
+
+  <!-- Product showcase: real photos, real product links -->
+  <section class="section">
+    <div class="rule" aria-hidden="true"></div>
+    <h2 id="bouquetsTitle"></h2>
+    <p class="sub" id="bouquetsSub"></p>
+    <div class="catalog-tools">
+      <input id="catalogSearch" type="search" autocomplete="off">
+      <div class="chips" id="catalogChips"></div>
+      <p class="count" id="catalogCount"></p>
+    </div>
+    <div class="grid" id="bouquetGrid"></div>
+    <div class="more-wrap"><button id="loadMoreBtn" class="cta-btn gold" type="button"></button></div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section">
+    <div class="rule" aria-hidden="true"></div>
+    <h2 id="stepsTitle"></h2>
+    <p class="sub" id="stepsSub"></p>
+    <div class="steps-grid" id="stepsGrid"></div>
+  </section>
+
+  <!-- Real-shop trust banner -->
+  <section class="section">
+    <div class="reviews">
+      <h3 id="reviewsTitle"></h3>
+      <p id="reviewsText"></p>
+      <div class="addr">Rosa Fiorista · Via Giulio e Corrado Venini 34 · 20127 Milano · Italia</div>
+    </div>
+  </section>
+
+  <!-- Trust & occasion urgency -->
+  <section class="section">
+    <div class="rule" aria-hidden="true"></div>
+    <h2 id="trustTitle"></h2>
+    <p class="sub" id="trustSub"></p>
+    <div class="trust-grid">
+      <div class="trust">
+        <div class="icon">🌹</div>
+        <h3 id="trust1Title"></h3>
+        <p id="trust1Text"></p>
+      </div>
+      <div class="trust">
+        <div class="icon">⏰</div>
+        <h3 id="trust2Title"></h3>
+        <p id="trust2Text"></p>
+      </div>
+      <div class="trust">
+        <div class="icon">🔒</div>
+        <h3 id="trust3Title"></h3>
+        <p id="trust3Text"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="rule" aria-hidden="true"></div>
+    <span id="footerNote"></span>
+  </footer>
+
+  <!-- Sticky bottom CTA -->
+  <div class="sticky-bar">
+    <span class="sticky-text" id="stickyText"></span>
+    <a class="cta-btn" data-cta href="#" target="_blank" rel="noopener noreferrer" id="stickyCta"></a>
+  </div>
+
+<script>
+const DEFAULT_AFFILIATE_LINK = "https://rosafiorista.shop/?ref=jt7tm7p5";
+
+/* Preview any season before it goes live: "auto", "christmas", "newyear", "roseday", "kissday", "loveday". */
+const PREVIEW_OCCASION = "auto";
+
+/* PRODUCTS — real bouquets from the shop. img = the shop's own photo, link = that product's
+   page with the affiliate ref, price = the price shown under the photo (edit text freely). */
+const PRODUCTS = [
+ {
+  "id": 1,
+  "slug": "agrifoglio-natalizio-con-bacche-rosse",
+  "cat": "christmas",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Agrifoglio-Natalizio-con-Bacche-Rosse.jpg",
+  "price": "€49.90",
+  "was": "€59.99",
+  "link": "https://rosafiorista.shop/product/agrifoglio-natalizio-con-bacche-rosse/?ref=jt7tm7p5",
+  "title": "Agrifoglio Natalizio con Bacche Rosse in Vaso 90-100 cm"
+ },
+ {
+  "id": 2,
+  "slug": "albero-di-natale-vero-in-vaso",
+  "cat": "christmas",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Albero-di-Natale-Vero-in-Vaso-.jpg",
+  "price": "€44.90",
+  "was": "€59.99",
+  "link": "https://rosafiorista.shop/product/albero-di-natale-vero-in-vaso/?ref=jt7tm7p5",
+  "title": "Albero di Natale Vero in Vaso 80-90 cm"
+ },
+ {
+  "id": 3,
+  "slug": "albero-di-natale-vero-in-milano",
+  "cat": "christmas",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Albero-di-Natale-Vero-in-Milano.jpg",
+  "price": "€44.90",
+  "was": "€59.99",
+  "link": "https://rosafiorista.shop/product/albero-di-natale-vero-in-milano/?ref=jt7tm7p5",
+  "title": "Albero di Natale Vero in Milano 90-100 cm"
+ },
+ {
+  "id": 4,
+  "slug": "alberello-di-natale-babbo-natale-rosso",
+  "cat": "christmas",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Alberello-di-Natale-Babbo-Natale-Rosso-.jpg",
+  "price": "€29.90",
+  "was": "€37.90",
+  "link": "https://rosafiorista.shop/product/alberello-di-natale-babbo-natale-rosso/?ref=jt7tm7p5",
+  "title": "Alberello di Natale Decorativo con Babbo Natale Rosso e Stella Natalizia (ciascuno)"
+ },
+ {
+  "id": 5,
+  "slug": "alberello-di-natale-decorativo",
+  "cat": "christmas",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Alberello-di-Natale-Decorativo-con-Babbo-Natale.jpg",
+  "price": "€29.90",
+  "was": "€37.90",
+  "link": "https://rosafiorista.shop/product/alberello-di-natale-decorativo/?ref=jt7tm7p5",
+  "title": "Alberello di Natale Decorativo con Babbo Natale (cadauno)"
+ },
+ {
+  "id": 6,
+  "slug": "alberello-di-natale-dorato-e-glitterata",
+  "cat": "christmas",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Alberello-di-Natale-Dorato-e-Glitterata.jpg",
+  "price": "€24.99",
+  "was": "€34.99",
+  "link": "https://rosafiorista.shop/product/alberello-di-natale-dorato-e-glitterata/?ref=jt7tm7p5",
+  "title": "Alberello di Natale con Babbo Natale Dorato e Stella Glitterata (ciascuno)"
+ },
+ {
+  "id": 7,
+  "slug": "alberello-di-natale-decorativo-con-babbo",
+  "cat": "christmas",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Alberello-di-Natale-Decorativo-con-Babbo.jpg",
+  "price": "€24.90",
+  "was": "€34.90",
+  "link": "https://rosafiorista.shop/product/alberello-di-natale-decorativo-con-babbo/?ref=jt7tm7p5",
+  "title": "Alberello di Natale Decorativo con Babbo Natale Rosso e Stella Argentata (ciascuno)"
+ },
+ {
+  "id": 8,
+  "slug": "alberello-di-natale-natale-bianco-e-oro",
+  "cat": "christmas",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Alberello-di-Natale-Natale-Bianco-e-Oro.jpg",
+  "price": "€24.90",
+  "was": "€37.90",
+  "link": "https://rosafiorista.shop/product/alberello-di-natale-natale-bianco-e-oro/?ref=jt7tm7p5",
+  "title": "Alberello di Natale Decorativo con Babbo Natale Bianco e Oro (ciascuno)"
+ },
+ {
+  "id": 9,
+  "slug": "alberello-di-natale-di-stella-argentata",
+  "cat": "christmas",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Alberello-di-Natale-di-Stella-Argentata.jpg",
+  "price": "€24.90",
+  "was": "€36.90",
+  "link": "https://rosafiorista.shop/product/alberello-di-natale-di-stella-argentata/?ref=jt7tm7p5",
+  "title": "Alberello di Natale Decorativo con Pupazzo di Neve e Stella Argentata (ciascuno)"
+ },
+ {
+  "id": 10,
+  "slug": "alberello-di-natale-decorativo-stella",
+  "cat": "christmas",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Alberello-di-Natale-Decorativo-Stella-.jpg",
+  "price": "€24.90",
+  "was": "€34.90",
+  "link": "https://rosafiorista.shop/product/alberello-di-natale-decorativo-stella/?ref=jt7tm7p5",
+  "title": "Alberello di Natale Decorativo con Babbo Natale e Stella Natalizia (ciascuno)"
+ },
+ {
+  "id": 11,
+  "slug": "bouquet-grande-di-rose-con-gipsofila",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-gipsofila-1-scaled.jpeg",
+  "price": "€129.90",
+  "was": "€143.90",
+  "link": "https://rosafiorista.shop/product/bouquet-grande-di-rose-con-gipsofila/?ref=jt7tm7p5",
+  "badge": {
+   "en": "Classic",
+   "it": "Classico",
+   "de": "Klassiker",
+   "fr": "Classique",
+   "es": "Clásico"
+  },
+  "title": {
+   "en": "Classic Rose & Gypsophila Bouquet",
+   "it": "Bouquet Classico di Rose e Gipsofila",
+   "de": "Klassischer Strauß mit Rosen & Schleierkraut",
+   "fr": "Bouquet Classique Roses & Gypsophile",
+   "es": "Ramo Clásico de Rosas y Gipsofila"
+  },
+  "text": {
+   "en": "Beloved roses wrapped in soft white gypsophila — the classic gift that never fails.",
+   "it": "Rose amatissime avvolte in morbida gypsophila bianca: il regalo classico che non sbaglia mai.",
+   "de": "Geliebte Rosen in weichem weißen Schleierkraut — das klassische Geschenk, das immer ankommt.",
+   "fr": "Des roses adorées enveloppées de gypsophile blanc délicat — le cadeau classique qui ne déçoit jamais.",
+   "es": "Rosas queridas envueltas en suave gipsofila blanca: el regalo clásico que nunca falla."
+  }
+ },
+ {
+  "id": 12,
+  "slug": "bouquet-xxl-di-gigli-rosa-rose-e-gerbere-italy",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rosa-1-scaled.jpeg",
+  "price": "€99.90",
+  "was": "€110.90",
+  "link": "https://rosafiorista.shop/product/bouquet-xxl-di-gigli-rosa-rose-e-gerbere-italy/?ref=jt7tm7p5",
+  "badge": {
+   "en": "Grand XXL",
+   "it": "Grande XXL",
+   "de": "Grand XXL",
+   "fr": "Grand XXL",
+   "es": "Gran XXL"
+  },
+  "title": {
+   "en": "Grand Pink Lily Bouquet XXL",
+   "it": "Bouquet Grandioso di Gigli Rosa XXL",
+   "de": "Großer Strauß mit Rosa Lilien XXL",
+   "fr": "Grand Bouquet de Lys Roses XXL",
+   "es": "Gran Ramo de Lirios Rosas XXL"
+  },
+  "text": {
+   "en": "A grand XXL mix of pink lilies, roses and gerberas — for moments that deserve more.",
+   "it": "Un grandioso mix XXL di gigli rosa, rose e gerbere: per i momenti che meritano di più.",
+   "de": "Eine grandiose XXL-Mischung aus rosa Lilien, Rosen und Gerbera — für Momente, die mehr verdienen.",
+   "fr": "Un grand mélange XXL de lys roses, de roses et de gerberas — pour les moments qui méritent plus.",
+   "es": "Una gran mezcla XXL de lirios rosas, rosas y gerberas: para los momentos que merecen más."
+  }
+ },
+ {
+  "id": 13,
+  "slug": "bouquet-grande-di-gialle-con-gypsophila",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-di-Gialle-con-Gypsophila.jpg",
+  "price": "€89.90",
+  "was": "€99.90",
+  "link": "https://rosafiorista.shop/product/bouquet-grande-di-gialle-con-gypsophila/?ref=jt7tm7p5",
+  "badge": {
+   "en": "Bestseller",
+   "it": "Bestseller",
+   "de": "Bestseller",
+   "fr": "Best-seller",
+   "es": "Más Vendido"
+  },
+  "title": {
+   "en": "Sunshine Gerbera Bouquet",
+   "it": "Bouquet di Gerbere Gialle",
+   "de": "Strauß mit Gelben Gerbera",
+   "fr": "Bouquet de Gerberas Jaunes",
+   "es": "Ramo de Gerberas Amarillas"
+  },
+  "text": {
+   "en": "Bright yellow gerberas with clouds of white gypsophila — pure sunshine, delivered fresh.",
+   "it": "Gerbere gialle luminose con nuvole di gypsophila bianca: pura allegria, consegnata fresca.",
+   "de": "Leuchtend gelbe Gerbera mit weißem Schleierkraut — pure Sonne, frisch geliefert.",
+   "fr": "Des gerberas jaunes lumineux avec des nuages de gypsophile blanc — du soleil pur, livré frais.",
+   "es": "Gerberas amarillas luminosas con nubes de gipsofila blanca: sol puro, entregado fresco."
+  }
+ },
+ {
+  "id": 14,
+  "slug": "bouquet-di-rose-bianche-con-fiori-misti",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Bianche-con-Fiori-Misti.jpg",
+  "price": "€69.90",
+  "was": "€78.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-bianche-con-fiori-misti/?ref=jt7tm7p5",
+  "badge": {
+   "en": "Elegant",
+   "it": "Elegante",
+   "de": "Elegant",
+   "fr": "Élégant",
+   "es": "Elegante"
+  },
+  "title": {
+   "en": "Elegant White Rose Bouquet",
+   "it": "Bouquet Elegante di Rose Bianche",
+   "de": "Eleganter Strauß mit Weißen Rosen",
+   "fr": "Bouquet Élégant de Roses Blanches",
+   "es": "Ramo Elegante de Rosas Blancas"
+  },
+  "text": {
+   "en": "Pure white roses with seasonal mixed blooms — timeless elegance for any occasion.",
+   "it": "Rose bianche pure con fiori misti di stagione: eleganza senza tempo per ogni occasione.",
+   "de": "Reine weiße Rosen mit saisonalen Mischblumen — zeitlose Eleganz für jeden Anlass.",
+   "fr": "Des roses blanches pures avec des fleurs de saison variées — une élégance intemporelle pour toutes les occasions.",
+   "es": "Rosas blancas puras con flores mixtas de temporada: elegancia atemporal para cualquier ocasión."
+  }
+ },
+ {
+  "id": 15,
+  "slug": "bouquet-romantico-di-rose-e-fiori-misti",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Romantico-di-Rose-e-Fiori-Misti.jpg",
+  "price": "€49.90",
+  "was": "€59.90",
+  "link": "https://rosafiorista.shop/product/bouquet-romantico-di-rose-e-fiori-misti/?ref=jt7tm7p5",
+  "badge": {
+   "en": "Romantic",
+   "it": "Romantico",
+   "de": "Romantisch",
+   "fr": "Romantique",
+   "es": "Romántico"
+  },
+  "title": {
+   "en": "Romantic Rose Bouquet",
+   "it": "Bouquet Romantico di Rose",
+   "de": "Romantischer Rosenstrauß",
+   "fr": "Bouquet Romantique de Roses",
+   "es": "Ramo Romántico de Rosas"
+  },
+  "text": {
+   "en": "Soft romantic roses with mixed seasonal flowers — made to melt hearts.",
+   "it": "Rose romantiche delicate con fiori misti di stagione: fatto per far sciogliere i cuori.",
+   "de": "Zarte romantische Rosen mit saisonalen Mischblumen — gemacht, um Herzen zu schmelzen.",
+   "fr": "Des roses romantiques délicates avec des fleurs de saison variées — fait pour faire fondre les cœurs.",
+   "es": "Rosas románticas suaves con flores mixtas de temporada: hecho para derretir corazones."
+  }
+ },
+ {
+  "id": 16,
+  "slug": "bouquet-di-girasoli-con-eucalipto",
+  "cat": "sunflowers",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Girasoli-con-Eucalipto.jpg",
+  "price": "€49.90",
+  "was": "€56.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-girasoli-con-eucalipto/?ref=jt7tm7p5",
+  "badge": {
+   "en": "Sunny Gift",
+   "it": "Regalo Luminoso",
+   "de": "Sonniges Geschenk",
+   "fr": "Cadeau Ensoleillé",
+   "es": "Regalo Luminoso"
+  },
+  "title": {
+   "en": "Sunflower & Eucalyptus Bouquet",
+   "it": "Bouquet di Girasoli ed Eucalipto",
+   "de": "Strauß mit Sonnenblumen & Eukalyptus",
+   "fr": "Bouquet de Tournesols et Eucalyptus",
+   "es": "Ramo de Girasoles y Eucalipto"
+  },
+  "text": {
+   "en": "Golden sunflowers with fresh eucalyptus — a warm hug in flower form.",
+   "it": "Girasoli dorati con eucalipto fresco: un caldo abbraccio in forma di fiore.",
+   "de": "Goldene Sonnenblumen mit frischem Eukalyptus — eine warme Umarmung in Blumenform.",
+   "fr": "Des tournesols dorés avec de l'eucalyptus frais — un câlin chaleureux en forme de fleurs.",
+   "es": "Girasoles dorados con eucalipto fresco: un abrazo cálido en forma de flor."
+  }
+ },
+ {
+  "id": 17,
+  "slug": "bouquet-gigante-di-rosse-a-cupola",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Gigante-di-Rosse-a-Cupola.jpg",
+  "price": "€549.90",
+  "was": "€589.90",
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-di-rosse-a-cupola/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Rosse a Cupola"
+ },
+ {
+  "id": 18,
+  "slug": "bouquet-gigante-di-roselline-rosa",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Gigante-di-Roselline-Rosa.jpg",
+  "price": "€499.99",
+  "was": "€535.00",
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-di-roselline-rosa/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Roselline Rosa"
+ },
+ {
+  "id": 19,
+  "slug": "maxi-bouquet-di-rose-rosse",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Maxi-Bouquet-di-Rose-Rosse.webp",
+  "price": "€449.90",
+  "was": "€490.50",
+  "link": "https://rosafiorista.shop/product/maxi-bouquet-di-rose-rosse/?ref=jt7tm7p5",
+  "title": "Maxi Bouquet di Rose Rosse"
+ },
+ {
+  "id": 20,
+  "slug": "bouquet-gigante-di-rosse-deluxe-milano",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Gigante-di-Rosse-Deluxe.jpg",
+  "price": "€349.90",
+  "was": "€359.90",
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-di-rosse-deluxe-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Rosse Deluxe"
+ },
+ {
+  "id": 21,
+  "slug": "maxi-bouquet-di-rose-rosa",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Maxi-Bouquet-di-Rose-Rosa.webp",
+  "price": "€349.90",
+  "was": "€400.00",
+  "link": "https://rosafiorista.shop/product/maxi-bouquet-di-rose-rosa/?ref=jt7tm7p5",
+  "title": "Maxi Bouquet di Rose Rosa"
+ },
+ {
+  "id": 22,
+  "slug": "bouquet-di-100-rosse-con-gypsophila",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-100-Rosse-con-Gypsophila.jpg",
+  "price": "€349.90",
+  "was": "€379.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-100-rosse-con-gypsophila/?ref=jt7tm7p5",
+  "title": "Bouquet di 100 Rosse con Gypsophila"
+ },
+ {
+  "id": 23,
+  "slug": "super-luxury-gift-bouquet",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Super-Luxury-Gift-Bouquet.jpg",
+  "price": "€320.00",
+  "was": "€350.00",
+  "link": "https://rosafiorista.shop/product/super-luxury-gift-bouquet/?ref=jt7tm7p5",
+  "title": "Super Luxury Gift Bouquet"
+ },
+ {
+  "id": 24,
+  "slug": "bouquet-luxury-di-rose-milano",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-luxury-rose-rosse-rosa-confezione-nera-1-scaled.jpeg",
+  "price": "€299.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-luxury-di-rose-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Luxury di Rose Rosse e Rosa con Confezione Nera"
+ },
+ {
+  "id": 25,
+  "slug": "maxi-bouquet-di-100-rosse-confezione",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Maxi-Bouquet-di-100-Rosse-Confezione.jpg",
+  "price": "€299.90",
+  "was": "€326.90",
+  "link": "https://rosafiorista.shop/product/maxi-bouquet-di-100-rosse-confezione/?ref=jt7tm7p5",
+  "title": "Maxi Bouquet di 100 Rosse Confezione"
+ },
+ {
+  "id": 26,
+  "slug": "bouquet-gigante-di-rose-rosse",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Gigante-di-Rose-Rosse-e-Rosa-for-Love-Person-2-600x600.jpg",
+  "price": "€298.99",
+  "was": "€318.99",
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-di-rose-rosse/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Rose Rosse e Rosa for Love Person"
+ },
+ {
+  "id": 27,
+  "slug": "bouquet-di-99-rose-rosse-a-milano",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Luxury-99-Rose-Bouquets.jpg",
+  "price": "€297.00",
+  "was": "€320.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-99-rose-rosse-a-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di 99 Rose Rosse"
+ },
+ {
+  "id": 28,
+  "slug": "bouquet-gigante-di-lusso-milano",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Gigante-di-Lusso-Milano.jpg",
+  "price": "€269.90",
+  "was": "€299.90",
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-di-lusso-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Lusso"
+ },
+ {
+  "id": 29,
+  "slug": "maxi-bouquet-di-100-rose-e-crema",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Maxi-Bouquet-di-100-Rose-e-Crema.jpg",
+  "price": "€269.90",
+  "was": "€299.90",
+  "link": "https://rosafiorista.shop/product/maxi-bouquet-di-100-rose-e-crema/?ref=jt7tm7p5",
+  "title": "Maxi Bouquet di 100 Rose e Crema"
+ },
+ {
+  "id": 30,
+  "slug": "bouquet-gigante-rose-rosse-milano",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigante-rose-rosse-1-scaled.jpeg",
+  "price": "€249.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-rose-rosse-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Rose Rosse Milano Rosa Fiorista"
+ },
+ {
+  "id": 31,
+  "slug": "bouquet-gigante-di-rose-per-compleanno",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigante-rose-compleanno-1-scaled.jpeg",
+  "price": "€199.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-di-rose-per-compleanno/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Rose per Compleanno"
+ },
+ {
+  "id": 32,
+  "slug": "mix-bouquet-luxury",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-Luxury.jpg",
+  "price": "€179.00",
+  "was": "€199.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-luxury/?ref=jt7tm7p5",
+  "title": "Mix Bouquet Luxury"
+ },
+ {
+  "id": 33,
+  "slug": "bouquet-gigante-di-rose-con-fiori-misti",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Gigante-di-Rose-con-Fiori-Misti.jpg",
+  "price": "€159.90",
+  "was": "€178.90",
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-di-rose-con-fiori-misti/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Rose con Fiori Misti"
+ },
+ {
+  "id": 34,
+  "slug": "bouquet-gigante-di-rose-rosa-e-lilla",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Gigante-di-Rose-Rosa-e-Lilla.jpg",
+  "price": "€149.99",
+  "was": "€170.00",
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-di-rose-rosa-e-lilla/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Rose Rosa e Lilla"
+ },
+ {
+  "id": 35,
+  "slug": "bouquet-xxl-di-roselline-fucsia",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-xxl-roselline-fucsia-1-scaled.jpeg",
+  "price": "€149.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-xxl-di-roselline-fucsia/?ref=jt7tm7p5",
+  "title": "Bouquet XXL di Roselline Fucsia Milano Rosa Fiorista"
+ },
+ {
+  "id": 36,
+  "slug": "bouquet-gigante-di-gigli-rosa-milan",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigante-gigli-rosa-1-scaled.jpeg",
+  "price": "€149.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-di-gigli-rosa-milan/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Gigli Rosa"
+ },
+ {
+  "id": 37,
+  "slug": "rose-rosse-deluxe-con-fiocco-rosso",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-Rose-Rosa-Rose-Spray-Viola-e-Alstroemeriedi-Rose-Rosa-e-Fucsia-con-Gypsophila-Rosadi-Rose-Rosa-e-Bianche-con-Gypsophila-1.jpg",
+  "price": "€149.90",
+  "was": "€159.90",
+  "link": "https://rosafiorista.shop/product/rose-rosse-deluxe-con-fiocco-rosso/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse Deluxe con Confezione Bianca e Fiocco Rosso"
+ },
+ {
+  "id": 38,
+  "slug": "yellow-rose-flower-luxury-bouquet",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Yellow-Rose-Flower-Luxury-Bouquet-.jpg",
+  "price": "€149.00",
+  "was": "€164.00",
+  "link": "https://rosafiorista.shop/product/yellow-rose-flower-luxury-bouquet/?ref=jt7tm7p5",
+  "title": "Yellow Rose Flower Luxury Bouquet"
+ },
+ {
+  "id": 39,
+  "slug": "pink-luxury-mix-bouquet",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Pink-Luxury-Mix-Bouquet.jpg",
+  "price": "€140.00",
+  "was": "€150.00",
+  "link": "https://rosafiorista.shop/product/pink-luxury-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Pink Luxury Mix Bouquet"
+ },
+ {
+  "id": 40,
+  "slug": "luxury-mix-bouqet-for-gift",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Luxury-Mix-Bouqet-for-gift.jpg",
+  "price": "€140.00",
+  "was": "€155.00",
+  "link": "https://rosafiorista.shop/product/luxury-mix-bouqet-for-gift/?ref=jt7tm7p5",
+  "title": "Luxury Mix Bouqet for gift"
+ },
+ {
+  "id": 41,
+  "slug": "mix-luxury-bouquet",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Luxury-Bouquet-.jpg",
+  "price": "€140.00",
+  "was": "€150.00",
+  "link": "https://rosafiorista.shop/product/mix-luxury-bouquet/?ref=jt7tm7p5",
+  "title": "Mix Luxury Bouquet"
+ },
+ {
+  "id": 42,
+  "slug": "bouquet-deluxe-di-rose-farfalla-dorata",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-deluxe-rose-rosse-farfalla-dorata-1-scaled.jpeg",
+  "price": "€139.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-deluxe-di-rose-farfalla-dorata/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Rose Rosse con Farfalla Dorata"
+ },
+ {
+  "id": 43,
+  "slug": "roses-rose-mix-luxury-bouquet",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Roses-Rose-mix-luxury-Bouquet.jpg",
+  "price": "€139.00",
+  "was": "€149.00",
+  "link": "https://rosafiorista.shop/product/roses-rose-mix-luxury-bouquet/?ref=jt7tm7p5",
+  "title": "Roses / Rose mix luxury Bouquet"
+ },
+ {
+  "id": 44,
+  "slug": "bouquet-deluxe-rose-rosse-pesca-e-gigli",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Deluxe-di-Rose-Rosse-Rosa-Pesca-Bianche-e-Giglidi-Rose-Rosa-Rose-Spray-Viola-e-Alstroemeriedi-Rose-Rosa-e-Fucsia-con-Gypsophila-Rosadi-Rose-Rosa-e-Bianche-con-Gypsophila.jpg",
+  "price": "€129.90",
+  "was": "€139.90",
+  "link": "https://rosafiorista.shop/product/bouquet-deluxe-rose-rosse-pesca-e-gigli/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Rose Rosse, Rosa Pesca, Bianche e Gigli"
+ },
+ {
+  "id": 45,
+  "slug": "bouquet-gigante-di-gigli-rosa-e-girasoli",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Gigante-Luxury-di-Gigli-Rosa.jpg",
+  "price": "€129.50",
+  "was": "€145.50",
+  "link": "https://rosafiorista.shop/product/bouquet-gigante-di-gigli-rosa-e-girasoli/?ref=jt7tm7p5",
+  "title": "Bouquet Gigante di Gigli Rosa e Girasoli"
+ },
+ {
+  "id": 46,
+  "slug": "bouquet-deluxe-di-ortensie-rose-tulipani",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-deluxe-ortensie-rose-tulipani-1-scaled.jpeg",
+  "price": "€119.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-deluxe-di-ortensie-rose-tulipani/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Ortensie Rose e Tulipani"
+ },
+ {
+  "id": 47,
+  "slug": "bouquet-deluxe-rose-tulipani-lisianthus",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-deluxe-ortensie-rose-tulipani-1-scaled.jpeg",
+  "price": "€119.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-deluxe-rose-tulipani-lisianthus/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Ortensie Rose e Tulipani"
+ },
+ {
+  "id": 48,
+  "slug": "bouquet-deluxe-rose-rosa-milano",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Deluxe-di-Rose-Rosa-Dalie-Garofani-e-Crisantemi.jpg",
+  "price": "€119.90",
+  "was": "€129.90",
+  "link": "https://rosafiorista.shop/product/bouquet-deluxe-rose-rosa-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe Rose Rosa"
+ },
+ {
+  "id": 49,
+  "slug": "bouquet-deluxe-di-rose-rosse-scatola",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Elegante-di-Rose-Rosse-italy-1.jpg",
+  "price": "€119.90",
+  "was": "€130.00",
+  "link": "https://rosafiorista.shop/product/bouquet-deluxe-di-rose-rosse-scatola/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Rose Rosse Scatola"
+ },
+ {
+  "id": 50,
+  "slug": "maxi-bouquet-rosa-con-misto-luxury",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Maxi-Bouquet-Rosa-con-Misto-Luxury.jpg",
+  "price": "€119.90",
+  "was": "€127.90",
+  "link": "https://rosafiorista.shop/product/maxi-bouquet-rosa-con-misto-luxury/?ref=jt7tm7p5",
+  "title": "Maxi Bouquet Rosa con Misto Luxury"
+ },
+ {
+  "id": 51,
+  "slug": "deluxe-rose-rosse-con-eucalipto",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-deluxe-rose-rosse-eucalipto-confezione-bianca-1-scaled.jpeg",
+  "price": "€109.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/deluxe-rose-rosse-con-eucalipto/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Rose Rosse con Eucalipto e Confezione Bianca"
+ },
+ {
+  "id": 52,
+  "slug": "luxury-blue-rose-bouquet-for-gift-in-milan",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Luxury-Blue-Rose-Bouquet-for-gift-in-Milan.jpg",
+  "price": "€99.99",
+  "was": "€110.00",
+  "link": "https://rosafiorista.shop/product/luxury-blue-rose-bouquet-for-gift-in-milan/?ref=jt7tm7p5",
+  "title": "Luxury Blue Rose Bouquet for gift"
+ },
+ {
+  "id": 53,
+  "slug": "bouquet-xxl-di-gigli-rosa-rose-e-gerbere",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-XXL-di-Gigli-Rosa-Rose-e-Gerbere.jpg",
+  "price": "€99.90",
+  "was": "€110.90",
+  "link": "https://rosafiorista.shop/product/bouquet-xxl-di-gigli-rosa-rose-e-gerbere/?ref=jt7tm7p5",
+  "title": "Bouquet XXL di Gigli Rosa, Rose e Gerbere"
+ },
+ {
+  "id": 54,
+  "slug": "bouquet-deluxe-di-gigli-e-gerbere-milano",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-deluxe-gigli-gerbere-lisianthus-garofani-1-scaled.jpeg",
+  "price": "€99.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-deluxe-di-gigli-e-gerbere-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Gigli, Gerbere, Lisianthus e Garofani"
+ },
+ {
+  "id": 55,
+  "slug": "bouquet-deluxe-di-rose-rosa-e-bianche",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-deluxe-rose-rosa-bianche-gerbere-garofani-1-scaled.jpeg",
+  "price": "€99.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-deluxe-di-rose-rosa-e-bianche/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Rose Rosa e Bianche, Gerbere e Garofani"
+ },
+ {
+  "id": 56,
+  "slug": "bouquet-deluxe-fiori-rosa",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Deluxe-di-Gerbere-Gigli-e-Rose-Rosa.jpg",
+  "price": "€99.90",
+  "was": "€120.00",
+  "link": "https://rosafiorista.shop/product/bouquet-deluxe-fiori-rosa/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe Fiori Rosa"
+ },
+ {
+  "id": 57,
+  "slug": "bouquet-deluxe-di-girasoli-rose-garofani",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-deluxe-girasoli-rose-garofani-lisianthus-1-scaled.jpeg",
+  "price": "€89.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-deluxe-di-girasoli-rose-garofani/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Girasoli, Rose, Garofani e Lisianthus"
+ },
+ {
+  "id": 58,
+  "slug": "bouquet-luxury-di-girasoli-gialli",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-luxury-girasoli-gialli-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-luxury-di-girasoli-gialli/?ref=jt7tm7p5",
+  "title": "Bouquet Luxury di Girasoli Gialli"
+ },
+ {
+  "id": 59,
+  "slug": "bouquet-di-luxury-amore-in-milano",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-luxury-amore-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-luxury-amore-in-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Luxury Amore"
+ },
+ {
+  "id": 60,
+  "slug": "mix-bouquet-for-luxury-gift",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-for-Luxury-Gift-1.jpg",
+  "price": "€60.00",
+  "was": "€85.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-for-luxury-gift/?ref=jt7tm7p5",
+  "title": "Mix Bouquet for Luxury Gift"
+ },
+ {
+  "id": 61,
+  "slug": "bouquet-di-rose-rosse-royale",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-royale-1-scaled.jpeg",
+  "price": "€59.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-royale/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse Royale"
+ },
+ {
+  "id": 62,
+  "slug": "red-rosa-luxury-bouquet",
+  "cat": "luxury",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Red-Rosa-Luxury-Bouquet.jpg",
+  "price": "€40.00",
+  "was": "€50.00",
+  "link": "https://rosafiorista.shop/product/red-rosa-luxury-bouquet/?ref=jt7tm7p5",
+  "title": "Red Rosa Luxury Bouquet"
+ },
+ {
+  "id": 63,
+  "slug": "cuore-deluxe-di-rose-rosse-in-milano",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Cuore-Deluxe-di-Rose-Rosse.jpg",
+  "price": "€399.90",
+  "was": "€419.90",
+  "link": "https://rosafiorista.shop/product/cuore-deluxe-di-rose-rosse-in-milano/?ref=jt7tm7p5",
+  "title": "Cuore Deluxe di Rose Rosse"
+ },
+ {
+  "id": 64,
+  "slug": "mixed-bouquet-for-gift",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mixed-Bouquet-for-Gift.jpg",
+  "price": "€299.00",
+  "was": "€349.00",
+  "link": "https://rosafiorista.shop/product/mixed-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Mixed Bouquet for Gift"
+ },
+ {
+  "id": 65,
+  "slug": "roses-mix-bouquet-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Roses-Mix-Bouquet-for-Gift.jpg",
+  "price": "€250.00",
+  "was": "€300.00",
+  "link": "https://rosafiorista.shop/product/roses-mix-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Roses Mix Bouquet 100 pis for Gift"
+ },
+ {
+  "id": 66,
+  "slug": "rose-bianche-con-scritta-personalizzata",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-deluxe-rose-bianche-scritta-personalizzata-1-scaled.jpeg",
+  "price": "€249.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-bianche-con-scritta-personalizzata/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Rose Bianche con Scritta Personalizzata"
+ },
+ {
+  "id": 67,
+  "slug": "bouquet-rose-e-orchidee",
+  "cat": "plants",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Rose-e-Orchidee.jpg",
+  "price": "€249.90",
+  "was": "€259.90",
+  "link": "https://rosafiorista.shop/product/bouquet-rose-e-orchidee/?ref=jt7tm7p5",
+  "title": "Bouquet Rose e Orchidee Elegant Flowers"
+ },
+ {
+  "id": 68,
+  "slug": "big-rosa-bouque",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Big-Rosa-Bouque-for-Love-Person.jpg",
+  "price": "€240.00",
+  "was": "€255.00",
+  "link": "https://rosafiorista.shop/product/big-rosa-bouque/?ref=jt7tm7p5",
+  "title": "Big Rosa Bouque"
+ },
+ {
+  "id": 69,
+  "slug": "mix-bouquet-015",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-015.jpg",
+  "price": "€220.00",
+  "was": "€245.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-015/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 015"
+ },
+ {
+  "id": 70,
+  "slug": "mix-bouquet-for-love",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-for-love-.jpg",
+  "price": "€200.00",
+  "was": "€220.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-for-love/?ref=jt7tm7p5",
+  "title": "Mix Bouquet For Love"
+ },
+ {
+  "id": 71,
+  "slug": "flower-box-deluxe-a-forma-di-cuore-italy",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Flower-Box-Deluxe-a-Forma-di-Cuore.jpg",
+  "price": "€199.90",
+  "was": "€210.00",
+  "link": "https://rosafiorista.shop/product/flower-box-deluxe-a-forma-di-cuore-italy/?ref=jt7tm7p5",
+  "title": "Flower Box Deluxe a Forma di Cuore Italy"
+ },
+ {
+  "id": 72,
+  "slug": "bouquet-di-50-rosse-con-gypsophila",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-50-Rosse-con-Gypsophila.jpg",
+  "price": "€189.90",
+  "was": "€200.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-50-rosse-con-gypsophila/?ref=jt7tm7p5",
+  "title": "Bouquet di 50 Rosse con Gypsophila"
+ },
+ {
+  "id": 73,
+  "slug": "bouquet-passione-rossa-milano",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Passione-Rossa-Milano.jpg",
+  "price": "€189.90",
+  "was": "€199.90",
+  "link": "https://rosafiorista.shop/product/bouquet-passione-rossa-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Passione Rossa"
+ },
+ {
+  "id": 74,
+  "slug": "rose-and-choklate-mix-bouquet",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Rose-and-Choklate-mix-Bouquet.jpg",
+  "price": "€180.00",
+  "was": "€200.00",
+  "link": "https://rosafiorista.shop/product/rose-and-choklate-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Rose and Choklate mix Bouquet"
+ },
+ {
+  "id": 75,
+  "slug": "cappelliera-di-rose-rosse-con-bianca",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Cappelliera-di-Rose-Rosse-con-Bianca.jpg",
+  "price": "€179.90",
+  "was": "€209.00",
+  "link": "https://rosafiorista.shop/product/cappelliera-di-rose-rosse-con-bianca/?ref=jt7tm7p5",
+  "title": "Cappelliera di Rose Rosse con Bianca"
+ },
+ {
+  "id": 76,
+  "slug": "orange-rose-bouquet-for-love-person",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Orange-Rose-Bouquet-for-love-person.jpg",
+  "price": "€159.99",
+  "was": "€179.99",
+  "link": "https://rosafiorista.shop/product/orange-rose-bouquet-for-love-person/?ref=jt7tm7p5",
+  "title": "Orange Rose Bouquet for Love Person"
+ },
+ {
+  "id": 77,
+  "slug": "best-mix-bouquet",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Best-Mix-Bouquet.jpg",
+  "price": "€159.00",
+  "was": "€189.00",
+  "link": "https://rosafiorista.shop/product/best-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Mix Bouquet"
+ },
+ {
+  "id": 78,
+  "slug": "big-red-rose-bouquet-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Big-Red-Rose-Bouquet-for-Gift-.jpg",
+  "price": "€150.00",
+  "was": "€170.00",
+  "link": "https://rosafiorista.shop/product/big-red-rose-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Big Red Rose Bouquet for Gift"
+ },
+ {
+  "id": 79,
+  "slug": "composizione-floreale-autunnale",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Composizione-Floreale-Autunnale-.jpg",
+  "price": "€150.00",
+  "was": "€170.00",
+  "link": "https://rosafiorista.shop/product/composizione-floreale-autunnale/?ref=jt7tm7p5",
+  "title": "Composizione Floreale Autunnale"
+ },
+ {
+  "id": 80,
+  "slug": "varient-roses-mix-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Varient-Roses-Mix-Bouquet-.jpg",
+  "price": "€150.00",
+  "was": "€170.00",
+  "link": "https://rosafiorista.shop/product/varient-roses-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Varient Roses Mix Bouquet"
+ },
+ {
+  "id": 81,
+  "slug": "bouquet-di-rose-rosse-milano-italy",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/bouquet-di-rose-rosse-Milano.jpg",
+  "price": "€149.90",
+  "was": "€159.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-milano-italy/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse Milano Italy"
+ },
+ {
+  "id": 82,
+  "slug": "bouquet-50-rose-rosa-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-50-Rose-Rosa.jpg",
+  "price": "€149.90",
+  "was": "€159.90",
+  "link": "https://rosafiorista.shop/product/bouquet-50-rose-rosa-milano/?ref=jt7tm7p5",
+  "title": "Bouquet 50 Rose Rosa"
+ },
+ {
+  "id": 83,
+  "slug": "flower-box-rose-bianche-e-rosa",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Flower-Box-Rose-Bianche-e-Rosa.jpg",
+  "price": "€149.50",
+  "was": "€160.50",
+  "link": "https://rosafiorista.shop/product/flower-box-rose-bianche-e-rosa/?ref=jt7tm7p5",
+  "title": "Flower Box Rose Bianche e Rosa"
+ },
+ {
+  "id": 84,
+  "slug": "mix-rose-bouquet-for-gift-in-milan",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Mix-Rose-Bouquet-for-Gift-in-Milan.jpg",
+  "price": "€140.00",
+  "was": "€150.00",
+  "link": "https://rosafiorista.shop/product/mix-rose-bouquet-for-gift-in-milan/?ref=jt7tm7p5",
+  "title": "Mix Rose Bouquet for Gift"
+ },
+ {
+  "id": 85,
+  "slug": "gift-mix-bouquet-for-love",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Gift-Mix-Bouquet-for-Love.jpg",
+  "price": "€140.00",
+  "was": "€165.00",
+  "link": "https://rosafiorista.shop/product/gift-mix-bouquet-for-love/?ref=jt7tm7p5",
+  "title": "Gift Mix Bouquet for Love"
+ },
+ {
+  "id": 86,
+  "slug": "gerbere-rosa-chiaro-bouquet",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Gerbere-Rosa-Chiaro-Bouquet.jpg",
+  "price": "€135.00",
+  "was": "€150.00",
+  "link": "https://rosafiorista.shop/product/gerbere-rosa-chiaro-bouquet/?ref=jt7tm7p5",
+  "title": "Gerbere Rosa Chiaro Bouquet"
+ },
+ {
+  "id": 87,
+  "slug": "red-rose-bouquet-for-love",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Red-Rose-Bouquet-for-Love.jpg",
+  "price": "€130.00",
+  "was": "€150.00",
+  "link": "https://rosafiorista.shop/product/red-rose-bouquet-for-love/?ref=jt7tm7p5",
+  "title": "Red Rose Bouquet for Love"
+ },
+ {
+  "id": 88,
+  "slug": "rosa-fiorista-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Rosa-Fiorista-Bouquet.jpg",
+  "price": "€130.00",
+  "was": "€150.00",
+  "link": "https://rosafiorista.shop/product/rosa-fiorista-bouquet/?ref=jt7tm7p5",
+  "title": "Elegant Rosa Fiorista Bouquet"
+ },
+ {
+  "id": 89,
+  "slug": "gift-rose-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Gift-Rose-Bouquet.jpg",
+  "price": "€130.00",
+  "was": "€150.00",
+  "link": "https://rosafiorista.shop/product/gift-rose-bouquet/?ref=jt7tm7p5",
+  "title": "Gift Rose Bouquet"
+ },
+ {
+  "id": 90,
+  "slug": "mix-bouquet-023",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-023-1.jpg",
+  "price": "€130.00",
+  "was": "€150.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-023/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 023"
+ },
+ {
+  "id": 91,
+  "slug": "rosa-roses-red-love-mix-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Rosa-Roses-Red-Love-mix-Bouquet-.jpg",
+  "price": "€130.00",
+  "was": "€150.00",
+  "link": "https://rosafiorista.shop/product/rosa-roses-red-love-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Rosa Roses Red Love mix Bouquet"
+ },
+ {
+  "id": 92,
+  "slug": "mix-bouquet-018",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-018.jpg",
+  "price": "€130.00",
+  "was": "€165.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-018/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 018"
+ },
+ {
+  "id": 93,
+  "slug": "bouquet-di-rose-e-orchidee-milano",
+  "cat": "plants",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/flower-box-rose-orchidee-ortensie-1-scaled.jpeg",
+  "price": "€129.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-e-orchidee-milano/?ref=jt7tm7p5",
+  "title": "Flower Box di Rose, Orchidee e Ortensie"
+ },
+ {
+  "id": 94,
+  "slug": "cesto-grande-di-rose-e-gerbere-milan",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/cesto-grande-rose-gerbere-1-scaled.jpeg",
+  "price": "€129.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/cesto-grande-di-rose-e-gerbere-milan/?ref=jt7tm7p5",
+  "title": "Cesto Grande di Rose e Gerbere"
+ },
+ {
+  "id": 95,
+  "slug": "flower-box-rose-rosa-fucsia-cipria-milano",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Flower-Box-di-Rose-Rosa-Fucsia-e-Cipria.jpg",
+  "price": "€129.90",
+  "was": "€139.90",
+  "link": "https://rosafiorista.shop/product/flower-box-rose-rosa-fucsia-cipria-milano/?ref=jt7tm7p5",
+  "title": "Flower Box Rose Rosa Fucsia Cipria"
+ },
+ {
+  "id": 96,
+  "slug": "bouquet-rose-rosa-lilla-fucsia-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Rosa-Lilla-e-Fucsia.jpg",
+  "price": "€129.90",
+  "was": "€139.90",
+  "link": "https://rosafiorista.shop/product/bouquet-rose-rosa-lilla-fucsia-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Rose Rosa, Lilla, Fucsia"
+ },
+ {
+  "id": 97,
+  "slug": "bouquet-di-rose-e-gigli-multicolore",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-e-Gigli-Multicolore.png",
+  "price": "€129.90",
+  "was": "€130.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-e-gigli-multicolore/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose e Gigli Multicolore"
+ },
+ {
+  "id": 98,
+  "slug": "cesto-grande-di-fiori-gigli-e-gerbere",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Cesto-Grande-di-Fiori-Gigli-e-Gerbere.jpg",
+  "price": "€129.90",
+  "was": "€135.90",
+  "link": "https://rosafiorista.shop/product/cesto-grande-di-fiori-gigli-e-gerbere/?ref=jt7tm7p5",
+  "title": "Cesto Grande di Fiori Gigli e Gerbere"
+ },
+ {
+  "id": 99,
+  "slug": "pink-rose-bouquet-for-gift-in-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Pink-Rose-Bouquet-for-Gift-in-Milano.jpg",
+  "price": "€125.99",
+  "was": "€137.99",
+  "link": "https://rosafiorista.shop/product/pink-rose-bouquet-for-gift-in-milano/?ref=jt7tm7p5",
+  "title": "Pink Rose Bouquet for Gift"
+ },
+ {
+  "id": 100,
+  "slug": "bouquet-di-girasoli-gialli",
+  "cat": "sunflowers",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Girasoli-Gialli.jpg",
+  "price": "€120.00",
+  "was": "€135.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-girasoli-gialli/?ref=jt7tm7p5",
+  "title": "Bouquet di Girasoli Gialli"
+ },
+ {
+  "id": 101,
+  "slug": "bouquet-di-tulipani-rosa-for-gift",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Tulipani-Rosa-for-gift.jpg",
+  "price": "€120.00",
+  "was": "€138.99",
+  "link": "https://rosafiorista.shop/product/bouquet-di-tulipani-rosa-for-gift/?ref=jt7tm7p5",
+  "title": "Bouquet di Tulipani Rosa for gift"
+ },
+ {
+  "id": 102,
+  "slug": "big-rose-bouquet-for-love-person-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Big-Rose-Bouquet-for-Love-Person-Gift.jpg",
+  "price": "€120.00",
+  "was": "€135.00",
+  "link": "https://rosafiorista.shop/product/big-rose-bouquet-for-love-person-gift/?ref=jt7tm7p5",
+  "title": "Big Rose Bouquet for Love Person Gift"
+ },
+ {
+  "id": 103,
+  "slug": "lovely-yello-mix-bouquet",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Lovely-Yello-Mix-Bouquet-.jpg",
+  "price": "€120.00",
+  "was": "€140.00",
+  "link": "https://rosafiorista.shop/product/lovely-yello-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Lovely Yello Mix Bouquet"
+ },
+ {
+  "id": 104,
+  "slug": "bouquet-di-rose-rosse-in-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Rosse-in-Milano.jpg",
+  "price": "€119.99",
+  "was": "€135.99",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-in-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse"
+ },
+ {
+  "id": 105,
+  "slug": "bouquet-di-rose-rosse-e-crisantemi",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-deluxe-rose-rosse-crisantemi-eucalipto-1-scaled.jpeg",
+  "price": "€119.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-e-crisantemi/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Rose Rosse, Crisantemi Rosa ed Eucalipto"
+ },
+ {
+  "id": 106,
+  "slug": "bouquet-grande-di-rose-rosse-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-di-Rose-Rosse-1.jpg",
+  "price": "€119.90",
+  "was": "€134.90",
+  "link": "https://rosafiorista.shop/product/bouquet-grande-di-rose-rosse-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Grande di Rose Rosse e Rosa con Ortensie Bianche"
+ },
+ {
+  "id": 107,
+  "slug": "bouquet-di-rose-rosse-e-corallo",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Luxury-di-Rose-Rosse-e-Rose-Bicolore-Corallo-con-Verde-Decorativo.jpg",
+  "price": "€119.90",
+  "was": "€130.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-e-corallo/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse e Corallo"
+ },
+ {
+  "id": 108,
+  "slug": "bouquet-grande-gypsophila-ed-eucalipto",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-Gypsophila-ed-Eucalipto.jpg",
+  "price": "€119.90",
+  "was": "€129.90",
+  "link": "https://rosafiorista.shop/product/bouquet-grande-gypsophila-ed-eucalipto/?ref=jt7tm7p5",
+  "title": "Bouquet Grande Gypsophila ed Eucalipto"
+ },
+ {
+  "id": 109,
+  "slug": "giant-pink-rose-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Giant-Pink-Rose-Bouquet-.jpg",
+  "price": "€110.00",
+  "was": "€120.00",
+  "link": "https://rosafiorista.shop/product/giant-pink-rose-bouquet/?ref=jt7tm7p5",
+  "title": "Giant Pink Rose Bouquet"
+ },
+ {
+  "id": 110,
+  "slug": "mix-rosa-rose-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Rosa-Rose-Bouquet.jpg",
+  "price": "€110.00",
+  "was": "€130.00",
+  "link": "https://rosafiorista.shop/product/mix-rosa-rose-bouquet/?ref=jt7tm7p5",
+  "title": "Mix Rosa Rose Bouquet"
+ },
+ {
+  "id": 111,
+  "slug": "lovely-mix-bouquet",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Lovely-Mix-Bouquet.jpg",
+  "price": "€110.00",
+  "was": "€120.00",
+  "link": "https://rosafiorista.shop/product/lovely-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Lovely Mix Bouquet"
+ },
+ {
+  "id": 112,
+  "slug": "mix-bouqute-013",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouqute-013.jpg",
+  "price": "€110.00",
+  "was": "€113.00",
+  "link": "https://rosafiorista.shop/product/mix-bouqute-013/?ref=jt7tm7p5",
+  "title": "Stunning Mix Bouqute 013"
+ },
+ {
+  "id": 113,
+  "slug": "pinkist-mix-bouquet",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Pinkist-Mix-Bouquet.jpg",
+  "price": "€110.00",
+  "was": "€135.00",
+  "link": "https://rosafiorista.shop/product/pinkist-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Pinkist Mix Bouquet"
+ },
+ {
+  "id": 114,
+  "slug": "bouquet-di-gigli-e-rose-rosa-milano",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rose-rosa-1-scaled.jpeg",
+  "price": "€109.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-e-rose-rosa-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli e Rose Rosa"
+ },
+ {
+  "id": 115,
+  "slug": "cesto-di-fiori-rosa-misti-milano",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/cesto-fiori-rosa-misti-1-scaled.jpeg",
+  "price": "€109.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/cesto-di-fiori-rosa-misti-milano/?ref=jt7tm7p5",
+  "title": "Cesto di Fiori Rosa Misti"
+ },
+ {
+  "id": 116,
+  "slug": "mix-bouqet-with-vazu",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-bouqet-with-Vazu.jpg",
+  "price": "€100.00",
+  "was": "€120.00",
+  "link": "https://rosafiorista.shop/product/mix-bouqet-with-vazu/?ref=jt7tm7p5",
+  "title": "Mix bouqet with Vazu"
+ },
+ {
+  "id": 117,
+  "slug": "colorful-rose-mix-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Colorful-Rose-Mix-Bouquet.jpg",
+  "price": "€100.00",
+  "was": "€120.00",
+  "link": "https://rosafiorista.shop/product/colorful-rose-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Colorful Rose Mix Bouquet"
+ },
+ {
+  "id": 118,
+  "slug": "bouquet-grande-di-verde-decorativo",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-verde-decorativo-1-scaled.jpeg",
+  "price": "€99.99",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-grande-di-verde-decorativo/?ref=jt7tm7p5",
+  "title": "Bouquet Grande di Verde Decorativo"
+ },
+ {
+  "id": 119,
+  "slug": "colorful-roses-bouquets-in-milan",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/colorful-roses-bouquets-1-scaled.jpeg",
+  "price": "€99.99",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/colorful-roses-bouquets-in-milan/?ref=jt7tm7p5",
+  "title": "Colorful Roses Bouquets"
+ },
+ {
+  "id": 120,
+  "slug": "bouquet-di-rose-rosse-a-gambo-lungo",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-gambo-lungo-1-scaled.jpeg",
+  "price": "€99.99",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-a-gambo-lungo/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse a Gambo Lungo"
+ },
+ {
+  "id": 121,
+  "slug": "bouquet-di-gigli-rosa-e-rose-bianche",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rosa-rose-bianche-1-scaled.jpeg",
+  "price": "€99.99",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-rosa-e-rose-bianche/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Rosa e Rose Bianche"
+ },
+ {
+  "id": 122,
+  "slug": "mazzo-di-rose-con-peluche-milano",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/mazzo-di-rose-con-peluche-Milano.jpg",
+  "price": "€99.99",
+  "was": "€110.00",
+  "link": "https://rosafiorista.shop/product/mazzo-di-rose-con-peluche-milano/?ref=jt7tm7p5",
+  "title": "Mazzo di Rose con Peluche"
+ },
+ {
+  "id": 123,
+  "slug": "bouquet-grande-di-gypsophila-mazzo",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-di-Gypsophila-Mazzo-.jpg",
+  "price": "€99.99",
+  "was": "€110.90",
+  "link": "https://rosafiorista.shop/product/bouquet-grande-di-gypsophila-mazzo/?ref=jt7tm7p5",
+  "title": "Bouquet Grande di Gypsophila Mazzo"
+ },
+ {
+  "id": 124,
+  "slug": "bouquet-di-rose-gialle-e-arancioni",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Gialle-e-Arancioni.jpg",
+  "price": "€99.99",
+  "was": "€110.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-gialle-e-arancioni/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Gialle e Arancioni"
+ },
+ {
+  "id": 125,
+  "slug": "bouquet-di-rose-rosse-20-pis",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Rosse-20-pis.jpg",
+  "price": "€99.99",
+  "was": "€129.99",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-20-pis/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse 20 pis"
+ },
+ {
+  "id": 126,
+  "slug": "flower-box-cuore-girasoli-rose-rosse",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/flower-box-cuore-girasoli-rose-rosse-1-scaled.jpeg",
+  "price": "€99.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/flower-box-cuore-girasoli-rose-rosse/?ref=jt7tm7p5",
+  "title": "Flower Box a Cuore con Girasoli e Rose"
+ },
+ {
+  "id": 127,
+  "slug": "cesto-di-rose-rosse-milano",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Cesto-di-Rose-Rosse-Milano.jpg",
+  "price": "€99.90",
+  "was": "€119.90",
+  "link": "https://rosafiorista.shop/product/cesto-di-rose-rosse-milano/?ref=jt7tm7p5",
+  "title": "Cesto di Rose Rosse"
+ },
+ {
+  "id": 128,
+  "slug": "bouquet-di-rose-lilla-e-lavanda",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Lilla-e-Lavanda-.jpg",
+  "price": "€99.90",
+  "was": "€119.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-lilla-e-lavanda/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Lilla e Lavanda"
+ },
+ {
+  "id": 129,
+  "slug": "bouquet-di-rose-rosa-e-gerbere-rosa",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Rosa-e-Gerbere-Rosa.jpg",
+  "price": "€98.99",
+  "was": "€108.99",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosa-e-gerbere-rosa/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosa e Gerbere Rosa"
+ },
+ {
+  "id": 130,
+  "slug": "white-and-red-mix-bouquert-for-gift",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/White-and-Red-Mix-Bouquert-For-Gift.jpg",
+  "price": "€95.00",
+  "was": "€105.00",
+  "link": "https://rosafiorista.shop/product/white-and-red-mix-bouquert-for-gift/?ref=jt7tm7p5",
+  "title": "White and Red Mix Bouquert For Gift"
+ },
+ {
+  "id": 131,
+  "slug": "mix-florist-bouquet-with-new-design",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Florist-Bouquet-with-new-design.jpg",
+  "price": "€92.00",
+  "was": "€115.00",
+  "link": "https://rosafiorista.shop/product/mix-florist-bouquet-with-new-design/?ref=jt7tm7p5",
+  "title": "Mix Florist Bouquet With New Design"
+ },
+ {
+  "id": 132,
+  "slug": "mix-bouquet-041",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Mix-Bouquet-041.jpg",
+  "price": "€90.00",
+  "was": "€100.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-041/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 041"
+ },
+ {
+  "id": 133,
+  "slug": "mix-bouquet-gift-for-you",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-Gift-for-You.jpg",
+  "price": "€90.00",
+  "was": "€140.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-gift-for-you/?ref=jt7tm7p5",
+  "title": "Mix Bouquet Gift for You"
+ },
+ {
+  "id": 134,
+  "slug": "mix-bouquet-036",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-036.jpg",
+  "price": "€90.00",
+  "was": "€105.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-036/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 036"
+ },
+ {
+  "id": 135,
+  "slug": "flori-di-mixto-bouquet",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Flori-Di-Mixto-Bouquet.jpg",
+  "price": "€90.00",
+  "was": "€120.00",
+  "link": "https://rosafiorista.shop/product/flori-di-mixto-bouquet/?ref=jt7tm7p5",
+  "title": "Flori Di Mixto Bouquet"
+ },
+ {
+  "id": 136,
+  "slug": "roses-bouquet-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Roses-Bouquet-for-gift.jpg",
+  "price": "€90.00",
+  "was": "€110.00",
+  "link": "https://rosafiorista.shop/product/roses-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Roses Bouquet for gift"
+ },
+ {
+  "id": 137,
+  "slug": "mix-bouquet-024",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-024-3.jpg",
+  "price": "€90.00",
+  "was": "€110.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-024/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 024"
+ },
+ {
+  "id": 138,
+  "slug": "mix-varient-bouquet",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Varient-Bouquet-.jpg",
+  "price": "€90.00",
+  "was": "€115.00",
+  "link": "https://rosafiorista.shop/product/mix-varient-bouquet/?ref=jt7tm7p5",
+  "title": "Mix Varient Bouquet"
+ },
+ {
+  "id": 139,
+  "slug": "bouquet-grande-di-gigli-rosa-e-rose",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-grande-gigli-rosa-rose-1-scaled.jpeg",
+  "price": "€89.99",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-grande-di-gigli-rosa-e-rose/?ref=jt7tm7p5",
+  "title": "Bouquet Grande di Gigli Rosa e Rose"
+ },
+ {
+  "id": 140,
+  "slug": "bouquet-di-gigli-rosa-e-bianche-milan",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rosa-bianche-1-scaled.jpeg",
+  "price": "€89.99",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-rosa-e-bianche-milan/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Rosa e Bianche"
+ },
+ {
+  "id": 141,
+  "slug": "bouquet-di-gigli-rosa-e-fiori-misti",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rosa-fiori-misti-1-scaled.jpeg",
+  "price": "€89.99",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-rosa-e-fiori-misti/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Rosa e Fiori Misti"
+ },
+ {
+  "id": 142,
+  "slug": "cesto-di-rose-rosa-e-bianche-milano",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/cesto-rose-rosa-bianche-1-scaled.jpeg",
+  "price": "€89.99",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/cesto-di-rose-rosa-e-bianche-milano/?ref=jt7tm7p5",
+  "title": "Cesto di Rose Rosa e Bianche"
+ },
+ {
+  "id": 143,
+  "slug": "bouquet-di-rose-rosse-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-Rose-Rosse-Milano-1.jpg",
+  "price": "€89.99",
+  "was": "€99.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse"
+ },
+ {
+  "id": 144,
+  "slug": "bouquet-grande-con-gypsophila-bianca",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-con-Gypsophila-Bianca.jpg",
+  "price": "€89.99",
+  "was": "€99.99",
+  "link": "https://rosafiorista.shop/product/bouquet-grande-con-gypsophila-bianca/?ref=jt7tm7p5",
+  "title": "Bouquet Grande con Gypsophila Bianca"
+ },
+ {
+  "id": 145,
+  "slug": "bouquet-di-gigli-bianche-per-compleanno",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Gigli-Bianche-per-Compleanno.jpg",
+  "price": "€89.99",
+  "was": "€99.99",
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-bianche-per-compleanno/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Bianche per Compleanno"
+ },
+ {
+  "id": 146,
+  "slug": "big-rose-bouquet-for-gift-in-milan",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Big-Rose-Bouquet-for-Gift-in-Milan.jpg",
+  "price": "€89.99",
+  "was": "€109.99",
+  "link": "https://rosafiorista.shop/product/big-rose-bouquet-for-gift-in-milan/?ref=jt7tm7p5",
+  "title": "Big Rose Bouquet for Gift"
+ },
+ {
+  "id": 147,
+  "slug": "mix-bouquet-054",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Mix-Bouquet-054.jpg",
+  "price": "€89.99",
+  "was": "€99.99",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-054/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 054"
+ },
+ {
+  "id": 148,
+  "slug": "bouquet-di-rose-rosse-con-fiori-bianchi",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-fiori-bianchi-1-scaled.jpeg",
+  "price": "€89.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-con-fiori-bianchi/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse con Fiori Bianchi"
+ },
+ {
+  "id": 149,
+  "slug": "cesto-di-rose-bianche-in-milano",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/cesto-rose-bianche-1-scaled.jpeg",
+  "price": "€89.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/cesto-di-rose-bianche-in-milano/?ref=jt7tm7p5",
+  "title": "Cesto di Rose Bianche"
+ },
+ {
+  "id": 150,
+  "slug": "bouquet-di-ortensie-blu-milano",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-deluxe-ortensie-azzurre-rose-garofani-crisantemi-1-scaled.jpeg",
+  "price": "€89.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-ortensie-blu-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Deluxe di Ortensie Azzurre, Rose, Garofani e Crisantemi"
+ },
+ {
+  "id": 151,
+  "slug": "bouquet-di-rose-viola-e-lilla-milan",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-Rose-Viola-e-Lilla-Milan.jpg",
+  "price": "€89.90",
+  "was": "€99.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-viola-e-lilla-milan/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Viola e Lilla"
+ },
+ {
+  "id": 152,
+  "slug": "bouquet-rosa-con-orsetto",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Rosa-con-Orsetto.jpg",
+  "price": "€89.90",
+  "was": "€99.90",
+  "link": "https://rosafiorista.shop/product/bouquet-rosa-con-orsetto/?ref=jt7tm7p5",
+  "title": "Bouquet Rosa con Orsetto"
+ },
+ {
+  "id": 153,
+  "slug": "bouquet-fiori-misti-eleganti-milano",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Fiori-Misti-Eleganti-Milano.jpg",
+  "price": "€89.90",
+  "was": "€99.90",
+  "link": "https://rosafiorista.shop/product/bouquet-fiori-misti-eleganti-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Fiori Misti Eleganti"
+ },
+ {
+  "id": 154,
+  "slug": "bouquet-garofani-con-confezione-nera",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Garofani-con-Confezione-Nera.jpg",
+  "price": "€89.90",
+  "was": "€99.90",
+  "link": "https://rosafiorista.shop/product/bouquet-garofani-con-confezione-nera/?ref=jt7tm7p5",
+  "title": "Bouquet Garofani con Confezione Nera"
+ },
+ {
+  "id": 155,
+  "slug": "bouquet-di-rose-rosa-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-Rose-Rosa-Milano.jpg",
+  "price": "€89.90",
+  "was": "€100.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosa-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosa"
+ },
+ {
+  "id": 156,
+  "slug": "mix-bouquet-034",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-034.jpg",
+  "price": "€89.00",
+  "was": "€100.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-034/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 034"
+ },
+ {
+  "id": 157,
+  "slug": "best-mix-bouquet-in-milano",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Best-Mix-Bouquet-in-Milano.jpg",
+  "price": "€88.00",
+  "was": "€100.00",
+  "link": "https://rosafiorista.shop/product/best-mix-bouquet-in-milano/?ref=jt7tm7p5",
+  "title": "Mix Bouquet"
+ },
+ {
+  "id": 158,
+  "slug": "gervera-bouquet",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Gervera-Bouquet.jpg",
+  "price": "€88.00",
+  "was": "€95.00",
+  "link": "https://rosafiorista.shop/product/gervera-bouquet/?ref=jt7tm7p5",
+  "title": "Gervera Bouquet"
+ },
+ {
+  "id": 159,
+  "slug": "bouquet-di-tulipani-per-lei",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Bouquet-di-Tulipani-per-Lei.jpg",
+  "price": "€85.00",
+  "was": "€100.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-tulipani-per-lei/?ref=jt7tm7p5",
+  "title": "Bouquet di Tulipani per Lei"
+ },
+ {
+  "id": 160,
+  "slug": "gift-mix-bouqet",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Gift-Mix-Bouqet.jpg",
+  "price": "€82.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/gift-mix-bouqet/?ref=jt7tm7p5",
+  "title": "Gift Mix Bouqet"
+ },
+ {
+  "id": 161,
+  "slug": "pink-rose-bouquet-25-pieces-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Pink-Rose-Bouquet-25-pieces-for-gift-.jpg",
+  "price": "€82.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/pink-rose-bouquet-25-pieces-for-gift/?ref=jt7tm7p5",
+  "title": "Pink Rose Bouquet 25 pieces for gift"
+ },
+ {
+  "id": 162,
+  "slug": "mix-bouquet-042",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Mix-Bouquet-042.jpg",
+  "price": "€80.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-042/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 042"
+ },
+ {
+  "id": 163,
+  "slug": "mix-bouquet-of-rosa",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-of-Rosa.jpg",
+  "price": "€80.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-of-rosa/?ref=jt7tm7p5",
+  "title": "Mix Bouquet of Rosa"
+ },
+ {
+  "id": 164,
+  "slug": "big-rose-bouquet-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Big-Rose-Bouquet-for-Gift.jpg",
+  "price": "€80.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/big-rose-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Big Rose Bouquet for Gift"
+ },
+ {
+  "id": 165,
+  "slug": "mix-bouquet-039",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-039.jpg",
+  "price": "€80.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-039/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 039"
+ },
+ {
+  "id": 166,
+  "slug": "bouquet-di-gerbere-rosa",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Bouquet-di-Gerbere-Rosa.jpg",
+  "price": "€80.00",
+  "was": "€110.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-gerbere-rosa/?ref=jt7tm7p5",
+  "title": "Bouquet di Gerbere Rosa"
+ },
+ {
+  "id": 167,
+  "slug": "beautiful-roses-pink-bouquet-for-love",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Beautiful-Roses-Pink-Bouquet-for-Love.jpg",
+  "price": "€80.00",
+  "was": "€100.00",
+  "link": "https://rosafiorista.shop/product/beautiful-roses-pink-bouquet-for-love/?ref=jt7tm7p5",
+  "title": "Beautiful Roses Pink Bouquet for Love"
+ },
+ {
+  "id": 168,
+  "slug": "yellow-roses-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Yellow-Roses-Bouquet.jpg",
+  "price": "€80.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/yellow-roses-bouquet/?ref=jt7tm7p5",
+  "title": "Yellow Roses Bouquet"
+ },
+ {
+  "id": 169,
+  "slug": "love-red-roses-mix-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Love-Red-Roses-Mix-Bouquet-.jpg",
+  "price": "€80.00",
+  "was": "€95.00",
+  "link": "https://rosafiorista.shop/product/love-red-roses-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Love Red Roses Mix Bouquet"
+ },
+ {
+  "id": 170,
+  "slug": "bouquet-di-rose-rosse-scure",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Rosse-Scure.jpg",
+  "price": "€79.99",
+  "was": "€96.99",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-scure/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse Scure"
+ },
+ {
+  "id": 171,
+  "slug": "bouquet-di-fiori-misti-color-pastello",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Fiori-Misti-Color-Pastello.jpg",
+  "price": "€79.99",
+  "was": "€99.99",
+  "link": "https://rosafiorista.shop/product/bouquet-di-fiori-misti-color-pastello/?ref=jt7tm7p5",
+  "title": "Bouquet di Fiori Misti Color Pastello"
+ },
+ {
+  "id": 172,
+  "slug": "rose-rosa-bouquet-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Rose-Rosa-Bouquet-Milano.jpg",
+  "price": "€79.99",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/rose-rosa-bouquet-milano/?ref=jt7tm7p5",
+  "title": "Rose Rosa Bouquet"
+ },
+ {
+  "id": 173,
+  "slug": "bouquet-di-gerbere-rosa-e-fucsia-italy",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-orchidea-bianca-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gerbere-rosa-e-fucsia-italy/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse con Orchidea Bianca"
+ },
+ {
+  "id": 174,
+  "slug": "rose-rosse-con-gigli-e-orchidea-bianca",
+  "cat": "plants",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-gigli-orchidea-bianca-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-rosse-con-gigli-e-orchidea-bianca/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse, Gigli e Orchidea Bianca"
+ },
+ {
+  "id": 175,
+  "slug": "bouquet-rose-bianche-rosa-gypsophila-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-bianche-rosa-gypsophila-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-rose-bianche-rosa-gypsophila-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Bianche e Rosa con Gypsophila"
+ },
+ {
+  "id": 176,
+  "slug": "bouquet-di-rose-rosa-e-gerbere-miste",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosa-gerbere-miste-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosa-e-gerbere-miste/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosa e Gerbere Miste"
+ },
+ {
+  "id": 177,
+  "slug": "cesto-di-rose-rosa-e-gerbere-milano",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/cesto-rose-rosa-gerbere-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/cesto-di-rose-rosa-e-gerbere-milano/?ref=jt7tm7p5",
+  "title": "Cesto di Rose Rosa e Gerbere"
+ },
+ {
+  "id": 178,
+  "slug": "composizione-di-rosa-e-rosse-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/composizione-rosa-rosse-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/composizione-di-rosa-e-rosse-milano/?ref=jt7tm7p5",
+  "title": "Composizione di Rosa e Rosse"
+ },
+ {
+  "id": 179,
+  "slug": "rose-fucsia-gerbere-garofani-crisantemi",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/rose-rosa-fucsia-bouquet-misto-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-fucsia-gerbere-garofani-crisantemi/?ref=jt7tm7p5",
+  "title": "Rose Rosa e Fucsia Bouquet Misto"
+ },
+ {
+  "id": 180,
+  "slug": "gialle-spray-rose-eucalipto-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/rose-rosse-gialle-rose-spray-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/gialle-spray-rose-eucalipto-milano/?ref=jt7tm7p5",
+  "title": "Rose Rosse e Gialle Milano con Rose Spray"
+ },
+ {
+  "id": 181,
+  "slug": "flower-box-rose-e-garofani-con-statice",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/flower-box-rose-rosse-rosa-garofani-statice-1-scaled.jpeg",
+  "price": "€79.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/flower-box-rose-e-garofani-con-statice/?ref=jt7tm7p5",
+  "title": "Flower Box di Rose Rosse, Rosa, Garofani e Statice"
+ },
+ {
+  "id": 182,
+  "slug": "bouquet-rose-rosse-elegante-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Rose-Rosse-Elegante-Milano.jpg",
+  "price": "€79.90",
+  "was": "€92.90",
+  "link": "https://rosafiorista.shop/product/bouquet-rose-rosse-elegante-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Rose Rosse Elegante"
+ },
+ {
+  "id": 183,
+  "slug": "bouquet-rosa-pastello-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Rosa-Pastello.jpg",
+  "price": "€79.90",
+  "was": "€88.90",
+  "link": "https://rosafiorista.shop/product/bouquet-rosa-pastello-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Rosa Pastello"
+ },
+ {
+  "id": 184,
+  "slug": "bouquet-grande-rosa-e-bianco-gigli",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-Rosa-e-Bianco-Gigli.jpg",
+  "price": "€79.90",
+  "was": "€84.90",
+  "link": "https://rosafiorista.shop/product/bouquet-grande-rosa-e-bianco-gigli/?ref=jt7tm7p5",
+  "title": "Bouquet Grande Rosa e Bianco Gigli"
+ },
+ {
+  "id": 185,
+  "slug": "bouquet-grande-rosa-bianco-con-gigli",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-Rosa-Bianco-con-Gigli.jpg",
+  "price": "€79.90",
+  "was": "€89.90",
+  "link": "https://rosafiorista.shop/product/bouquet-grande-rosa-bianco-con-gigli/?ref=jt7tm7p5",
+  "title": "Bouquet Grande Rosa Bianco con Gigli"
+ },
+ {
+  "id": 186,
+  "slug": "bouquet-for-gift-love-person-in-milano",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/bouquet-for-gift-love-person-in-milano.jpg",
+  "price": "€79.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/bouquet-for-gift-love-person-in-milano/?ref=jt7tm7p5",
+  "title": "Bouquet for Gift Love Person"
+ },
+ {
+  "id": 187,
+  "slug": "mix-bouquet-040",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Mix-Bouquet-040.jpg",
+  "price": "€79.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-040/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 040"
+ },
+ {
+  "id": 188,
+  "slug": "mix-bouquet-025",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-025-2.jpg",
+  "price": "€79.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-025/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 025"
+ },
+ {
+  "id": 189,
+  "slug": "bouquet-di-fiori-misti-con-ortensia-blu",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Fiori-Misti-con-Ortensia-Blu.jpg",
+  "price": "€78.90",
+  "was": "€89.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-fiori-misti-con-ortensia-blu/?ref=jt7tm7p5",
+  "title": "Bouquet di Fiori Misti con Ortensia Blu"
+ },
+ {
+  "id": 190,
+  "slug": "bouquet-di-rose-gialle-bianche-e-lilla",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Gialle-Bianche-e-Lilla.jpg",
+  "price": "€77.89",
+  "was": "€86.99",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-gialle-bianche-e-lilla/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Gialle Bianche e Lilla"
+ },
+ {
+  "id": 191,
+  "slug": "red-rosa-bouquet-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Red-Rosa-Bouquet-for-Gift.jpg",
+  "price": "€75.00",
+  "was": "€90.00",
+  "link": "https://rosafiorista.shop/product/red-rosa-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Red Rosa Bouquet for Gift"
+ },
+ {
+  "id": 192,
+  "slug": "orchidea-phalaenopsis-bianca-in-vaso",
+  "cat": "plants",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Orchidea-Phalaenopsis-Bianca-in-Vaso-1.jpg",
+  "price": "€74.99",
+  "was": "€85.00",
+  "link": "https://rosafiorista.shop/product/orchidea-phalaenopsis-bianca-in-vaso/?ref=jt7tm7p5",
+  "title": "Orchidea Phalaenopsis Bianca in Vaso"
+ },
+ {
+  "id": 193,
+  "slug": "bouquet-ortensia-e-tulipani",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Ortensia-e-Tulipani-3.jpg",
+  "price": "€74.90",
+  "was": "€87.90",
+  "link": "https://rosafiorista.shop/product/bouquet-ortensia-e-tulipani/?ref=jt7tm7p5",
+  "title": "Bouquet Ortensia e Tulipani"
+ },
+ {
+  "id": 194,
+  "slug": "bouquet-romantico-elegante-milano",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Romantico-Elegante-Milano.jpg",
+  "price": "€74.90",
+  "was": "€87.90",
+  "link": "https://rosafiorista.shop/product/bouquet-romantico-elegante-milano/?ref=jt7tm7p5",
+  "title": "Bouquet Romantico Elegante"
+ },
+ {
+  "id": 195,
+  "slug": "mazzo-romantico-elegante-milano",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Mazzo-Romantico-Elegante-Milano.jpg",
+  "price": "€74.90",
+  "was": "€89.90",
+  "link": "https://rosafiorista.shop/product/mazzo-romantico-elegante-milano/?ref=jt7tm7p5",
+  "title": "Mazzo Romantico Elegante"
+ },
+ {
+  "id": 196,
+  "slug": "red-roses-for-gift-in-milan",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Red-Roses-for-Gift-in-Milan.jpg",
+  "price": "€70.00",
+  "was": "€80.00",
+  "link": "https://rosafiorista.shop/product/red-roses-for-gift-in-milan/?ref=jt7tm7p5",
+  "title": "Red Roses for Gift"
+ },
+ {
+  "id": 197,
+  "slug": "various-item-mix-bouquet",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Various-Item-Mix-Bouquet.jpg",
+  "price": "€70.00",
+  "was": "€85.00",
+  "link": "https://rosafiorista.shop/product/various-item-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Various Item Mix Bouquet"
+ },
+ {
+  "id": 198,
+  "slug": "yellow-rose-mix-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Yellow-Rose-Mix-Bouquet.jpg",
+  "price": "€70.00",
+  "was": "€80.00",
+  "link": "https://rosafiorista.shop/product/yellow-rose-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Yellow Rose Mix Bouquet"
+ },
+ {
+  "id": 199,
+  "slug": "bouquet-grande-e-crisantemi-misti",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-e-Crisantemi-Misti.jpg",
+  "price": "€69.99",
+  "was": "€79.99",
+  "link": "https://rosafiorista.shop/product/bouquet-grande-e-crisantemi-misti/?ref=jt7tm7p5",
+  "title": "Bouquet Grande e Crisantemi Misti"
+ },
+ {
+  "id": 200,
+  "slug": "yellow-tulipani-bouquet-50-pis",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Yellow-Tulipani-Bouquet-50-pis.jpg",
+  "price": "€69.99",
+  "was": "€89.99",
+  "link": "https://rosafiorista.shop/product/yellow-tulipani-bouquet-50-pis/?ref=jt7tm7p5",
+  "title": "Yellow Tulipani Bouquet 50 pis"
+ },
+ {
+  "id": 201,
+  "slug": "bouquet-di-tulipani-milano",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-bianche-fucsia-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-tulipani-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse, Bianche e Fucsia"
+ },
+ {
+  "id": 202,
+  "slug": "bouquet-di-rose-bordeaux-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-verde-decorativo-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-bordeaux-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse con Verde Decorativo"
+ },
+ {
+  "id": 203,
+  "slug": "bouquet-di-rose-rosa-con-gipsofila",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosa-gipsofila-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosa-con-gipsofila/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosa con Gipsofila"
+ },
+ {
+  "id": 204,
+  "slug": "bouquet-rose-rosse-gigli-bianchi-milano",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-gigli-bianchi-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-rose-rosse-gigli-bianchi-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse e Gigli Bianchi Milano Rosa Fiorista"
+ },
+ {
+  "id": 205,
+  "slug": "bouquet-di-rose-e-gerbere-in-milano",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-gerbere-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-e-gerbere-in-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose e Gerbere"
+ },
+ {
+  "id": 206,
+  "slug": "bouquet-gigli-rose-fiori-misti-milano",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rose-fiori-misti-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-gigli-rose-fiori-misti-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli, Rose e Fiori Misti Milano Rosa Fiorista"
+ },
+ {
+  "id": 207,
+  "slug": "rose-rosse-ranuncoli-rosa-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/rose-rosse-ranuncoli-rosa-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-rosse-ranuncoli-rosa-milano/?ref=jt7tm7p5",
+  "title": "Rose Rosse e Ranuncoli Rosa Milano Rosa Fiorista"
+ },
+ {
+  "id": 208,
+  "slug": "rose-rosse-bordeaux-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/rose-rosse-bordeaux-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-rosse-bordeaux-milano/?ref=jt7tm7p5",
+  "title": "Rose Rosse Bordeaux Milano Elegant Rose Bouquet"
+ },
+ {
+  "id": 209,
+  "slug": "bouquet-di-fiori-misti-colorati-milano",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-fiori-misti-colorati-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-fiori-misti-colorati-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Fiori Misti Colorati"
+ },
+ {
+  "id": 210,
+  "slug": "rose-rosse-e-bianche-fucsia-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/rose-rosse-bianche-fucsia-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-rosse-e-bianche-fucsia-milano/?ref=jt7tm7p5",
+  "title": "Rose Rosse, Bianche e Fucsia Milano Elegant Bouquet"
+ },
+ {
+  "id": 211,
+  "slug": "rose-rosse-e-rosa-gypsophila-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/rose-rosse-rosa-gypsophila-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-rosse-e-rosa-gypsophila-milano/?ref=jt7tm7p5",
+  "title": "Rose Rosse e Rosa with Gypsophila"
+ },
+ {
+  "id": 212,
+  "slug": "bouquet-di-rose-bianche-e-lisianthus",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-bianche-lisianthus-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-bianche-e-lisianthus/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Bianche e Lisianthus"
+ },
+ {
+  "id": 213,
+  "slug": "rose-gerbere-bianche-lisianthus-garofani",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/rose-rosse-gerbere-bianche-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-gerbere-bianche-lisianthus-garofani/?ref=jt7tm7p5",
+  "title": "Rose Rosse e Gerbere Bianche"
+ },
+ {
+  "id": 214,
+  "slug": "gerbere-pesca-rose-crisantemi-garofani",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/gerbere-pesca-rose-crisantemi-garofani-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/gerbere-pesca-rose-crisantemi-garofani/?ref=jt7tm7p5",
+  "title": "Gerbere Rosa e Pesca Milano Mixed Flower Bouquet"
+ },
+ {
+  "id": 215,
+  "slug": "rosse-con-eucalipto-e-confezione",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-eucalipto-confezione-nera-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rosse-con-eucalipto-e-confezione/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse con Eucalipto e Confezione Nera"
+ },
+ {
+  "id": 216,
+  "slug": "bouquet-di-rose-rosse-con-eucalipto-it",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-eucalipto-confezione-blu-1-scaled.jpeg",
+  "price": "€69.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-con-eucalipto-it/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse con Eucalipto e Confezione Blu"
+ },
+ {
+  "id": 217,
+  "slug": "rose-rosa-e-bianche-con-gypsophila",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-Rose-Rosa-e-Bianche-con-Gypsophila.jpg",
+  "price": "€69.90",
+  "was": "€79.90",
+  "link": "https://rosafiorista.shop/product/rose-rosa-e-bianche-con-gypsophila/?ref=jt7tm7p5",
+  "title": "Rose Rosa e Bianche con Gypsophila"
+ },
+ {
+  "id": 218,
+  "slug": "bouquet-di-gerbere-e-garofani-milano",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/bouquet-di-gerbere-e-garofani-Milano.jpg",
+  "price": "€69.90",
+  "was": "€79.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-gerbere-e-garofani-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Gerbere e Garofani"
+ },
+ {
+  "id": 219,
+  "slug": "bouquet-gigli-e-rose",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Gigli-e-Rose.jpg",
+  "price": "€69.90",
+  "was": "€77.90",
+  "link": "https://rosafiorista.shop/product/bouquet-gigli-e-rose/?ref=jt7tm7p5",
+  "title": "Bouquet Gigli e Rose"
+ },
+ {
+  "id": 220,
+  "slug": "bouquet-elegante-di-rose-rosse",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Elegante-di-Rose-Rosse.jpg",
+  "price": "€69.90",
+  "was": "€80.00",
+  "link": "https://rosafiorista.shop/product/bouquet-elegante-di-rose-rosse/?ref=jt7tm7p5",
+  "title": "Bouquet Elegante di Rose Rosse con Confezione Nera e Fiocco Rosso"
+ },
+ {
+  "id": 221,
+  "slug": "bouquet-a-forma-di-cuore-gerbere-rosa",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-a-Forma-di-Cuore-Gerbere-Rosa.jpg",
+  "price": "€69.90",
+  "was": "€79.90",
+  "link": "https://rosafiorista.shop/product/bouquet-a-forma-di-cuore-gerbere-rosa/?ref=jt7tm7p5",
+  "title": "Bouquet a Forma di Cuore Gerbere Rosa"
+ },
+ {
+  "id": 222,
+  "slug": "bouquet-grande-di-rosa-con-gypsophila",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-di-Rosa-con-Gypsophila.jpg",
+  "price": "€69.90",
+  "was": "€77.90",
+  "link": "https://rosafiorista.shop/product/bouquet-grande-di-rosa-con-gypsophila/?ref=jt7tm7p5",
+  "title": "Bouquet Grande di Rosa con Gypsophila"
+ },
+ {
+  "id": 223,
+  "slug": "bouquet-di-20-rose-rosse-fresche",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-20-Rose-Rosse-Fresche.jpg",
+  "price": "€69.90",
+  "was": "€77.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-20-rose-rosse-fresche/?ref=jt7tm7p5",
+  "title": "Bouquet di 20 Rose Rosse Fresche"
+ },
+ {
+  "id": 224,
+  "slug": "rosa-rose-bouquet-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Rosa-Rose-Bouquet-for-gift.jpg",
+  "price": "€68.00",
+  "was": "€75.00",
+  "link": "https://rosafiorista.shop/product/rosa-rose-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Rosa Rose Bouquet for gift"
+ },
+ {
+  "id": 225,
+  "slug": "red-tulipani-bouquet-50-pis",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Red-Tulipani-Bouquet-50-pis-1.jpg",
+  "price": "€65.99",
+  "was": "€78.99",
+  "link": "https://rosafiorista.shop/product/red-tulipani-bouquet-50-pis/?ref=jt7tm7p5",
+  "title": "Red Tulipani Bouquet 50 pis"
+ },
+ {
+  "id": 226,
+  "slug": "white-rose-bouquet-for-gift-in-milan",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/White-Rose-Bouquet-for-Gift-in-Milan.jpg",
+  "price": "€65.99",
+  "was": "€75.00",
+  "link": "https://rosafiorista.shop/product/white-rose-bouquet-for-gift-in-milan/?ref=jt7tm7p5",
+  "title": "White Rose Bouquet for Gift"
+ },
+ {
+  "id": 227,
+  "slug": "white-tulipani-bouquet-50-pis",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/white-tulipani-bouquet-50-pcs-1-scaled.jpeg",
+  "price": "€65.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/white-tulipani-bouquet-50-pis/?ref=jt7tm7p5",
+  "title": "White Tulipani Bouquet 50 pis"
+ },
+ {
+  "id": 228,
+  "slug": "rose-rosa-bouquet-20-pis-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Rose-Rosa-Bouquet-20-pis-for-Gift.jpg",
+  "price": "€65.00",
+  "was": "€75.00",
+  "link": "https://rosafiorista.shop/product/rose-rosa-bouquet-20-pis-for-gift/?ref=jt7tm7p5",
+  "title": "Rose Rosa Bouquet 20 pis for Gift"
+ },
+ {
+  "id": 229,
+  "slug": "composizione-floreale-in-vaso",
+  "cat": "plants",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Composizione-floreale-in-vaso.jpg",
+  "price": "€65.00",
+  "was": "€80.00",
+  "link": "https://rosafiorista.shop/product/composizione-floreale-in-vaso/?ref=jt7tm7p5",
+  "title": "Composizione floreale in vaso"
+ },
+ {
+  "id": 230,
+  "slug": "all-colors-tulipani-available-bouquet",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/all-colors-tulipani-available-bouquet-50-pcs-1-scaled.jpeg",
+  "price": "€64.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/all-colors-tulipani-available-bouquet/?ref=jt7tm7p5",
+  "title": "All colors tulipani available Bouquet 50 pis"
+ },
+ {
+  "id": 231,
+  "slug": "bouquet-di-rose-rosse-e-gigli-rosa-milan",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-gigli-rosa-1-scaled.jpeg",
+  "price": "€64.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-e-gigli-rosa-milan/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse e Gigli Rosa"
+ },
+ {
+  "id": 232,
+  "slug": "bouquet-di-rose-rosa-e-misti-milan",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosa-misti-1-scaled.jpeg",
+  "price": "€64.30",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosa-e-misti-milan/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosa e Misti"
+ },
+ {
+  "id": 233,
+  "slug": "bouquet-di-rose-gialle-in-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-Rose-Gialle-in-MIlano.jpg",
+  "price": "€64.30",
+  "was": "€80.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-gialle-in-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Gialle"
+ },
+ {
+  "id": 234,
+  "slug": "gift-roses-bouquet-in-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Gift-Roses-Bouquet-In-Milano.jpg",
+  "price": "€64.30",
+  "was": "€75.99",
+  "link": "https://rosafiorista.shop/product/gift-roses-bouquet-in-milano/?ref=jt7tm7p5",
+  "title": "Gift Roses Bouquet In"
+ },
+ {
+  "id": 235,
+  "slug": "red-rose-bouqet-for-love-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Red-Rose-Bouqet-For-Love-Gift-.jpg",
+  "price": "€60.00",
+  "was": "€70.00",
+  "link": "https://rosafiorista.shop/product/red-rose-bouqet-for-love-gift/?ref=jt7tm7p5",
+  "title": "Red Rose Bouqet For Love Gift"
+ },
+ {
+  "id": 236,
+  "slug": "pink-mix-bouquet-for-gift",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Pink-Mix-Bouquet-for-gift-.jpg",
+  "price": "€60.00",
+  "was": "€70.00",
+  "link": "https://rosafiorista.shop/product/pink-mix-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Pink Mix Bouquet for Gift"
+ },
+ {
+  "id": 237,
+  "slug": "rosa-mix-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Rosa-Mix-Bouquet.jpg",
+  "price": "€60.00",
+  "was": "€70.00",
+  "link": "https://rosafiorista.shop/product/rosa-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Rosa Mix Bouquet"
+ },
+ {
+  "id": 238,
+  "slug": "orange-roses-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Orange-Roses-Bouquet.jpg",
+  "price": "€60.00",
+  "was": "€70.00",
+  "link": "https://rosafiorista.shop/product/orange-roses-bouquet/?ref=jt7tm7p5",
+  "title": "Orange Roses Bouquet"
+ },
+ {
+  "id": 239,
+  "slug": "rose-bouquet-for-you",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Rose-Bouquet-for-You.jpg",
+  "price": "€60.00",
+  "was": "€75.00",
+  "link": "https://rosafiorista.shop/product/rose-bouquet-for-you/?ref=jt7tm7p5",
+  "title": "Rose Bouquet for You"
+ },
+ {
+  "id": 240,
+  "slug": "roses-flores-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Roses-Flores-Bouquet.jpg",
+  "price": "€60.00",
+  "was": "€75.00",
+  "link": "https://rosafiorista.shop/product/roses-flores-bouquet/?ref=jt7tm7p5",
+  "title": "Roses Flores Bouquet"
+ },
+ {
+  "id": 241,
+  "slug": "bouquet-di-rose-e-bianche-con-gipsofila",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-bianche-gipsofila-1-scaled.jpeg",
+  "price": "€59.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-e-bianche-con-gipsofila/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose e Bianche con Gipsofila"
+ },
+ {
+  "id": 242,
+  "slug": "bouquet-di-girasoli-e-rose-rosse",
+  "cat": "sunflowers",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-girasoli-rose-rosse-1-scaled.jpeg",
+  "price": "€59.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-girasoli-e-rose-rosse/?ref=jt7tm7p5",
+  "title": "Bouquet di Girasoli e Rose Rosse"
+ },
+ {
+  "id": 243,
+  "slug": "bouquet-gerbere-lisianthus-pastello",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gerbere-lisianthus-fiori-pastello-1-scaled.jpeg",
+  "price": "€59.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-gerbere-lisianthus-pastello/?ref=jt7tm7p5",
+  "title": "Bouquet di Gerbere Lisianthus e Fiori Pastello"
+ },
+ {
+  "id": 244,
+  "slug": "bouquet-rosa-con-gigli-e-gerbere",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rosa-gigli-gerbere-1-scaled.jpeg",
+  "price": "€59.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-rosa-con-gigli-e-gerbere/?ref=jt7tm7p5",
+  "title": "Bouquet Rosa con Gigli e Gerbere"
+ },
+ {
+  "id": 245,
+  "slug": "bouquet-di-gigli-rosa-rose-e-lisianthus",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rosa-rose-lisianthus-1-scaled.jpeg",
+  "price": "€59.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-rosa-rose-e-lisianthus/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Rosa, Rose e Lisianthus"
+ },
+ {
+  "id": 246,
+  "slug": "rose-rosa-e-gerbere-milano",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/rose-rosa-gerbere-1-scaled.jpeg",
+  "price": "€59.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-rosa-e-gerbere-milano/?ref=jt7tm7p5",
+  "title": "Rose Rosa e Gerbere Milano Mixed Flower Bouquet"
+ },
+ {
+  "id": 247,
+  "slug": "gerbere-tulipani-rose-garofani-eucalipto",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/gerbere-tulipani-rose-garofani-1-scaled.jpeg",
+  "price": "€59.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/gerbere-tulipani-rose-garofani-eucalipto/?ref=jt7tm7p5",
+  "title": "Gerbere Rosa e Tulipani Milano Rose e Garofani"
+ },
+ {
+  "id": 248,
+  "slug": "rose-rosse-e-fucsia-con-statice",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-fucsia-statice-gypsophila-eucalipto-1-scaled.jpeg",
+  "price": "€59.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-rosse-e-fucsia-con-statice/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse e Fucsia con Statice, Gypsophila ed Eucalipto"
+ },
+ {
+  "id": 249,
+  "slug": "rose-rosa-e-fucsia-con-gypsophila-rosa",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-Rose-Rosa-e-Fucsia-con-Gypsophila-Rosadi-Rose-Rosa-e-Bianche-con-Gypsophila.jpg",
+  "price": "€59.90",
+  "was": "€69.90",
+  "link": "https://rosafiorista.shop/product/rose-rosa-e-fucsia-con-gypsophila-rosa/?ref=jt7tm7p5",
+  "title": "Rose Rosa e Fucsia con Gypsophila Rosa"
+ },
+ {
+  "id": 250,
+  "slug": "bouquet-di-rose-bianche-e-rosa-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/bouquet-di-rose-bianche-e-rosa-Milano.jpg",
+  "price": "€59.90",
+  "was": "€69.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-bianche-e-rosa-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Bianche e Rosa"
+ },
+ {
+  "id": 251,
+  "slug": "bouquet-di-rose-rosse-e-bianche-in-italy",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Rosse-e-Bianche.jpg",
+  "price": "€59.90",
+  "was": "€69.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-e-bianche-in-italy/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse e Bianche in Italy"
+ },
+ {
+  "id": 252,
+  "slug": "bouquet-di-rosse-e-bianche-milan-italy",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rosse-e-Bianche.jpg",
+  "price": "€59.90",
+  "was": "€73.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rosse-e-bianche-milan-italy/?ref=jt7tm7p5",
+  "title": "Bouquet di Rosse e Bianche Milan Italy"
+ },
+ {
+  "id": 253,
+  "slug": "bouquet-di-fiori-rosa-con-palloncini",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Gerbere-Gigli-Rosa-e-Rose-Bianche-con-Palloncini-.jpg",
+  "price": "€59.90",
+  "was": "€75.50",
+  "link": "https://rosafiorista.shop/product/bouquet-di-fiori-rosa-con-palloncini/?ref=jt7tm7p5",
+  "title": "Bouquet di Fiori Rosa con Palloncini"
+ },
+ {
+  "id": 254,
+  "slug": "bouquet-di-rose-rosa-gerbere-e-ortensie",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Rosa-Gerbere-e-Ortensie.jpg",
+  "price": "€59.90",
+  "was": "€77.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosa-gerbere-e-ortensie/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosa Gerbere e Ortensie"
+ },
+ {
+  "id": 255,
+  "slug": "mix-bouquet-for-home-decor",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Mix-Bouquet-for-Home-decor.jpg",
+  "price": "€59.00",
+  "was": "€69.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-for-home-decor/?ref=jt7tm7p5",
+  "title": "Mix Bouquet for Home decor"
+ },
+ {
+  "id": 256,
+  "slug": "mixed-bouquet-for-gift-in-milan",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Mixed-Bouquet-for-Gift-in-Milan.jpg",
+  "price": "€59.00",
+  "was": "€69.00",
+  "link": "https://rosafiorista.shop/product/mixed-bouquet-for-gift-in-milan/?ref=jt7tm7p5",
+  "title": "Mixed Bouquet for Gift"
+ },
+ {
+  "id": 257,
+  "slug": "mix-bouquet-037",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Bouquet-037.jpg",
+  "price": "€59.00",
+  "was": "€65.00",
+  "link": "https://rosafiorista.shop/product/mix-bouquet-037/?ref=jt7tm7p5",
+  "title": "Mix Bouquet 037"
+ },
+ {
+  "id": 258,
+  "slug": "light-pink-rose-bouquet-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Light-Pink-Rose-Bouquet-for-Gift.jpg",
+  "price": "€58.00",
+  "was": "€68.00",
+  "link": "https://rosafiorista.shop/product/light-pink-rose-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Light Pink Rose Bouquet for Gift"
+ },
+ {
+  "id": 259,
+  "slug": "pink-rose-bouquet-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Pink-Rose-Bouquet-Milano.jpg",
+  "price": "€56.99",
+  "was": "€72.99",
+  "link": "https://rosafiorista.shop/product/pink-rose-bouquet-milano/?ref=jt7tm7p5",
+  "title": "Pink Rose Bouquet"
+ },
+ {
+  "id": 260,
+  "slug": "mix-rose-bouquet-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Mix-Rose-Bouquet-for-Gift.jpg",
+  "price": "€55.00",
+  "was": "€65.00",
+  "link": "https://rosafiorista.shop/product/mix-rose-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Mix Rose Bouquet for Gift"
+ },
+ {
+  "id": 261,
+  "slug": "bouquet-di-gigli-rosa-e-rose-miste",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rosa-rose-miste-1-scaled.jpeg",
+  "price": "€54.99",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-rosa-e-rose-miste/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Rosa e Rose Miste"
+ },
+ {
+  "id": 262,
+  "slug": "bouquet-di-rosso-rosa-delicato",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rosso-rosa-delicato-1-scaled.jpeg",
+  "price": "€54.99",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rosso-rosa-delicato/?ref=jt7tm7p5",
+  "title": "Bouquet di Rosso Rosa Delicato"
+ },
+ {
+  "id": 263,
+  "slug": "rose-bicolore-gypsophila-eucalipto",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-5-Rose-Bicolore-con-Gypsophila-ed-Eucalipto-wrapped-in-pink-paper-with-eucalyptus-greenery.jpg",
+  "price": "€54.90",
+  "was": "€64.90",
+  "link": "https://rosafiorista.shop/product/rose-bicolore-gypsophila-eucalipto/?ref=jt7tm7p5",
+  "title": "Rose Bicolore, Gypsophila e Eucalipto"
+ },
+ {
+  "id": 264,
+  "slug": "bouquet-di-rose-rosse-con-margherite",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-margherite-1-scaled.jpeg",
+  "price": "€52.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-con-margherite/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse Con Margherite"
+ },
+ {
+  "id": 265,
+  "slug": "tulipani-mix-color-bouquert",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Tulipani-Mix-Color-Bouquert-.jpg",
+  "price": "€50.00",
+  "was": "€60.00",
+  "link": "https://rosafiorista.shop/product/tulipani-mix-color-bouquert/?ref=jt7tm7p5",
+  "title": "Tulipani Mix Color Bouquert"
+ },
+ {
+  "id": 266,
+  "slug": "red-bouquet-for-gift",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Red-Bouquet-for-Gift.jpg",
+  "price": "€50.00",
+  "was": "€60.00",
+  "link": "https://rosafiorista.shop/product/red-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Red Bouquet for Gift"
+ },
+ {
+  "id": 267,
+  "slug": "bouqute-di-mixto",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Bouqute-Di-Mixto-.jpg",
+  "price": "€50.00",
+  "was": "€65.00",
+  "link": "https://rosafiorista.shop/product/bouqute-di-mixto/?ref=jt7tm7p5",
+  "title": "Bouqute Di Mixto"
+ },
+ {
+  "id": 268,
+  "slug": "tulipani-assortiti",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Tulipani-Assortiti-E1-al-Pezzo-50-Pezzi-E50.jpg",
+  "price": "€50.00",
+  "was": "€60.00",
+  "link": "https://rosafiorista.shop/product/tulipani-assortiti/?ref=jt7tm7p5",
+  "title": "Tulipani Assortiti"
+ },
+ {
+  "id": 269,
+  "slug": "tulipani-rosa-bianchi-milano",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Tulipani.jpeg",
+  "price": "€50.00",
+  "was": "€75.00",
+  "link": "https://rosafiorista.shop/product/tulipani-rosa-bianchi-milano/?ref=jt7tm7p5",
+  "title": "Tulipani Rosa e Bianchi"
+ },
+ {
+  "id": 270,
+  "slug": "composizione-san-valentino",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Composizione-San-Valentino-50-Pezzi.jpg",
+  "price": "€50.00",
+  "was": "€85.00",
+  "link": "https://rosafiorista.shop/product/composizione-san-valentino/?ref=jt7tm7p5",
+  "title": "Composizione San Valentino"
+ },
+ {
+  "id": 271,
+  "slug": "bouquet-di-gigli-bianchi-e-gerbere-rosa",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-bianchi-gerbere-rosa-1-scaled.jpeg",
+  "price": "€49.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-bianchi-e-gerbere-rosa/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Bianchi e Gerbere Rosa"
+ },
+ {
+  "id": 272,
+  "slug": "rose-colorate-lisianthus-garofani-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-colorate-lisianthus-garofani-1-scaled.jpeg",
+  "price": "€49.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/rose-colorate-lisianthus-garofani-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Colorate Lisianthus e Garofani"
+ },
+ {
+  "id": 273,
+  "slug": "bouquet-di-gigli-bianchi-gerbere-milan",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-bianchi-gerbere-1-scaled.jpeg",
+  "price": "€49.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-bianchi-gerbere-milan/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Bianchi Gerbere"
+ },
+ {
+  "id": 274,
+  "slug": "bouquet-di-tulipani-bianchi-e-rosa-rossa",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-tulipani-bianchi-rosa-rossa-1-scaled.jpeg",
+  "price": "€49.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-tulipani-bianchi-e-rosa-rossa/?ref=jt7tm7p5",
+  "title": "Bouquet di Tulipani Bianchi e Rosa Rossa"
+ },
+ {
+  "id": 275,
+  "slug": "gigli-gialli-con-rose-e-fiori-misti",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-gialli-rose-fiori-misti-1-scaled.jpeg",
+  "price": "€49.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/gigli-gialli-con-rose-e-fiori-misti/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Gialli, Rose e Fiori Misti"
+ },
+ {
+  "id": 276,
+  "slug": "bouquet-di-rose-rosse-e-orchidea-bianca",
+  "cat": "plants",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-rose-rosse-orchidea-bianca-1-scaled.jpeg",
+  "price": "€49.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosse-e-orchidea-bianca/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosse e Orchidea Bianca"
+ },
+ {
+  "id": 277,
+  "slug": "bouquet-di-tulipani-multicolore-e-rose",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-tulipani-multicolore-rose-1-scaled.jpeg",
+  "price": "€49.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-tulipani-multicolore-e-rose/?ref=jt7tm7p5",
+  "title": "Bouquet di Tulipani Multicolore e Rose Rosse"
+ },
+ {
+  "id": 278,
+  "slug": "gerbere-garofani-crisantemi-eucalipto",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/gerbere-rosa-garofani-eucalipto-1-scaled.jpeg",
+  "price": "€49.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/gerbere-garofani-crisantemi-eucalipto/?ref=jt7tm7p5",
+  "title": "Gerbere Rosa Milano with Carnations and Eucalyptus"
+ },
+ {
+  "id": 279,
+  "slug": "bouquet-di-rose-rosa-e-fiori-misti",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-Rose-Rosa-e-Fiori-Misti.jpg",
+  "price": "€49.90",
+  "was": "€67.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosa-e-fiori-misti/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosa e Fiori Misti"
+ },
+ {
+  "id": 280,
+  "slug": "rosa-e-bianche-gerbere-e-margherite",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Rose-Rosa-e-Bianche.jpg",
+  "price": "€49.90",
+  "was": "€60.90",
+  "link": "https://rosafiorista.shop/product/rosa-e-bianche-gerbere-e-margherite/?ref=jt7tm7p5",
+  "title": "Rosa e Bianche, Gerbere e Margherite"
+ },
+ {
+  "id": 281,
+  "slug": "bouquet-rose-gerbere-pesca-e-lisianthus",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Rosa-Gerbere-Pesca-e-Lisianthus-Bianchi-.jpg",
+  "price": "€49.90",
+  "was": "€60.90",
+  "link": "https://rosafiorista.shop/product/bouquet-rose-gerbere-pesca-e-lisianthus/?ref=jt7tm7p5",
+  "title": "Bouquet Rose, Gerbere Pesca e Lisianthus"
+ },
+ {
+  "id": 282,
+  "slug": "white-rose-and-mix-bouquet",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/White-Rose-and-Mix-Bouquet.jpg",
+  "price": "€48.99",
+  "was": "€55.99",
+  "link": "https://rosafiorista.shop/product/white-rose-and-mix-bouquet/?ref=jt7tm7p5",
+  "title": "White Rose and Mix Bouquet"
+ },
+ {
+  "id": 283,
+  "slug": "rose-bouquet-for-gift",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Rose-Bouquet-for-gift.jpg",
+  "price": "€48.00",
+  "was": "€55.00",
+  "link": "https://rosafiorista.shop/product/rose-bouquet-for-gift/?ref=jt7tm7p5",
+  "title": "Rose Bouquet for gift"
+ },
+ {
+  "id": 284,
+  "slug": "bridal-white-bouquet",
+  "cat": "wedding",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Bridal-White-Bouquet.jpg",
+  "price": "€45.00",
+  "was": "€60.00",
+  "link": "https://rosafiorista.shop/product/bridal-white-bouquet/?ref=jt7tm7p5",
+  "title": "Bridal White Bouquet"
+ },
+ {
+  "id": 285,
+  "slug": "bouquet-di-tulipani-bianchi",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Bouquet-di-Tulipani-Bianchi.jpg",
+  "price": "€45.00",
+  "was": "€50.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-tulipani-bianchi/?ref=jt7tm7p5",
+  "title": "Bouquet di Tulipani Bianchi"
+ },
+ {
+  "id": 286,
+  "slug": "mazzo-di-rose-rosse-con-verde-milano",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rosa-fiori-misti-1-scaled.jpeg",
+  "price": "€44.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/mazzo-di-rose-rosse-con-verde-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Rosa e Fiori Misti"
+ },
+ {
+  "id": 287,
+  "slug": "bouquet-di-fiori-misti-milano-italy",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gerbere-rosa-fucsia-rose-1-scaled.jpeg",
+  "price": "€44.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-fiori-misti-milano-italy/?ref=jt7tm7p5",
+  "title": "Bouquet di Gerbere Rosa e Fucsia con Rose"
+ },
+ {
+  "id": 288,
+  "slug": "flower-box-con-orchidee-milano",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rosa-rose-gerbere-1-scaled.jpeg",
+  "price": "€44.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/flower-box-con-orchidee-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Rosa, Rose e Gerbere"
+ },
+ {
+  "id": 289,
+  "slug": "bouquet-gerbere-con-rose-e-alstroemerie",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gerbere-rose-alstroemerie-1-scaled.jpeg",
+  "price": "€44.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-gerbere-con-rose-e-alstroemerie/?ref=jt7tm7p5",
+  "title": "Bouquet di Gerbere, Rose e Alstroemerie"
+ },
+ {
+  "id": 290,
+  "slug": "bouquet-di-gigli-e-rose-in-milano",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rose-1-scaled.jpeg",
+  "price": "€44.89",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-e-rose-in-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli e Rose"
+ },
+ {
+  "id": 291,
+  "slug": "red-rose-bouquet-in-milan",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Red-Rose-Bouquet-in-Milan.jpg",
+  "price": "€40.00",
+  "was": "€50.00",
+  "link": "https://rosafiorista.shop/product/red-rose-bouquet-in-milan/?ref=jt7tm7p5",
+  "title": "Red Rose Bouquet"
+ },
+ {
+  "id": 292,
+  "slug": "bouquet-di-gigli-bianchi-vintage",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-bianchi-vintage-1-scaled.jpeg",
+  "price": "€39.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-bianchi-vintage/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Bianchi Vintage"
+ },
+ {
+  "id": 293,
+  "slug": "flower-box-con-gigli-milano",
+  "cat": "gifts",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rosa-rose-margherite-1-scaled.jpeg",
+  "price": "€39.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/flower-box-con-gigli-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Rosa, Rose e Margherite"
+ },
+ {
+  "id": 294,
+  "slug": "bouquet-di-gerbere-e-rose-rosa-pastello",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gerbere-rose-rosa-pastello-1-scaled.jpeg",
+  "price": "€39.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gerbere-e-rose-rosa-pastello/?ref=jt7tm7p5",
+  "title": "Bouquet di Gerbere e Rose Rosa Pastello"
+ },
+ {
+  "id": 295,
+  "slug": "gerbere-rosa-pesca-milano",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-5-gerbere-rosa-pesca-statice-crisantemi-1-scaled.jpeg",
+  "price": "€39.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/gerbere-rosa-pesca-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di 5 Gerbere Rosa Pesca con Statice e Crisantemi"
+ },
+ {
+  "id": 296,
+  "slug": "bouquet-romantico-di-rose-rosse-2",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-romantico-rose-rosse-1-scaled.jpeg",
+  "price": "€39.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-romantico-di-rose-rosse-2/?ref=jt7tm7p5",
+  "title": "(no title)"
+ },
+ {
+  "id": 297,
+  "slug": "garofani-rosa-margheritine-bianche",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/garofani-rosa-corallo-margheritine-bianche-1-scaled.jpeg",
+  "price": "€39.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/garofani-rosa-margheritine-bianche/?ref=jt7tm7p5",
+  "title": "Bouquet di Garofani Rosa Corallo e Margheritine Bianche"
+ },
+ {
+  "id": 298,
+  "slug": "bouquet-gigli-bianchi-rose-rosa-garofani",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Gigli-Bianchi-Rose-Rosa-e-Garofani.jpg",
+  "price": "€39.90",
+  "was": "€49.90",
+  "link": "https://rosafiorista.shop/product/bouquet-gigli-bianchi-rose-rosa-garofani/?ref=jt7tm7p5",
+  "title": "Bouquet Gigli Bianchi, Rose Rosa, Garofani"
+ },
+ {
+  "id": 299,
+  "slug": "bouquet-di-rose-rosa-e-gypsophila-rosa",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Rosa-e-Gypsophila-Rosa.jpg",
+  "price": "€39.90",
+  "was": "€50.00",
+  "link": "https://rosafiorista.shop/product/bouquet-di-rose-rosa-e-gypsophila-rosa/?ref=jt7tm7p5",
+  "title": "Bouquet di Rose Rosa e Gypsophila Rosa"
+ },
+ {
+  "id": 300,
+  "slug": "bouquet-rose-rosa-gerbere-e-lisianthus",
+  "cat": "gerbera",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Rosa-Gerbere-e-Lisianthus-.jpg",
+  "price": "€39.90",
+  "was": "€50.00",
+  "link": "https://rosafiorista.shop/product/bouquet-rose-rosa-gerbere-e-lisianthus/?ref=jt7tm7p5",
+  "title": "Bouquet Rose Rosa, Gerbere e Lisianthus"
+ },
+ {
+  "id": 301,
+  "slug": "bouquet-di-6-rose-rosse-e-1-rosa-gialla",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-6-Rose-Rosse-e-1-Rosa-Gialla.jpg",
+  "price": "€39.90",
+  "was": "€49.90",
+  "link": "https://rosafiorista.shop/product/bouquet-di-6-rose-rosse-e-1-rosa-gialla/?ref=jt7tm7p5",
+  "title": "Bouquet di 6 Rose Rosse e 1 Rosa Gialla"
+ },
+ {
+  "id": 302,
+  "slug": "tulipani-bouquet-for-gift-25-pis",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Tulipani-Bouquet-for-Gift-25-pis.jpg",
+  "price": "€39.90",
+  "was": "€47.90",
+  "link": "https://rosafiorista.shop/product/tulipani-bouquet-for-gift-25-pis/?ref=jt7tm7p5",
+  "title": "Tulipani Bouquet for Gift 25 pis"
+ },
+ {
+  "id": 303,
+  "slug": "pianta-fiorita-da-interno-e-da-balcone",
+  "cat": "plants",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Pianta-Fiorita-da-Interno-e-da-Balcone.jpg",
+  "price": "€37.90",
+  "was": "€45.99",
+  "link": "https://rosafiorista.shop/product/pianta-fiorita-da-interno-e-da-balcone/?ref=jt7tm7p5",
+  "title": "Ciclamino in Vaso Colorato"
+ },
+ {
+  "id": 304,
+  "slug": "red-rose-bouquet-for-gift-in-milan",
+  "cat": "roses",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Red-Rose-Bouquet-for-gift-in-Milan.jpg",
+  "price": "€35.00",
+  "was": "€40.00",
+  "link": "https://rosafiorista.shop/product/red-rose-bouquet-for-gift-in-milan/?ref=jt7tm7p5",
+  "title": "Red Rose Bouquet for gift"
+ },
+ {
+  "id": 305,
+  "slug": "bouquet-di-gigli-rosa-in-milano",
+  "cat": "lilies",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2025/11/bouquet-gigli-rosa-1-scaled.jpeg",
+  "price": "€34.90",
+  "was": null,
+  "link": "https://rosafiorista.shop/product/bouquet-di-gigli-rosa-in-milano/?ref=jt7tm7p5",
+  "title": "Bouquet di Gigli Rosa"
+ },
+ {
+  "id": 306,
+  "slug": "blue-and-rosa-tulipani",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Blue-and-Rosa-Tulipani.jpg",
+  "price": "€30.00",
+  "was": "€50.00",
+  "link": "https://rosafiorista.shop/product/blue-and-rosa-tulipani/?ref=jt7tm7p5",
+  "title": "Blue and Rosa Tulipani"
+ },
+ {
+  "id": 307,
+  "slug": "best-tulips-for-a-gift-in-milano",
+  "cat": "tulips",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/10/Best-Tulips-for-a-Gift-in-Milano.jpg",
+  "price": "€29.99",
+  "was": "€35.00",
+  "link": "https://rosafiorista.shop/product/best-tulips-for-a-gift-in-milano/?ref=jt7tm7p5",
+  "title": "Tulips for a Gift"
+ },
+ {
+  "id": 308,
+  "slug": "cute-small-mix-bouquet",
+  "cat": "mix",
+  "img": "https://rosafiorista.shop/wp-content/uploads/2026/11/Cute-Small-Mix-Bouquet.jpg",
+  "price": "€24.99",
+  "was": "€34.99",
+  "link": "https://rosafiorista.shop/product/cute-small-mix-bouquet/?ref=jt7tm7p5",
+  "title": "Cute Small Mix Bouquet"
+ }
+];
+
+
+const CAT_ORDER = ["all", "christmas", "roses", "lilies", "tulips", "sunflowers", "gerbera", "luxury", "gifts", "plants", "wedding", "mix"];
+const CAT_LABELS = {"all": {"en": "All Flowers", "it": "Tutti i Fiori", "de": "Alle Blumen", "fr": "Toutes les Fleurs", "es": "Todas las Flores"}, "christmas": {"en": "Christmas", "it": "Natale", "de": "Weihnachten", "fr": "Noël", "es": "Navidad"}, "roses": {"en": "Roses", "it": "Rose", "de": "Rosen", "fr": "Roses", "es": "Rosas"}, "lilies": {"en": "Lilies", "it": "Gigli", "de": "Lilien", "fr": "Lys", "es": "Lirios"}, "tulips": {"en": "Tulips", "it": "Tulipani", "de": "Tulpen", "fr": "Tulipes", "es": "Tulipanes"}, "sunflowers": {"en": "Sunflowers", "it": "Girasoli", "de": "Sonnenblumen", "fr": "Tournesols", "es": "Girasoles"}, "gerbera": {"en": "Gerberas", "it": "Gerbere", "de": "Gerbera", "fr": "Gerberas", "es": "Gerberas"}, "luxury": {"en": "Luxury", "it": "Lusso", "de": "Luxus", "fr": "Luxe", "es": "Lujo"}, "gifts": {"en": "Gift Boxes & Hearts", "it": "Box e Cuori", "de": "Geschenkboxen & Herzen", "fr": "Coffrets & Cœurs", "es": "Cajas y Corazones"}, "plants": {"en": "Plants & Orchids", "it": "Piante e Orchidee", "de": "Pflanzen & Orchideen", "fr": "Plantes & Orchidées", "es": "Plantas y Orquídeas"}, "wedding": {"en": "Wedding & Laurea", "it": "Matrimoni e Laurea", "de": "Hochzeit & Abschluss", "fr": "Mariage & Diplômes", "es": "Bodas y Graduación"}, "mix": {"en": "Mixed Bouquets", "it": "Bouquet Misti", "de": "Gemischte Sträuße", "fr": "Bouquets Variés", "es": "Ramos Mixtos"}};
+const CAT_TEXT = {"roses": {"en": "Fresh roses, hand-tied with care — the timeless gift that says what words cannot.", "it": "Rose fresche legate a mano con cura: il regalo senza tempo che dice ciò che le parole non sanno dire.", "de": "Frische Rosen, mit Sorgfalt von Hand gebunden — das zeitlose Geschenk, das sagt, was Worte nicht können.", "fr": "Des roses fraîches, liées à la main avec soin — le cadeau intemporel qui dit ce que les mots ne peuvent pas.", "es": "Rosas frescas atadas a mano con cariño: el regalo atemporal que dice lo que las palabras no pueden."}, "lilies": {"en": "Elegant lilies in full bloom — graceful, fragrant and unforgettable.", "it": "Gigli eleganti in piena fioritura: graziosi, profumati e indimenticabili.", "de": "Elegante Lilien in voller Blüte — anmutig, duftend und unvergesslich.", "fr": "Des lys élégants en pleine floraison — gracieux, parfumés et inoubliables.", "es": "Lirios elegantes en plena floración: gráciles, fragantes e inolvidables."}, "tulips": {"en": "Cheerful tulips in bright colours — a little springtime in a bouquet.", "it": "Tulipani allegri dai colori vivaci: un po' di primavera in un bouquet.", "de": "Fröhliche Tulpen in leuchtenden Farben — ein bisschen Frühling im Strauß.", "fr": "Des tulipes joyeuses aux couleurs vives — un peu de printemps en bouquet.", "es": "Tulipanes alegres de colores vivos: un poco de primavera en un ramo."}, "sunflowers": {"en": "Golden sunflowers that bring instant sunshine and a big smile.", "it": "Girasoli dorati che portano subito il sole e un grande sorriso.", "de": "Goldene Sonnenblumen, die sofort Sonne und ein großes Lächeln bringen.", "fr": "Des tournesols dorés qui apportent aussitôt le soleil et un grand sourire.", "es": "Girasoles dorados que traen al instante el sol y una gran sonrisa."}, "gerbera": {"en": "Bright, joyful gerberas — pure happiness in flower form.", "it": "Gerbere luminose e gioiose: pura felicità in forma di fiore.", "de": "Leuchtende, fröhliche Gerbera — pure Freude in Blumenform.", "fr": "Des gerberas lumineux et joyeux — du bonheur pur en forme de fleurs.", "es": "Gerberas luminosas y alegres: felicidad pura en forma de flor."}, "luxury": {"en": "A grand, luxurious arrangement made to leave them speechless.", "it": "Una composizione grande e lussuosa, fatta per lasciare senza parole.", "de": "Ein großes, luxuriöses Arrangement, das sprachlos macht.", "fr": "Une composition grande et luxueuse, faite pour laisser sans voix.", "es": "Un arreglo grande y lujoso, hecho para dejar sin palabras."}, "gifts": {"en": "Flowers presented in a beautiful gift box — ready to wow at first sight.", "it": "Fiori presentati in una bellissima scatola regalo: pronti a stupire al primo sguardo.", "de": "Blumen in einer wunderschönen Geschenkbox — bereit, auf den ersten Blick zu begeistern.", "fr": "Des fleurs présentées dans un magnifique coffret cadeau — prêtes à éblouir au premier regard.", "es": "Flores presentadas en una hermosa caja de regalo: listas para deslumbrar a primera vista."}, "plants": {"en": "A living gift that keeps growing — beauty that lasts far beyond the day.", "it": "Un regalo vivo che continua a crescere: una bellezza che dura molto oltre il giorno.", "de": "Ein lebendiges Geschenk, das weiterwächst — Schönheit, die weit über den Tag hinaus bleibt.", "fr": "Un cadeau vivant qui continue de grandir — une beauté qui dure bien au-delà du jour.", "es": "Un regalo vivo que sigue creciendo: una belleza que dura mucho más allá del día."}, "wedding": {"en": "Elegant flowers for weddings, graduations and unforgettable celebrations.", "it": "Fiori eleganti per matrimoni, lauree e celebrazioni indimenticabili.", "de": "Elegante Blumen für Hochzeiten, Abschlüsse und unvergessliche Feiern.", "fr": "Des fleurs élégantes pour mariages, remises de diplômes et célébrations inoubliables.", "es": "Flores elegantes para bodas, graduaciones y celebraciones inolvidables."}, "christmas": {"en": "Festive flowers and greenery to make the season warm and bright.", "it": "Fiori e verde festivo per rendere la stagione calda e luminosa.", "de": "Festliche Blumen und Grün, die die Saison warm und hell machen.", "fr": "Des fleurs et de la verdure festives pour rendre la saison chaude et lumineuse.", "es": "Flores y verde festivo para hacer la temporada cálida y luminosa."}, "mix": {"en": "A joyful mix of fresh seasonal flowers, arranged by hand with love.", "it": "Un mix gioioso di fiori freschi di stagione, composto a mano con amore.", "de": "Eine fröhliche Mischung frischer Saisonblumen, von Hand mit Liebe arrangiert.", "fr": "Un mélange joyeux de fleurs fraîches de saison, composé à la main avec amour.", "es": "Una mezcla alegre de flores frescas de temporada, compuesta a mano con amor."}};
+const UI_STRINGS = {"en": {"searchPh": "Search roses, tulips, lilies…", "loadMore": "Show More Flowers", "count": "{n} flowers", "none": "No flowers match your search — try another word."}, "it": {"searchPh": "Cerca rose, tulipani, gigli…", "loadMore": "Mostra Altri Fiori", "count": "{n} fiori", "none": "Nessun fiore corrisponde alla ricerca: prova un'altra parola."}, "de": {"searchPh": "Rosen, Tulpen, Lilien suchen…", "loadMore": "Mehr Blumen Anzeigen", "count": "{n} Blumen", "none": "Keine Blumen für diese Suche — versuch ein anderes Wort."}, "fr": {"searchPh": "Rechercher roses, tulipes, lys…", "loadMore": "Voir Plus de Fleurs", "count": "{n} fleurs", "none": "Aucune fleur pour cette recherche — essayez un autre mot."}, "es": {"searchPh": "Buscar rosas, tulipanes, lirios…", "loadMore": "Ver Más Flores", "count": "{n} flores", "none": "Ninguna flor coincide con tu búsqueda: prueba otra palabra."}};
+const COUNTRY_KEYS = ["italy","usa","uk","canada","australia","germany","france","spain","europe"];
+const OCCASION_KEYS = ["christmas","newyear","roseday","kissday","loveday"];
+
+/* Occasion engine: each season switches ON before its day arrives.
+   christmas: Dec 1–26 · newyear: Dec 27 – Jan 6 · roseday: Feb 3–7 (Rose Day, Feb 7)
+   loveday: Feb 8–11 & Feb 14, plus the late-January lead-in · kissday: Feb 12–13 (Kiss Day, Feb 13)
+   Outside every window the campaign default (christmas) is shown. */
+function getOccasion() {
+  if (OCCASION_KEYS.includes(PREVIEW_OCCASION)) return PREVIEW_OCCASION;
+  const now = new Date();
+  const m = now.getMonth() + 1;
+  const d = now.getDate();
+  if ((m === 12 && d >= 27) || (m === 1 && d <= 6)) return "newyear";
+  if (m === 12) return "christmas";
+  if (m === 2) {
+    if (d >= 3 && d <= 7) return "roseday";
+    if (d === 12 || d === 13) return "kissday";
+    if (d >= 8 && d <= 14) return "loveday";
+    return "loveday";
+  }
+  if (m === 1 && d > 6) return "loveday";
+  return "christmas";
+}
+
+function productLink(p) {
+  return (p.link && String(p.link).trim()) ? p.link : DEFAULT_AFFILIATE_LINK;
+}
+
+const I18N = {
+  en: {
+    nav: ["Christmas", "New Year", "Birthdays", "Anniversaries", "Valentine's"],
+    heroChip: "🌹 Fresh · Hand-Delivered",
+    heroStarsText: "Rated by real customers",
+    deliveryStrip: "🌍 Delivery available in: Italy · All of Europe · USA · UK · Canada · Australia",
+    cd: { text: "⏰ Only {days} days left until {occasion} — order now for on-time delivery", today: "⏰ It's today! Order now for last-minute delivery", names: { christmas: "Christmas", newyear: "New Year", roseday: "Rose Day", kissday: "Kiss Day", loveday: "Valentine's Day" } },
+    bar: ["Express Delivery", "77 Reviews on Google", "Secure Payment", "Support 24/7"],
+    checkerTitle: "Check Delivery in Your Country 📍",
+    checkerSub: "Choose your country and see instantly whether express flower delivery is available for the occasion.",
+    checkerLabel: "Where should the flowers be delivered?",
+    checkerPlaceholder: "— Select a country —",
+    confirm: "✅ Express Flower Delivery Available in {country} — tap below to check the exact options for your address & order",
+    checkerCta: "Check Availability & Order 🌹",
+    bouquetsTitle: "The Floral Collection 🎁",
+    bouquetsSub: "Real bouquets from the shop, loved across Italy, Europe, the USA, the UK, Canada & Australia. Tap any photo, price or button to order that exact bouquet.",
+    cardCta: "Check Availability & Order 🌹",
+    stepsTitle: "How It Works",
+    stepsSub: "From this page to her door in three simple steps.",
+    steps: [
+      { t: "Choose Your Bouquet", x: "Pick the flowers you love — every card takes you straight to that bouquet in the shop." },
+      { t: "Order in Minutes", x: "Secure checkout with clear confirmation, in your own language." },
+      { t: "Delivered Fresh", x: "Florists arrange and hand-deliver your bouquet, fresh and beautiful." }
+    ],
+    reviewsTitle: "A Real Florist You Can Trust ⭐⭐⭐⭐⭐",
+    reviewsText: "Rosa Fiorista is a real flower shop in Milan, rated by 77 customers on Google. Order through this page and your bouquet is prepared by the shop itself — fresh, by hand, with care.",
+    trustTitle: "Why Order With Us?",
+    trustSub: "A simple, secure way to send flowers to the people you love.",
+    trust1Title: "Fresh, Local Floral Delivery",
+    trust1Text: "Every bouquet is arranged fresh by local florists and delivered by hand, so your flowers arrive beautiful — never boxed and tired.",
+    trust2Title: "Order Before the Occasion Rush",
+    trust2Text: "Delivery slots for Christmas, New Year and Valentine's Day fill up fast. Occasion windows are limited, so order early to secure your date.",
+    trust3Title: "Secure Checkout",
+    trust3Text: "Order in minutes through a secure checkout with clear confirmation — no surprises, just flowers on their way.",
+    stickyCta: "Order Now 🌹",
+    footerNote: "Atlantivia — flower delivery inspiration for Italy, Europe, the USA, the UK, Canada & Australia. This page contains affiliate links: ordering through them may earn us a small commission at no extra cost to you. #ad",
+    countries: {
+      italy: "Italy", usa: "United States", uk: "United Kingdom", canada: "Canada", australia: "Australia",
+      germany: "Germany", france: "France", spain: "Spain", europe: "Other Europe"
+    },
+    occasions: {
+      christmas: {
+        badge: "🎄 The Christmas Collection",
+        topNotice: "🎄 Holiday delivery is open — order early for Christmas & New Year slots 🎆",
+        heroTitle: 'Christmas & New Year Flowers, <span class="accent">Delivered with Love</span> 🌹',
+        heroSub: "Fresh festive bouquets delivered across Italy, Europe, the USA, the UK, Canada & Australia. Order today and let your flowers arrive right on time for the holidays.",
+        heroCta: "Order Holiday Flowers 🎄",
+        stickyText: "🎄 Christmas & New Year delivery slots are filling fast"
+      },
+      newyear: {
+        badge: "🎆 The New Year Collection",
+        topNotice: "🎆 New Year delivery is open — order now for New Year's Eve & first-day wishes 🎇",
+        heroTitle: 'New Year Flowers, <span class="accent">Delivered in Time to Celebrate</span> 🎆',
+        heroSub: "Elegant bouquets for New Year's Eve parties, midnight surprises and first-day wishes — delivered across Italy, Europe, the USA, the UK, Canada & Australia.",
+        heroCta: "Order New Year Flowers 🎆",
+        stickyText: "🎆 New Year delivery slots are filling fast — order before the year turns"
+      },
+      roseday: {
+        badge: "🌹 Rose Day — February 7",
+        topNotice: "🌹 Rose Day is coming — order roses early for February 7 delivery",
+        heroTitle: 'Rose Day Roses, <span class="accent">Delivered Fresh & Beautiful</span> 🌹',
+        heroSub: "Rose Day opens the week of love. Send fresh roses across Italy, Europe, the USA, the UK, Canada & Australia — order ahead for February 7.",
+        heroCta: "Order Roses 🌹",
+        stickyText: "🌹 Rose Day is almost here — order your roses today"
+      },
+      kissday: {
+        badge: "💋 Kiss Day — February 13",
+        topNotice: "💋 Kiss Day is coming — flowers first, kisses follow. Order early",
+        heroTitle: 'Kiss Day Flowers, <span class="accent">Say It Before the Kiss</span> 💋',
+        heroSub: "A bouquet says what words cannot. Send Kiss Day flowers across Italy, Europe, the USA, the UK, Canada & Australia — delivered fresh for February 13.",
+        heroCta: "Order Kiss Day Flowers 💋",
+        stickyText: "💋 Kiss Day is almost here — send flowers first"
+      },
+      loveday: {
+        badge: "❤️ Valentine's Day — February 14",
+        topNotice: "❤️ Valentine's Day is coming — order early, red roses sell out first",
+        heroTitle: 'Valentine\'s Flowers, <span class="accent">Delivered Straight to Her Heart</span> ❤️',
+        heroSub: "Red roses and romantic bouquets for Valentine's Day — delivered across Italy, Europe, the USA, the UK, Canada & Australia. Order early: February 14 slots go first.",
+        heroCta: "Order Valentine's Flowers ❤️",
+        stickyText: "❤️ Valentine's Day slots are filling fast — order your roses now"
+      }
+    }
+  },
+
+  it: {
+    nav: ["Natale", "Capodanno", "Compleanni", "Anniversari", "San Valentino"],
+    heroChip: "🌹 Freschi · Consegnati a Mano",
+    heroStarsText: "Valutato da clienti reali",
+    deliveryStrip: "🌍 Consegna disponibile in: Italia · Tutta Europa · USA · Regno Unito · Canada · Australia",
+    cd: { text: "⏰ Mancano solo {days} giorni a {occasion} — ordina ora per la consegna puntuale", today: "⏰ È oggi! Ordina ora per la consegna last-minute", names: { christmas: "Natale", newyear: "Capodanno", roseday: "Rose Day", kissday: "Kiss Day", loveday: "San Valentino" } },
+    bar: ["Consegna Espressa", "77 Recensioni su Google", "Pagamento Sicuro", "Supporto 24/7"],
+    checkerTitle: "Verifica la Consegna nel Tuo Paese 📍",
+    checkerSub: "Scegli il paese e scopri subito se la consegna espressa dei fiori è disponibile per l'occasione.",
+    checkerLabel: "Dove devono essere consegnati i fiori?",
+    checkerPlaceholder: "— Seleziona un paese —",
+    confirm: "✅ Consegna Espressa di Fiori Disponibile in {country} — tocca qui sotto per verificare le opzioni esatte per il tuo indirizzo e ordinare",
+    checkerCta: "Verifica Disponibilità e Ordina 🌹",
+    bouquetsTitle: "La Collezione Floreale 🎁",
+    bouquetsSub: "Bouquet veri del negozio, amati in Italia, in Europa, negli USA, nel Regno Unito, in Canada e in Australia. Tocca una foto, un prezzo o un pulsante per ordinare proprio quel bouquet.",
+    cardCta: "Verifica Disponibilità e Ordina 🌹",
+    stepsTitle: "Come Funziona",
+    stepsSub: "Da questa pagina alla sua porta, in tre semplici passi.",
+    steps: [
+      { t: "Scegli il Tuo Bouquet", x: "Scegli i fiori che ami: ogni scheda ti porta dritto a quel bouquet nel negozio." },
+      { t: "Ordina in Pochi Minuti", x: "Pagamento sicuro con conferma chiara, nella tua lingua." },
+      { t: "Consegna Fresca", x: "I fioristi compongono e consegnano a mano il tuo bouquet, fresco e bellissimo." }
+    ],
+    reviewsTitle: "Un Vero Fiorista di Cui Fidarti ⭐⭐⭐⭐⭐",
+    reviewsText: "Rosa Fiorista è un vero negozio di fiori a Milano, valutato da 77 clienti su Google. Ordinando da questa pagina, il tuo bouquet viene preparato dal negozio stesso: fresco, a mano, con cura.",
+    trustTitle: "Perché Ordinare da Noi?",
+    trustSub: "Un modo semplice e sicuro per inviare fiori alle persone che ami.",
+    trust1Title: "Consegna Floreale Fresca e Locale",
+    trust1Text: "Ogni bouquet viene preparato fresco da fioristi locali e consegnato a mano: i tuoi fiori arrivano bellissimi, mai stanchi da scatola.",
+    trust2Title: "Ordina Prima della Corsa all'Occasione",
+    trust2Text: "Gli slot di consegna per Natale, Capodanno e San Valentino si esauriscono in fretta. Le finestre delle occasioni sono limitate: ordina in anticipo per assicurarti la data.",
+    trust3Title: "Pagamento Sicuro",
+    trust3Text: "Ordina in pochi minuti con un pagamento sicuro e una conferma chiara: nessuna sorpresa, solo fiori in arrivo.",
+    stickyCta: "Ordina Ora 🌹",
+    footerNote: "Atlantivia — ispirazione per la consegna di fiori in Italia, Europa, USA, Regno Unito, Canada e Australia. Questa pagina contiene link di affiliazione: ordinando tramite essi potremmo ricevere una piccola commissione senza costi extra per te. #ad",
+    countries: {
+      italy: "Italia", usa: "Stati Uniti", uk: "Regno Unito", canada: "Canada", australia: "Australia",
+      germany: "Germania", france: "Francia", spain: "Spagna", europe: "Altra Europa"
+    },
+    occasions: {
+      christmas: {
+        badge: "🎄 La Collezione di Natale",
+        topNotice: "🎄 Consegne per le feste aperte — ordina in anticipo per Natale e Capodanno 🎆",
+        heroTitle: 'Fiori per Natale e Capodanno, <span class="accent">Consegnati con Amore</span> 🌹',
+        heroSub: "Bouquet freschi per le feste con consegna in Italia, in Europa, negli USA, nel Regno Unito, in Canada e in Australia. Ordina oggi e i tuoi fiori arriveranno puntuali per le feste.",
+        heroCta: "Ordina i Fiori per le Feste 🎄",
+        stickyText: "🎄 I posti per la consegna di Natale e Capodanno si stanno esaurendo"
+      },
+      newyear: {
+        badge: "🎆 La Collezione di Capodanno",
+        topNotice: "🎆 Consegne di Capodanno aperte — ordina ora per San Silvestro e gli auguri del primo giorno 🎇",
+        heroTitle: 'Fiori di Capodanno, <span class="accent">Consegnati in Tempo per Festeggiare</span> 🎆',
+        heroSub: "Bouquet eleganti per le feste di San Silvestro, sorprese di mezzanotte e auguri del primo giorno dell'anno — con consegna in Italia, Europa, USA, Regno Unito, Canada e Australia.",
+        heroCta: "Ordina i Fiori di Capodanno 🎆",
+        stickyText: "🎆 I posti per la consegna di Capodanno si stanno esaurendo — ordina prima di fine anno"
+      },
+      roseday: {
+        badge: "🌹 Rose Day — 7 Febbraio",
+        topNotice: "🌹 Rose Day sta arrivando — ordina le rose in anticipo per la consegna del 7 febbraio",
+        heroTitle: 'Rose per il Rose Day, <span class="accent">Consegnate Fresche e Bellissime</span> 🌹',
+        heroSub: "Il Rose Day apre la settimana dell'amore. Invia rose fresche in Italia, Europa, USA, Regno Unito, Canada e Australia — ordina in anticipo per il 7 febbraio.",
+        heroCta: "Ordina le Rose 🌹",
+        stickyText: "🌹 Rose Day è quasi arrivato — ordina oggi le tue rose"
+      },
+      kissday: {
+        badge: "💋 Kiss Day — 13 Febbraio",
+        topNotice: "💋 Kiss Day sta arrivando — prima i fiori, poi i baci. Ordina in anticipo",
+        heroTitle: 'Fiori per il Kiss Day, <span class="accent">Dillo Prima del Bacio</span> 💋',
+        heroSub: "Un bouquet dice quello che le parole non dicono. Invia fiori per il Kiss Day in Italia, Europa, USA, Regno Unito, Canada e Australia — consegna fresca per il 13 febbraio.",
+        heroCta: "Ordina i Fiori per il Kiss Day 💋",
+        stickyText: "💋 Kiss Day è quasi arrivato — invia prima i fiori"
+      },
+      loveday: {
+        badge: "❤️ San Valentino — 14 Febbraio",
+        topNotice: "❤️ San Valentino sta arrivando — ordina in anticipo, le rose rosse finiscono per prime",
+        heroTitle: 'Fiori per San Valentino, <span class="accent">Consegnati Dritti al Suo Cuore</span> ❤️',
+        heroSub: "Rose rosse e bouquet romantici per San Valentino — con consegna in Italia, Europa, USA, Regno Unito, Canada e Australia. Ordina in anticipo: i posti del 14 febbraio finiscono per primi.",
+        heroCta: "Ordina i Fiori di San Valentino ❤️",
+        stickyText: "❤️ I posti per San Valentino si stanno esaurendo — ordina ora le tue rose"
+      }
+    }
+  },
+
+  de: {
+    nav: ["Weihnachten", "Neujahr", "Geburtstage", "Jahrestage", "Valentinstag"],
+    heroChip: "🌹 Frisch · Persönlich Überbracht",
+    heroStarsText: "Bewertet von echten Kunden",
+    deliveryStrip: "🌍 Lieferung verfügbar nach: Italien · Ganz Europa · USA · Großbritannien · Kanada · Australien",
+    cd: { text: "⏰ Nur noch {days} Tage bis {occasion} — bestellen Sie jetzt für pünktliche Lieferung", today: "⏰ Es ist heute! Bestellen Sie jetzt für die Last-Minute-Lieferung", names: { christmas: "Weihnachten", newyear: "Neujahr", roseday: "Rose Day", kissday: "Kiss Day", loveday: "Valentinstag" } },
+    bar: ["Express-Lieferung", "77 Bewertungen auf Google", "Sichere Zahlung", "Support 24/7"],
+    checkerTitle: "Lieferung in Ihr Land Prüfen 📍",
+    checkerSub: "Wählen Sie Ihr Land und sehen Sie sofort, ob die Express-Blumenlieferung für den Anlass verfügbar ist.",
+    checkerLabel: "Wohin sollen die Blumen geliefert werden?",
+    checkerPlaceholder: "— Land auswählen —",
+    confirm: "✅ Express-Blumenlieferung verfügbar in {country} — tippen Sie unten, um die genauen Optionen für Ihre Adresse zu prüfen und zu bestellen",
+    checkerCta: "Verfügbarkeit Prüfen & Bestellen 🌹",
+    bouquetsTitle: "Die Florale Kollektion 🎁",
+    bouquetsSub: "Echte Sträuße aus dem Geschäft, beliebt in Italien, Europa, den USA, Großbritannien, Kanada und Australien. Tippen Sie auf ein Foto, einen Preis oder einen Button, um genau diesen Strauß zu bestellen.",
+    cardCta: "Verfügbarkeit Prüfen & Bestellen 🌹",
+    stepsTitle: "So Funktioniert Es",
+    stepsSub: "Von dieser Seite bis vor ihre Tür — in drei einfachen Schritten.",
+    steps: [
+      { t: "Wählen Sie Ihren Strauß", x: "Wählen Sie die Blumen, die Sie lieben — jede Karte führt Sie direkt zu diesem Strauß im Shop." },
+      { t: "In Minuten Bestellen", x: "Sichere Kaufabwicklung mit klarer Bestätigung, in Ihrer Sprache." },
+      { t: "Frisch Geliefert", x: "Floristen binden Ihren Strauß und überbringen ihn persönlich — frisch und wunderschön." }
+    ],
+    reviewsTitle: "Ein Echter Florist, Dem Sie Vertrauen Können ⭐⭐⭐⭐⭐",
+    reviewsText: "Rosa Fiorista ist ein echtes Blumengeschäft in Mailand, bewertet von 77 Kunden auf Google. Wenn Sie über diese Seite bestellen, wird Ihr Strauß vom Geschäft selbst vorbereitet — frisch, von Hand, mit Sorgfalt.",
+    trustTitle: "Warum bei Uns Bestellen?",
+    trustSub: "Eine einfache und sichere Art, Ihren Liebsten Blumen zu senden.",
+    trust1Title: "Frische, Lokale Blumenlieferung",
+    trust1Text: "Jeder Strauß wird von lokalen Floristen frisch gebunden und persönlich überbracht — Ihre Blumen kommen wunderschön an, niemals müde aus der Box.",
+    trust2Title: "Bestellen, Bevor der Anlass-Ansturm Beginnt",
+    trust2Text: "Die Lieferplätze für Weihnachten, Neujahr und Valentinstag sind schnell vergeben. Die Anlass-Zeitfenster sind begrenzt — bestellen Sie frühzeitig, um Ihren Termin zu sichern.",
+    trust3Title: "Sichere Kaufabwicklung",
+    trust3Text: "Bestellen Sie in wenigen Minuten über eine sichere Kaufabwicklung mit klarer Bestätigung — keine Überraschungen, nur Blumen auf dem Weg.",
+    stickyCta: "Jetzt Bestellen 🌹",
+    footerNote: "Atlantivia — Inspiration für die Blumenlieferung in Italien, Europa, den USA, Großbritannien, Kanada und Australien. Diese Seite enthält Affiliate-Links: Wenn Sie darüber bestellen, erhalten wir möglicherweise eine kleine Provision — ohne Mehrkosten für Sie. #ad",
+    countries: {
+      italy: "Italien", usa: "Vereinigte Staaten", uk: "Vereinigtes Königreich", canada: "Kanada", australia: "Australien",
+      germany: "Deutschland", france: "Frankreich", spain: "Spanien", europe: "Anderes Europa"
+    },
+    occasions: {
+      christmas: {
+        badge: "🎄 Die Weihnachts-Kollektion",
+        topNotice: "🎄 Feiertagslieferung geöffnet — bestellen Sie frühzeitig für Weihnachten & Neujahr 🎆",
+        heroTitle: 'Blumen zu Weihnachten & Neujahr, <span class="accent">mit Liebe geliefert</span> 🌹',
+        heroSub: "Frische festliche Sträuße mit Lieferung nach Italien, ganz Europa, in die USA, nach Großbritannien, Kanada und Australien. Bestellen Sie heute, damit Ihre Blumen pünktlich zu den Feiertagen ankommen.",
+        heroCta: "Feiertagsblumen Bestellen 🎄",
+        stickyText: "🎄 Die Lieferplätze für Weihnachten & Neujahr werden knapp"
+      },
+      newyear: {
+        badge: "🎆 Die Neujahrs-Kollektion",
+        topNotice: "🎆 Neujahrslieferung geöffnet — bestellen Sie jetzt für Silvester & Wünsche zum ersten Tag 🎇",
+        heroTitle: 'Neujahrsblumen, <span class="accent">Pünktlich zur Feier Geliefert</span> 🎆',
+        heroSub: "Elegante Sträuße für Silvesterfeiern, Überraschungen um Mitternacht und Wünsche zum ersten Tag des Jahres — mit Lieferung nach Italien, ganz Europa, in die USA, nach Großbritannien, Kanada und Australien.",
+        heroCta: "Neujahrsblumen Bestellen 🎆",
+        stickyText: "🎆 Die Lieferplätze für Neujahr werden knapp — bestellen Sie vor dem Jahreswechsel"
+      },
+      roseday: {
+        badge: "🌹 Rose Day — 7. Februar",
+        topNotice: "🌹 Der Rose Day steht bevor — bestellen Sie Rosen frühzeitig für die Lieferung am 7. Februar",
+        heroTitle: 'Rosen zum Rose Day, <span class="accent">Frisch & Wunderschön Geliefert</span> 🌹',
+        heroSub: "Der Rose Day eröffnet die Woche der Liebe. Senden Sie frische Rosen nach Italien, ganz Europa, in die USA, nach Großbritannien, Kanada und Australien — bestellen Sie rechtzeitig für den 7. Februar.",
+        heroCta: "Rosen Bestellen 🌹",
+        stickyText: "🌹 Der Rose Day ist fast da — bestellen Sie Ihre Rosen heute"
+      },
+      kissday: {
+        badge: "💋 Kiss Day — 13. Februar",
+        topNotice: "💋 Der Kiss Day steht bevor — erst Blumen, dann Küsse. Bestellen Sie frühzeitig",
+        heroTitle: 'Blumen zum Kiss Day, <span class="accent">Sagen Sie es vor dem Kuss</span> 💋',
+        heroSub: "Ein Strauß sagt, was Worte nicht können. Senden Sie Blumen zum Kiss Day nach Italien, ganz Europa, in die USA, nach Großbritannien, Kanada und Australien — frisch geliefert zum 13. Februar.",
+        heroCta: "Kiss-Day-Blumen Bestellen 💋",
+        stickyText: "💋 Der Kiss Day ist fast da — senden Sie zuerst Blumen"
+      },
+      loveday: {
+        badge: "❤️ Valentinstag — 14. Februar",
+        topNotice: "❤️ Der Valentinstag steht bevor — bestellen Sie frühzeitig, rote Rosen sind zuerst ausverkauft",
+        heroTitle: 'Blumen zum Valentinstag, <span class="accent">Direkt in Ihr Herz Geliefert</span> ❤️',
+        heroSub: "Rote Rosen und romantische Sträuße zum Valentinstag — mit Lieferung nach Italien, ganz Europa, in die USA, nach Großbritannien, Kanada und Australien. Bestellen Sie frühzeitig: Die Plätze am 14. Februar gehen zuerst weg.",
+        heroCta: "Valentinsblumen Bestellen ❤️",
+        stickyText: "❤️ Die Plätze für den Valentinstag werden knapp — bestellen Sie Ihre Rosen jetzt"
+      }
+    }
+  },
+
+  fr: {
+    nav: ["Noël", "Nouvel An", "Anniversaires", "Occasions", "Saint-Valentin"],
+    heroChip: "🌹 Frais · Livré en Main Propre",
+    heroStarsText: "Noté par de vrais clients",
+    deliveryStrip: "🌍 Livraison disponible en : Italie · Toute l'Europe · États-Unis · Royaume-Uni · Canada · Australie",
+    cd: { text: "⏰ Plus que {days} jours avant {occasion} — commandez maintenant pour une livraison à temps", today: "⏰ C'est aujourd'hui ! Commandez maintenant pour une livraison de dernière minute", names: { christmas: "Noël", newyear: "le Nouvel An", roseday: "Rose Day", kissday: "Kiss Day", loveday: "la Saint-Valentin" } },
+    bar: ["Livraison Express", "77 Avis sur Google", "Paiement Sécurisé", "Assistance 24/7"],
+    checkerTitle: "Vérifiez la Livraison dans Votre Pays 📍",
+    checkerSub: "Choisissez votre pays et voyez instantanément si la livraison express de fleurs est disponible pour l'occasion.",
+    checkerLabel: "Où les fleurs doivent-elles être livrées ?",
+    checkerPlaceholder: "— Sélectionner un pays —",
+    confirm: "✅ Livraison Express de Fleurs Disponible en {country} — touchez ci-dessous pour vérifier les options exactes pour votre adresse et commander",
+    checkerCta: "Vérifier la Disponibilité et Commander 🌹",
+    bouquetsTitle: "La Collection Florale 🎁",
+    bouquetsSub: "De vrais bouquets de la boutique, adorés en Italie, en Europe, aux États-Unis, au Royaume-Uni, au Canada et en Australie. Touchez une photo, un prix ou un bouton pour commander exactement ce bouquet.",
+    cardCta: "Vérifier la Disponibilité et Commander 🌹",
+    stepsTitle: "Comment Ça Marche",
+    stepsSub: "De cette page jusqu'à sa porte, en trois étapes simples.",
+    steps: [
+      { t: "Choisissez Votre Bouquet", x: "Choisissez les fleurs que vous aimez : chaque carte vous mène directement à ce bouquet dans la boutique." },
+      { t: "Commandez en Quelques Minutes", x: "Paiement sécurisé avec confirmation claire, dans votre langue." },
+      { t: "Livré Frais", x: "Des fleuristes composent et livrent votre bouquet en main propre, frais et magnifique." }
+    ],
+    reviewsTitle: "Un Vrai Fleuriste en Qui Avoir Confiance ⭐⭐⭐⭐⭐",
+    reviewsText: "Rosa Fiorista est une vraie boutique de fleurs à Milan, notée par 77 clients sur Google. En commandant via cette page, votre bouquet est préparé par la boutique elle-même — frais, à la main, avec soin.",
+    trustTitle: "Pourquoi Commander chez Nous ?",
+    trustSub: "Un moyen simple et sécurisé d'envoyer des fleurs aux personnes que vous aimez.",
+    trust1Title: "Livraison Florale Fraîche et Locale",
+    trust1Text: "Chaque bouquet est composé frais par des fleuristes locaux et livré en main propre : vos fleurs arrivent magnifiques, jamais fatiguées par un carton.",
+    trust2Title: "Commandez Avant la Ruée des Occasions",
+    trust2Text: "Les créneaux de livraison pour Noël, le Nouvel An et la Saint-Valentin partent très vite. Les fenêtres des occasions sont limitées : commandez tôt pour garantir votre date.",
+    trust3Title: "Paiement Sécurisé",
+    trust3Text: "Commandez en quelques minutes grâce à un paiement sécurisé et une confirmation claire — aucune surprise, juste des fleurs en route.",
+    stickyCta: "Commander 🌹",
+    footerNote: "Atlantivia — inspiration pour la livraison de fleurs en Italie, en Europe, aux États-Unis, au Royaume-Uni, au Canada et en Australie. Cette page contient des liens d'affiliation : commander via ces liens peut nous rapporter une petite commission, sans coût supplémentaire pour vous. #ad",
+    countries: {
+      italy: "Italie", usa: "États-Unis", uk: "Royaume-Uni", canada: "Canada", australia: "Australie",
+      germany: "Allemagne", france: "France", spain: "Espagne", europe: "Autre Europe"
+    },
+    occasions: {
+      christmas: {
+        badge: "🎄 La Collection de Noël",
+        topNotice: "🎄 Livraison des fêtes ouverte — commandez tôt pour Noël et le Nouvel An 🎆",
+        heroTitle: 'Des Fleurs pour Noël et le Nouvel An, <span class="accent">Livrées avec Amour</span> 🌹',
+        heroSub: "Des bouquets festifs frais livrés en Italie, dans toute l'Europe, aux États-Unis, au Royaume-Uni, au Canada et en Australie. Commandez aujourd'hui pour une arrivée pile à temps pour les fêtes.",
+        heroCta: "Commander des Fleurs de Fêtes 🎄",
+        stickyText: "🎄 Les créneaux de livraison de Noël et du Nouvel An se remplissent vite"
+      },
+      newyear: {
+        badge: "🎆 La Collection du Nouvel An",
+        topNotice: "🎆 Livraison du Nouvel An ouverte — commandez dès maintenant pour le réveillon et les vœux du premier jour 🎇",
+        heroTitle: 'Des Fleurs pour le Nouvel An, <span class="accent">Livrées à Temps pour Fêter</span> 🎆',
+        heroSub: "Des bouquets élégants pour les soirées du réveillon, les surprises de minuit et les vœux du premier jour de l'année — livrés en Italie, dans toute l'Europe, aux États-Unis, au Royaume-Uni, au Canada et en Australie.",
+        heroCta: "Commander des Fleurs du Nouvel An 🎆",
+        stickyText: "🎆 Les créneaux du Nouvel An se remplissent vite — commandez avant le passage à la nouvelle année"
+      },
+      roseday: {
+        badge: "🌹 Rose Day — 7 Février",
+        topNotice: "🌹 Le Rose Day approche — commandez vos roses tôt pour une livraison le 7 février",
+        heroTitle: 'Des Roses pour le Rose Day, <span class="accent">Livrées Fraîches et Magnifiques</span> 🌹',
+        heroSub: "Le Rose Day ouvre la semaine de l'amour. Envoyez des roses fraîches en Italie, dans toute l'Europe, aux États-Unis, au Royaume-Uni, au Canada et en Australie — commandez à l'avance pour le 7 février.",
+        heroCta: "Commander des Roses 🌹",
+        stickyText: "🌹 Le Rose Day est presque là — commandez vos roses aujourd'hui"
+      },
+      kissday: {
+        badge: "💋 Kiss Day — 13 Février",
+        topNotice: "💋 Le Kiss Day approche — les fleurs d'abord, les baisers ensuite. Commandez tôt",
+        heroTitle: 'Des Fleurs pour le Kiss Day, <span class="accent">Dites-le Avant le Baiser</span> 💋',
+        heroSub: "Un bouquet dit ce que les mots ne peuvent pas. Envoyez des fleurs pour le Kiss Day en Italie, dans toute l'Europe, aux États-Unis, au Royaume-Uni, au Canada et en Australie — livrées fraîches pour le 13 février.",
+        heroCta: "Commander des Fleurs Kiss Day 💋",
+        stickyText: "💋 Le Kiss Day est presque là — envoyez d'abord des fleurs"
+      },
+      loveday: {
+        badge: "❤️ Saint-Valentin — 14 Février",
+        topNotice: "❤️ La Saint-Valentin approche — commandez tôt, les roses rouges partent en premier",
+        heroTitle: 'Des Fleurs pour la Saint-Valentin, <span class="accent">Livrées Droit dans Son Cœur</span> ❤️',
+        heroSub: "Des roses rouges et des bouquets romantiques pour la Saint-Valentin — livrés en Italie, dans toute l'Europe, aux États-Unis, au Royaume-Uni, au Canada et en Australie. Commandez tôt : les créneaux du 14 février partent en premier.",
+        heroCta: "Commander des Fleurs de Saint-Valentin ❤️",
+        stickyText: "❤️ Les créneaux de la Saint-Valentin se remplissent vite — commandez vos roses maintenant"
+      }
+    }
+  },
+
+  es: {
+    nav: ["Navidad", "Año Nuevo", "Cumpleaños", "Aniversarios", "San Valentín"],
+    heroChip: "🌹 Frescas · Entregadas en Mano",
+    heroStarsText: "Valorado por clientes reales",
+    deliveryStrip: "🌍 Entrega disponible en: Italia · Toda Europa · EE. UU. · Reino Unido · Canadá · Australia",
+    cd: { text: "⏰ Solo quedan {days} días para {occasion} — pide ahora para una entrega puntual", today: "⏰ ¡Es hoy! Pide ahora para la entrega de última hora", names: { christmas: "Navidad", newyear: "Año Nuevo", roseday: "Rose Day", kissday: "Kiss Day", loveday: "San Valentín" } },
+    bar: ["Entrega Exprés", "77 Reseñas en Google", "Pago Seguro", "Soporte 24/7"],
+    checkerTitle: "Comprueba la Entrega en tu País 📍",
+    checkerSub: "Elige tu país y descubre al instante si la entrega exprés de flores está disponible para la ocasión.",
+    checkerLabel: "¿Dónde deben entregarse las flores?",
+    checkerPlaceholder: "— Selecciona un país —",
+    confirm: "✅ Entrega Exprés de Flores Disponible en {country} — toca abajo para comprobar las opciones exactas para tu dirección y pedir",
+    checkerCta: "Comprobar Disponibilidad y Pedir 🌹",
+    bouquetsTitle: "La Colección Floral 🎁",
+    bouquetsSub: "Ramos reales de la tienda, muy queridos en Italia, Europa, Estados Unidos, Reino Unido, Canadá y Australia. Toca cualquier foto, precio o botón para pedir exactamente ese ramo.",
+    cardCta: "Comprobar Disponibilidad y Pedir 🌹",
+    stepsTitle: "Cómo Funciona",
+    stepsSub: "De esta página a su puerta, en tres pasos sencillos.",
+    steps: [
+      { t: "Elige tu Ramo", x: "Elige las flores que te gustan: cada tarjeta te lleva directo a ese ramo en la tienda." },
+      { t: "Pide en Minutos", x: "Pago seguro con confirmación clara, en tu idioma." },
+      { t: "Entrega Fresca", x: "Floristas preparan y entregan tu ramo en mano, fresco y hermoso." }
+    ],
+    reviewsTitle: "Una Floristería Real en la que Confiar ⭐⭐⭐⭐⭐",
+    reviewsText: "Rosa Fiorista es una floristería real en Milán, valorada por 77 clientes en Google. Al pedir desde esta página, tu ramo lo prepara la propia tienda: fresco, a mano y con cariño.",
+    trustTitle: "¿Por Qué Pedir con Nosotros?",
+    trustSub: "Una forma sencilla y segura de enviar flores a las personas que quieres.",
+    trust1Title: "Entrega Floral Fresca y Local",
+    trust1Text: "Cada ramo lo preparan floristas locales y se entrega en mano: tus flores llegan hermosas, nunca cansadas de una caja.",
+    trust2Title: "Pide Antes de la Avalancha de la Ocasión",
+    trust2Text: "Los huecos de entrega de Navidad, Año Nuevo y San Valentín se agotan rápido. Las ventanas de cada ocasión son limitadas: pide con tiempo para asegurar tu fecha.",
+    trust3Title: "Pago Seguro",
+    trust3Text: "Pide en minutos con un pago seguro y una confirmación clara: sin sorpresas, solo flores en camino.",
+    stickyCta: "Pedir Ahora 🌹",
+    footerNote: "Atlantivia — inspiración para la entrega de flores en Italia, Europa, Estados Unidos, Reino Unido, Canadá y Australia. Esta página contiene enlaces de afiliado: pedir a través de ellos puede generarnos una pequeña comisión sin coste extra para ti. #ad",
+    countries: {
+      italy: "Italia", usa: "Estados Unidos", uk: "Reino Unido", canada: "Canadá", australia: "Australia",
+      germany: "Alemania", france: "Francia", spain: "España", europe: "Otra Europa"
+    },
+    occasions: {
+      christmas: {
+        badge: "🎄 La Colección de Navidad",
+        topNotice: "🎄 Entregas navideñas abiertas — pide con tiempo para Navidad y Año Nuevo 🎆",
+        heroTitle: 'Flores para Navidad y Año Nuevo, <span class="accent">Entregadas con Amor</span> 🌹',
+        heroSub: "Ramos festivos frescos con entrega en Italia, en toda Europa, en Estados Unidos, Reino Unido, Canadá y Australia. Pide hoy y tus flores llegarán justo a tiempo para las fiestas.",
+        heroCta: "Pedir Flores para las Fiestas 🎄",
+        stickyText: "🎄 Los huecos de entrega de Navidad y Año Nuevo se están agotando"
+      },
+      newyear: {
+        badge: "🎆 La Colección de Año Nuevo",
+        topNotice: "🎆 Entregas de Año Nuevo abiertas — pide ahora para Nochevieja y los deseos del primer día 🎇",
+        heroTitle: 'Flores de Año Nuevo, <span class="accent">Entregadas a Tiempo para Celebrar</span> 🎆',
+        heroSub: "Ramos elegantes para fiestas de Nochevieja, sorpresas de medianoche y deseos del primer día — con entrega en Italia, en toda Europa, en Estados Unidos, Reino Unido, Canadá y Australia.",
+        heroCta: "Pedir Flores de Año Nuevo 🎆",
+        stickyText: "🎆 Los huecos de Año Nuevo se están agotando — pide antes de que acabe el año"
+      },
+      roseday: {
+        badge: "🌹 Rose Day — 7 de Febrero",
+        topNotice: "🌹 El Rose Day se acerca — pide tus rosas con tiempo para la entrega del 7 de febrero",
+        heroTitle: 'Rosas para el Rose Day, <span class="accent">Entregadas Frescas y Hermosas</span> 🌹',
+        heroSub: "El Rose Day abre la semana del amor. Envía rosas frescas a Italia, a toda Europa, a Estados Unidos, Reino Unido, Canadá y Australia — pide con tiempo para el 7 de febrero.",
+        heroCta: "Pedir Rosas 🌹",
+        stickyText: "🌹 El Rose Day ya casi llega — pide tus rosas hoy"
+      },
+      kissday: {
+        badge: "💋 Kiss Day — 13 de Febrero",
+        topNotice: "💋 El Kiss Day se acerca — primero las flores, después los besos. Pide con tiempo",
+        heroTitle: 'Flores para el Kiss Day, <span class="accent">Dilo Antes del Beso</span> 💋',
+        heroSub: "Un ramo dice lo que las palabras no pueden. Envía flores para el Kiss Day a Italia, a toda Europa, a Estados Unidos, Reino Unido, Canadá y Australia — entrega fresca para el 13 de febrero.",
+        heroCta: "Pedir Flores del Kiss Day 💋",
+        stickyText: "💋 El Kiss Day ya casi llega — envía flores primero"
+      },
+      loveday: {
+        badge: "❤️ San Valentín — 14 de Febrero",
+        topNotice: "❤️ San Valentín se acerca — pide con tiempo, las rosas rojas se agotan primero",
+        heroTitle: 'Flores para San Valentín, <span class="accent">Entregadas Directas a su Corazón</span> ❤️',
+        heroSub: "Rosas rojas y ramos románticos para San Valentín — con entrega en Italia, en toda Europa, en Estados Unidos, Reino Unido, Canadá y Australia. Pide con tiempo: los huecos del 14 de febrero se agotan primero.",
+        heroCta: "Pedir Flores de San Valentín ❤️",
+        stickyText: "❤️ Los huecos de San Valentín se están agotando — pide tus rosas ahora"
+      }
+    }
+  }
+};
+
+let currentLang = "en";
+let selectedCountry = "";
+const currentOccasion = getOccasion();
+
+function detectLanguage() {
+  const nav = (navigator.language || "en").toLowerCase().slice(0, 2);
+  return ["it", "de", "fr", "es"].includes(nav) ? nav : "en";
+}
+
+function applyAffiliateLinks() {
+  document.querySelectorAll("[data-cta]").forEach(function (el) {
+    el.setAttribute("href", DEFAULT_AFFILIATE_LINK);
+    el.setAttribute("target", "_blank");
+    el.setAttribute("rel", "noopener noreferrer");
+  });
+}
+
+const OCCASION_DATES = { christmas: [12, 25], newyear: [1, 1], roseday: [2, 7], kissday: [2, 13], loveday: [2, 14] };
+
+function renderCountdown(t) {
+  const el = document.getElementById("countdown");
+  if (!el || !t.cd) return;
+  const md = OCCASION_DATES[currentOccasion];
+  const now = new Date();
+  let target = new Date(now.getFullYear(), md[0] - 1, md[1]);
+  if (target.getTime() < new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()) {
+    target = new Date(now.getFullYear() + 1, md[0] - 1, md[1]);
+  }
+  const days = Math.round((target - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000);
+  if (days === 0) {
+    el.textContent = t.cd.today;
+    el.classList.add("show");
+  } else if (days > 0 && days <= 45) {
+    el.textContent = t.cd.text.replace("{days}", days).replace("{occasion}", t.cd.names[currentOccasion]);
+    el.classList.add("show");
+  } else {
+    el.classList.remove("show");
+  }
+}
+
+function renderOccasion(t) {
+  const o = t.occasions[currentOccasion];
+  document.getElementById("topNotice").textContent = o.topNotice;
+  document.getElementById("occasionBadge").textContent = o.badge;
+  document.getElementById("heroTitle").innerHTML = o.heroTitle;
+  document.getElementById("heroSub").textContent = o.heroSub;
+  document.getElementById("heroCta").textContent = o.heroCta;
+  document.getElementById("stickyText").textContent = o.stickyText;
+  renderCountdown(t);
+}
+
+function renderNav(t) {
+  const row = document.getElementById("navRow");
+  row.innerHTML = "";
+  t.nav.forEach(function (item, i) {
+    const s = document.createElement("span");
+    if (i === t.nav.length - 1 && currentOccasion === "loveday") s.className = "hot";
+    if (i === 0 && currentOccasion === "christmas") s.className = "hot";
+    if (i === 1 && currentOccasion === "newyear") s.className = "hot";
+    s.textContent = item;
+    row.appendChild(s);
+  });
+}
+
+function renderSteps(t) {
+  const grid = document.getElementById("stepsGrid");
+  grid.innerHTML = "";
+  t.steps.forEach(function (s, i) {
+    const d = document.createElement("div");
+    d.className = "step";
+    const num = document.createElement("div");
+    num.className = "num";
+    num.textContent = String(i + 1);
+    const h = document.createElement("h3");
+    h.textContent = s.t;
+    const p = document.createElement("p");
+    p.textContent = s.x;
+    d.appendChild(num);
+    d.appendChild(h);
+    d.appendChild(p);
+    grid.appendChild(d);
+  });
+}
+
+let catalogState = { cat: "all", q: "", shown: 60 };
+
+function productTitle(p, lang) {
+  if (p.title && typeof p.title === "object") return p.title[lang] || p.title.en;
+  return p.title || "";
+}
+function filteredProducts() {
+  const q = catalogState.q.trim().toLowerCase();
+  return PRODUCTS.filter(function (p) {
+    if (catalogState.cat !== "all" && p.cat !== catalogState.cat) return false;
+    if (q && productTitle(p, "en").toLowerCase().indexOf(q) === -1 &&
+        (typeof p.title === "string" ? p.title : "").toLowerCase().indexOf(q) === -1 &&
+        productTitle(p, "it").toLowerCase().indexOf(q) === -1) return false;
+    return true;
+  });
+}
+function renderChips(lang) {
+  const wrap = document.getElementById("catalogChips");
+  wrap.innerHTML = "";
+  CAT_ORDER.forEach(function (cat) {
+    const n = cat === "all" ? PRODUCTS.length : PRODUCTS.filter(function (p) { return p.cat === cat; }).length;
+    if (cat !== "all" && n === 0) return;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip" + (catalogState.cat === cat ? " active" : "");
+    b.textContent = (CAT_LABELS[cat][lang] || CAT_LABELS[cat].en) + " (" + n + ")";
+    b.addEventListener("click", function () {
+      catalogState.cat = cat;
+      catalogState.shown = 60;
+      renderProducts(currentLang);
+    });
+    wrap.appendChild(b);
+  });
+}
+function renderProducts(lang) {
+  const t = I18N[lang];
+  const ui = UI_STRINGS[lang] || UI_STRINGS.en;
+  renderChips(lang);
+  const search = document.getElementById("catalogSearch");
+  if (search) search.placeholder = ui.searchPh;
+  const list = filteredProducts();
+  document.getElementById("catalogCount").textContent = ui.count.replace("{n}", list.length);
+  const moreBtn = document.getElementById("loadMoreBtn");
+  moreBtn.textContent = ui.loadMore;
+  moreBtn.classList.toggle("show", list.length > catalogState.shown);
+  const grid = document.getElementById("bouquetGrid");
+  grid.innerHTML = "";
+  if (!list.length) {
+    const d = document.createElement("p");
+    d.className = "no-results";
+    d.textContent = ui.none;
+    grid.appendChild(d);
+    return;
+  }
+  list.slice(0, catalogState.shown).forEach(function (p) {
+    const url = productLink(p);
+    const card = document.createElement("article");
+    card.className = "card";
+
+    const imgWrap = document.createElement("div");
+    imgWrap.className = "img-wrap";
+    const imgLink = document.createElement("a");
+    imgLink.className = "img-link";
+    imgLink.setAttribute("href", url);
+    imgLink.setAttribute("target", "_blank");
+    imgLink.setAttribute("rel", "noopener noreferrer");
+    const img = document.createElement("img");
+    img.src = p.img;
+    img.alt = productTitle(p, lang);
+    img.loading = "lazy";
+    img.decoding = "async";
+    imgLink.appendChild(img);
+    const badgeText = p.badge ? (p.badge[lang] || p.badge.en) : (CAT_LABELS[p.cat][lang] || CAT_LABELS[p.cat].en);
+    const badge = document.createElement("span");
+    badge.className = "badge" + (p.id % 2 === 0 ? " gold-badge" : "");
+    badge.textContent = badgeText;
+    imgWrap.appendChild(imgLink);
+    imgWrap.appendChild(badge);
+
+    const body = document.createElement("div");
+    body.className = "body";
+    const titleLink = document.createElement("a");
+    titleLink.className = "title-link";
+    titleLink.setAttribute("href", url);
+    titleLink.setAttribute("target", "_blank");
+    titleLink.setAttribute("rel", "noopener noreferrer");
+    const price = document.createElement("div");
+    price.className = "price";
+    price.textContent = p.price;
+    if (p.was) {
+      const was = document.createElement("span");
+      was.className = "was";
+      was.textContent = p.was;
+      price.appendChild(was);
+    }
+    const h3 = document.createElement("h3");
+    h3.textContent = productTitle(p, lang);
+    titleLink.appendChild(price);
+    titleLink.appendChild(h3);
+    const desc = document.createElement("p");
+    desc.textContent = p.text ? (p.text[lang] || p.text.en) : (CAT_TEXT[p.cat][lang] || CAT_TEXT[p.cat].en);
+    const btn = document.createElement("a");
+    btn.className = "cta-btn";
+    btn.setAttribute("href", url);
+    btn.setAttribute("target", "_blank");
+    btn.setAttribute("rel", "noopener noreferrer");
+    btn.textContent = t.cardCta;
+    body.appendChild(titleLink);
+    body.appendChild(desc);
+    body.appendChild(btn);
+
+    card.appendChild(imgWrap);
+    card.appendChild(body);
+    card.style.cursor = "pointer";
+    card.addEventListener("click", function (e) {
+      if (!e.target.closest("a")) window.open(url, "_blank", "noopener");
+    });
+    grid.appendChild(card);
+  });
+}
+
+function renderChecker(t) {
+  const select = document.getElementById("countrySelect");
+  document.getElementById("checkerPlaceholder").textContent = t.checkerPlaceholder;
+  select.querySelectorAll("[data-country]").forEach(function (opt, i) {
+    opt.textContent = t.countries[COUNTRY_KEYS[i]];
+  });
+  const box = document.getElementById("confirmBox");
+  const cta = document.getElementById("checkerCta");
+  if (selectedCountry && t.countries[selectedCountry]) {
+    box.textContent = t.confirm.replace("{country}", t.countries[selectedCountry]);
+    box.classList.add("show");
+    cta.classList.add("show");
+  } else {
+    box.classList.remove("show");
+    cta.classList.remove("show");
+  }
+}
+
+function setLanguage(lang) {
+  if (!I18N[lang]) lang = "en";
+  currentLang = lang;
+  const t = I18N[lang];
+  document.documentElement.lang = lang;
+
+  document.getElementById("heroChip").textContent = t.heroChip;
+  document.getElementById("heroStarsText").textContent = t.heroStarsText;
+  document.getElementById("deliveryStrip").textContent = t.deliveryStrip;
+  document.getElementById("bar1").textContent = t.bar[0];
+  document.getElementById("bar2").textContent = t.bar[1];
+  document.getElementById("bar3").textContent = t.bar[2];
+  document.getElementById("bar4").textContent = t.bar[3];
+  document.getElementById("checkerTitle").textContent = t.checkerTitle;
+  document.getElementById("checkerSub").textContent = t.checkerSub;
+  document.getElementById("checkerLabel").textContent = t.checkerLabel;
+  document.getElementById("checkerCta").textContent = t.checkerCta;
+  document.getElementById("bouquetsTitle").textContent = t.bouquetsTitle;
+  document.getElementById("bouquetsSub").textContent = t.bouquetsSub;
+  document.getElementById("stepsTitle").textContent = t.stepsTitle;
+  document.getElementById("stepsSub").textContent = t.stepsSub;
+  document.getElementById("reviewsTitle").textContent = t.reviewsTitle;
+  document.getElementById("reviewsText").textContent = t.reviewsText;
+  document.getElementById("trustTitle").textContent = t.trustTitle;
+  document.getElementById("trustSub").textContent = t.trustSub;
+  document.getElementById("trust1Title").textContent = t.trust1Title;
+  document.getElementById("trust1Text").textContent = t.trust1Text;
+  document.getElementById("trust2Title").textContent = t.trust2Title;
+  document.getElementById("trust2Text").textContent = t.trust2Text;
+  document.getElementById("trust3Title").textContent = t.trust3Title;
+  document.getElementById("trust3Text").textContent = t.trust3Text;
+  document.getElementById("stickyCta").textContent = t.stickyCta;
+  document.getElementById("footerNote").textContent = t.footerNote;
+
+  document.querySelectorAll("#langSwitcher button").forEach(function (btn) {
+    btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+  });
+
+  renderOccasion(t);
+  renderNav(t);
+  renderSteps(t);
+  renderProducts(lang);
+  renderChecker(t);
+  applyAffiliateLinks();
+}
+
+document.getElementById("langSwitcher").addEventListener("click", function (e) {
+  const btn = e.target.closest("button[data-lang]");
+  if (btn) setLanguage(btn.getAttribute("data-lang"));
+});
+
+document.getElementById("countrySelect").addEventListener("change", function (e) {
+  selectedCountry = e.target.value;
+  renderChecker(I18N[currentLang]);
+});
+
+
+document.getElementById("catalogSearch").addEventListener("input", function (e) {
+  catalogState.q = e.target.value;
+  catalogState.shown = 60;
+  renderProducts(currentLang);
+});
+document.getElementById("loadMoreBtn").addEventListener("click", function () {
+  catalogState.shown += 60;
+  renderProducts(currentLang);
+});
+
+setLanguage(detectLanguage());
+</script>
+</body>
+</html>
