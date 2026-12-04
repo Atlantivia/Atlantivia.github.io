@@ -257,6 +257,15 @@
     white-space:nowrap;
   }
 
+
+  /* ---------- Flower strip + hero collage ---------- */
+  .flower-strip{display:flex;gap:3px;background:var(--canvas);border-bottom:1px solid var(--line);overflow:hidden}
+  .flower-strip img{flex:1 1 0;min-width:0;height:84px;object-fit:cover;display:block}
+  @media(min-width:920px){.flower-strip img{height:128px}}
+  .hero-collage{position:relative;max-width:520px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .hero-collage img{width:100%;aspect-ratio:1/1.08;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow-lift);display:block}
+  .hero-collage .hero-chip{bottom:16px;z-index:2}
+
   /* ---------- Trust bar ---------- */
   .trustbar{
     background:var(--surface);
@@ -557,6 +566,15 @@
   </div>
   <nav class="navrow" id="navRow" aria-label="Occasions"></nav>
 
+  <div class="flower-strip" aria-hidden="true">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Girasoli-con-Eucalipto.jpg" alt="" loading="eager">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Bianche-con-Fiori-Misti.jpg" alt="" loading="eager">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-XXL-di-Gigli-Rosa-Rose-e-Gerbere.jpg" alt="" loading="eager">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-di-Gialle-con-Gypsophila.jpg" alt="" loading="eager">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Maxi-Bouquet-di-Rose-Rosse.webp" alt="" loading="eager">
+    <img src="https://rosafiorista.shop/wp-content/uploads/2026/10/Super-Luxury-Gift-Bouquet.jpg" alt="" loading="eager">
+  </div>
+
   <!-- Hero: split shop layout with a real bouquet photo -->
   <header class="hero">
     <div class="hero-inner">
@@ -569,8 +587,11 @@
         <div class="hero-stars"><span class="stars">★★★★★</span> · <span id="heroStarsText"></span></div>
         <div><span class="delivery-strip" id="deliveryStrip"></span></div>
       </div>
-      <div class="hero-media">
-        <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-XXL-di-Gigli-Rosa-Rose-e-Gerbere-1.jpg" alt="Grand bouquet of pink lilies, roses and gerberas" fetchpriority="high">
+      <div class="hero-collage">
+        <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-XXL-di-Gigli-Rosa-Rose-e-Gerbere-1.jpg" alt="Grand bouquet of pink lilies, roses and gerberas" loading="eager">
+        <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-di-Gialle-con-Gypsophila.jpg" alt="Yellow bouquet with gypsophila" loading="eager">
+        <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Romantico-di-Rose-e-Fiori-Misti.jpg" alt="Romantic mixed rose bouquet" loading="eager">
+        <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Grande-di-Rose-con-Gipsofila.jpg" alt="Large bouquet of roses with gypsophila" loading="eager">
         <span class="hero-chip" id="heroChip"></span>
       </div>
     </div>
