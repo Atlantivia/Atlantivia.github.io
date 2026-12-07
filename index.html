@@ -5797,5 +5797,28 @@ setLanguage(detectLanguage());
   ]
 }
   </script>
+  <!-- Floating message button -->
+  <style>
+    #msg-us-wrap{position:fixed;right:16px;bottom:16px;z-index:9999;font-family:inherit}
+    #msg-us-btn{background:#b03060;color:#fff;border:none;border-radius:999px;padding:12px 18px;font-size:15px;font-weight:600;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+    #msg-us-btn:hover{background:#96284f}
+    #msg-us-menu{display:none;position:absolute;right:0;bottom:56px;background:#fff;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.25);overflow:hidden;min-width:210px}
+    #msg-us-menu.open{display:block}
+    #msg-us-menu a{display:block;padding:13px 16px;color:#222;text-decoration:none;font-size:15px}
+    #msg-us-menu a:hover{background:#fdf0f4}
+    @media(max-width:600px){#msg-us-wrap{right:12px;bottom:12px}#msg-us-btn{padding:11px 15px;font-size:14px}}
+  </style>
+  <div id="msg-us-wrap">
+    <div id="msg-us-menu" role="menu" aria-label="Message us">
+      <a href="https://www.instagram.com/atlantivia.official" target="_blank" rel="noopener">📷 Instagram — @atlantivia.official</a>
+      <a href="https://www.facebook.com/RosaFiorista" target="_blank" rel="noopener">🌹 Facebook — Rosa Fiorista</a>
+    </div>
+    <button id="msg-us-btn" type="button" aria-haspopup="true" aria-expanded="false">💬 Message us</button>
+  </div>
+  <script>
+    (function(){var b=document.getElementById('msg-us-btn'),m=document.getElementById('msg-us-menu');
+    b.addEventListener('click',function(e){e.stopPropagation();var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+    document.addEventListener('click',function(){m.classList.remove('open');b.setAttribute('aria-expanded','false');});})();
+  </script>
 </body>
 </html>
