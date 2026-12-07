@@ -286,7 +286,7 @@
   }
   img{max-width:100%;display:block;image-rendering:auto;opacity:1}
   /* HD image quality (2026-12-07): no blur/filter/transform resampling on photos */
-  .hero-media img,.card .img-link img,.flower-strip img,.floral-rail img,.hero-collage img{image-rendering:auto;opacity:1;object-position:center}
+  .hero-media img,.card .img-link img,.flower-strip img,.floral-rail img,.hero-collage img{image-rendering:auto;opacity:1;object-position:center;object-fit:contain;background:#FFFFFF}
   a{text-decoration:none}
   h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif}
   :focus-visible{outline:3px solid rgba(184,134,59,.55);outline-offset:2px}
@@ -473,7 +473,8 @@
     width:100%;
     height:auto;
     aspect-ratio:4/5;
-    object-fit:cover;
+    object-fit:contain;
+    background:#FFFFFF;
     filter:contrast(1.03) saturate(1.05);
     border-radius:230px 230px var(--radius) var(--radius);
     border:1px solid var(--line);
@@ -500,10 +501,10 @@
 
   /* ---------- Flower strip + hero collage ---------- */
   .flower-strip{display:flex;gap:3px;background:var(--canvas);border-bottom:1px solid var(--line);overflow:hidden}
-  .flower-strip img{flex:1 1 0;min-width:0;height:84px;object-fit:cover;display:block;filter:contrast(1.03) saturate(1.05)}
+  .flower-strip img{flex:1 1 0;min-width:0;height:84px;object-fit:contain;background:#FFFFFF;display:block;filter:contrast(1.03) saturate(1.05)}
   @media(min-width:920px){.flower-strip img{height:128px}}
   .hero-collage{position:relative;max-width:520px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .hero-collage img{width:100%;aspect-ratio:1/1.08;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow-lift);display:block}
+  .hero-collage img{width:100%;aspect-ratio:1/1.08;object-fit:contain;background:#FFFFFF;border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow-lift);display:block}
   .hero-collage .hero-chip{bottom:16px;z-index:2}
 
 
@@ -513,7 +514,7 @@
     .floral-rail{display:flex;flex-direction:column;gap:3px;position:fixed;top:0;bottom:0;width:132px;z-index:0;overflow:hidden}
     .floral-rail.left{left:0}
     .floral-rail.right{right:0}
-    .floral-rail img{flex:0 0 20vh;min-height:0;width:100%;height:20vh;object-fit:cover;display:block;filter:contrast(1.03) saturate(1.05)}
+    .floral-rail img{flex:0 0 20vh;min-height:0;width:100%;height:20vh;object-fit:contain;background:#FFFFFF;display:block;filter:contrast(1.03) saturate(1.05)}
   }
 
 
@@ -630,14 +631,15 @@
     transition:transform .3s ease,box-shadow .3s ease;
   }
   .card:hover{box-shadow:var(--shadow-lift)}
-  .card .img-wrap{position:relative;overflow:hidden}
-  .card .img-link{display:block;cursor:pointer}
+  .card .img-wrap{position:relative;overflow:hidden;background:#FFFFFF}
+  .card .img-link{display:block;cursor:pointer;background:#FFFFFF}
   .card .img-link img{
     width:100%;
     height:auto;
     aspect-ratio:1/1;
     max-height:420px;
-    object-fit:cover;
+    object-fit:contain;
+    background:#FFFFFF;
   }
   /* no hover zoom: transform scaling made photos look blurry/pixelated */
   .badge{
