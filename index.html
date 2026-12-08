@@ -804,6 +804,39 @@
   @media (prefers-reduced-motion: reduce){
     .card,.trust,.cta-btn,.lang-switcher button,.card .img-link img{transition:none}
   }
+
+  /* ---------- Redesign 2026-12-08: soft pink/cream hero (reference style) ---------- */
+  .top-strip{display:none}
+  .hero{background:radial-gradient(ellipse 60% 50% at 85% 10%,rgba(244,194,205,.55),transparent 65%),radial-gradient(ellipse 45% 40% at 8% 90%,rgba(249,222,196,.6),transparent 65%),linear-gradient(135deg,#FFF7F3 0%,#FDECEF 55%,#FFF9F0 100%)}
+  .hero-inner{padding:56px 22px 44px}
+  .hero h1{font-size:clamp(2.7rem,5.8vw,4.5rem)}
+  .hero h1 .accent{color:#C2436B}
+  .delivery-strip{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.25rem;font-weight:600;font-style:italic;letter-spacing:.2px;text-transform:none;color:#8E1F2F;background:rgba(255,255,255,.75);border:1px solid rgba(194,67,107,.35);padding:10px 24px}
+  .hero-trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;justify-content:center}
+  @media(min-width:920px){.hero-trust{justify-content:flex-start}}
+  .hero-trust .ht{display:flex;align-items:center;gap:8px;font-size:.86rem;font-weight:700;color:var(--ink-soft)}
+  .hero-trust .ht .ic{width:34px;height:34px;border-radius:50%;background:#fff;border:1px solid rgba(194,67,107,.3);display:flex;align-items:center;justify-content:center;font-size:1rem;box-shadow:0 4px 12px rgba(194,67,107,.12)}
+  .hero-media img{border-radius:26px;border:6px solid #fff;box-shadow:0 24px 50px rgba(160,60,90,.22)}
+  .cat-circles{max-width:1160px;margin:0 auto;padding:34px 22px 6px;text-align:center}
+  .cat-circles h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:600;margin-bottom:6px}
+  .cat-circles .sub{color:var(--ink-soft);font-weight:300;margin-bottom:24px}
+  .cat-row{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
+  .cat-circle{background:none;border:none;cursor:pointer;font-family:inherit;text-align:center;width:118px;padding:0}
+  .cat-circle img{width:104px;height:104px;border-radius:50%;object-fit:contain;background:#fff;border:3px solid #F6D7DE;box-shadow:0 10px 24px rgba(160,60,90,.15);transition:transform .2s ease,border-color .2s ease;display:block;margin:0 auto 10px}
+  .cat-circle:hover img{transform:translateY(-4px) scale(1.04);border-color:#C2436B}
+  .cat-circle span{font-size:.88rem;font-weight:700;color:var(--ink)}
+  .recipient-picks{max-width:1160px;margin:0 auto;padding:40px 22px 10px;text-align:center}
+  .recipient-picks h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:600;margin-bottom:6px}
+  .recipient-picks .sub{color:var(--ink-soft);font-weight:300;margin-bottom:28px}
+  .polaroid-row{display:flex;flex-wrap:wrap;gap:26px;justify-content:center}
+  .polaroid{background:#fff;padding:14px 14px 18px;width:250px;text-decoration:none;box-shadow:0 18px 38px rgba(120,50,70,.18);border:1px solid #F3E2E6;transition:transform .25s ease}
+  .polaroid:nth-child(1){transform:rotate(-3deg)}
+  .polaroid:nth-child(2){transform:rotate(2deg) translateY(8px)}
+  .polaroid:nth-child(3){transform:rotate(-1.5deg)}
+  .polaroid:hover{transform:rotate(0) translateY(-6px)}
+  .polaroid img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#FFF7F3;display:block}
+  .polaroid .cap{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.35rem;font-weight:600;font-style:italic;color:#8E1F2F;margin-top:12px}
+  .polaroid .cap small{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:.78rem;font-style:normal;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--ink-soft);margin-top:4px}
 </style>
 
   /* ---------- SEO fix pack 2026-12-05: index + FAQ ---------- */
@@ -852,7 +885,7 @@
   </div>
   <nav class="navrow" id="navRow" aria-label="Occasions"></nav>
 
-  <div class="flower-strip" aria-hidden="true">
+  <div class="flower-strip top-strip" aria-hidden="true">
     <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Luxury-99-Rose-Bouquets.jpg" alt="" loading="eager" decoding="async">
     <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Flower-Box-Rose-Bianche-e-Rosa.jpg" alt="" loading="eager" decoding="async">
     <img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Gigante-di-Rose-Rosse.jpg" alt="" loading="eager" decoding="async">
@@ -878,6 +911,11 @@
         <div><span class="countdown" id="countdown"></span></div>
         <div class="hero-stars"><span class="stars">★★★★★</span> · <span id="heroStarsText"></span></div>
         <div><span class="delivery-strip" id="deliveryStrip"></span></div>
+        <div class="hero-trust">
+          <span class="ht"><span class="ic">🌸</span>Fresh flowers · Fiori freschi</span>
+          <span class="ht"><span class="ic">🔒</span>Secure checkout on the shop · Pagamento sicuro</span>
+          <span class="ht"><span class="ic">💬</span>Support via the shop · Assistenza</span>
+        </div>
       </div>
       <div class="hero-media">
         <img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Flower-Box-Rose-Bianche-e-Rosa.jpg" alt="Luxury flower box of white and pink roses — Fresh Flowers, Delivered Locally to Your Doorstep" width="800" height="1000" loading="eager" decoding="async" fetchpriority="high">
@@ -885,6 +923,29 @@
       </div>
     </div>
   </header>
+  <!-- Category circles + recipient picks (redesign 2026-12-08) -->
+  <section class="cat-circles" aria-label="Flower categories">
+    <h2>Explore Categories</h2>
+    <p class="sub">Tap a circle to see those flowers below · Tocca un cerchio per vedere quei fiori</p>
+    <div class="cat-row">
+      <button type="button" class="cat-circle" data-cat="roses"><img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Gigante-di-Rose-Rosse.jpg" alt="Roses bouquet" loading="lazy" decoding="async"><span>Roses</span></button>
+      <button type="button" class="cat-circle" data-cat="roses"><img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Flower-Box-Rose-Bianche-e-Rosa.jpg" alt="Pink flowers bouquet" loading="lazy" decoding="async"><span>Pink Flowers</span></button>
+      <button type="button" class="cat-circle" data-cat="plants"><img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Agrifoglio-Natalizio-con-Bacche-Rosse.jpg" alt="Flower vase and plants" loading="lazy" decoding="async"><span>Flower Vase</span></button>
+      <button type="button" class="cat-circle" data-cat="gifts"><img src="https://rosafiorista.shop/wp-content/uploads/2026/10/Super-Luxury-Gift-Bouquet.jpg" alt="Flower baskets and gift boxes" loading="lazy" decoding="async"><span>Flower Baskets</span></button>
+      <button type="button" class="cat-circle" data-cat="tulips"><img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-Gigante-di-Gigli-Rosa-Milan.jpg" alt="Tulips and lilies" loading="lazy" decoding="async"><span>Tulips</span></button>
+      <button type="button" class="cat-circle" data-cat="christmas"><img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Alberello-di-Natale-Natale-Bianco-e-Oro.jpg" alt="Christmas flowers" loading="lazy" decoding="async"><span>Christmas</span></button>
+    </div>
+  </section>
+  <section class="recipient-picks" aria-label="Picks by recipient">
+    <h2>Who is it for?</h2>
+    <p class="sub">Three easy choices to start · Tre scelte facili per iniziare</p>
+    <div class="polaroid-row">
+      <a class="polaroid" href="https://rosafiorista.shop/product/bouquet-di-rose-bianche-con-fiori-misti/?ref=jt7tm7p5" target="_blank" rel="sponsored noopener noreferrer"><img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-di-Rose-Bianche-con-Fiori-Misti.jpg" alt="White roses bouquet for mamma" loading="lazy" decoding="async"><div class="cap">For Mamma<small>Soft &amp; classic</small></div></a>
+      <a class="polaroid" href="https://rosafiorista.shop/product/bouquet-grande-di-gialle-con-gypsophila/?ref=jt7tm7p5" target="_blank" rel="sponsored noopener noreferrer"><img src="https://rosafiorista.shop/wp-content/uploads/2026/11/Bouquet-Grande-di-Gialle-con-Gypsophila.jpg" alt="Bright bouquet for your bestie" loading="lazy" decoding="async"><div class="cap">For Your Bestie<small>Bright &amp; happy</small></div></a>
+      <a class="polaroid" href="https://rosafiorista.shop/product/bouquet-di-rose-rosse-a-gambo-lungo/?ref=jt7tm7p5" target="_blank" rel="sponsored noopener noreferrer"><img src="https://rosafiorista.shop/wp-content/uploads/2026/12/Bouquet-di-Rose-Rosse-a-Gambo-Lungo.jpg" alt="Long-stem red roses for her" loading="lazy" decoding="async"><div class="cap">For Her<small>Red &amp; romantic</small></div></a>
+    </div>
+  </section>
+
 
   <!-- Curated Christmas picks (added 2026-12-07 — narrow choice at the top, full catalog below) -->
   <section class="section" id="christmas-picks" aria-label="Christmas picks">
@@ -1018,7 +1079,7 @@
   </section>
 
   <!-- Product showcase: real photos, real product links -->
-  <section class="section">
+  <section class="section" id="catalog">
     <div class="rule" aria-hidden="true"></div>
     <h2 id="bouquetsTitle"></h2>
     <p class="sub" id="bouquetsSub"></p>
@@ -5838,6 +5899,21 @@ setLanguage(detectLanguage());
     (function(){var b=document.getElementById('msg-us-btn'),m=document.getElementById('msg-us-menu');
     b.addEventListener('click',function(e){e.stopPropagation();var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);});
     document.addEventListener('click',function(){m.classList.remove('open');b.setAttribute('aria-expanded','false');});})();
+  </script>
+
+  <script>
+    (function(){
+      document.querySelectorAll('.cat-circle').forEach(function(b){
+        b.addEventListener('click',function(){
+          if(typeof catalogState!=="undefined" && typeof renderProducts==="function"){
+            catalogState.cat=b.getAttribute('data-cat'); catalogState.shown=60;
+            renderProducts(typeof currentLang!=="undefined"?currentLang:"en");
+          }
+          var t=document.getElementById('catalog')||document.getElementById('bouquetGrid');
+          if(t) t.scrollIntoView({behavior:'smooth'});
+        });
+      });
+    })();
   </script>
 </body>
 </html>
